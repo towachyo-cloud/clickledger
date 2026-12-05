@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClickLedger</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#0b1220;color:#e8edf5}
+  header{padding:20px 16px 8px;max-width:860px;margin:0 auto}
+  h1{font-size:22px;margin:0}
+  .sub{color:#93a4bd;font-size:12px;margin-top:4px}
+  main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}
+  .card{background:#141f36;border:1px solid #243354;border-radius:12px;padding:12px 14px}
+  .card .label{font-size:12px;color:#93a4bd}
+  .card .value{font-size:22px;font-weight:700;margin-top:2px}
+  .card .value small{font-size:13px;color:#93a4bd;font-weight:400}
+  h2{font-size:16px;margin:26px 0 10px;border-left:4px solid #3b82f6;padding-left:8px}
+  .day{background:#141f36;border:1px solid #243354;border-radius:12px;margin-bottom:8px;overflow:hidden}
+  .day-head{width:100%;background:none;border:0;color:inherit;text-align:left;padding:12px 14px;cursor:pointer;display:block}
+  .day-date{font-weight:700;font-size:15px}
+  .day-nums{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px;font-size:13px;color:#c4d0e4}
+  .day-nums b{color:#fff;font-size:15px}
+  .day-products{display:none;border-top:1px solid #243354;padding:8px 14px}
+  .day.open .day-products{display:block}
+  .prod{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #243354;font-size:13px}
+  .prod:last-child{border-bottom:0}
+  .prod .t{color:#dbe4f3}
+  .prod .n{white-space:nowrap;color:#93a4bd}
+  .badge{background:#1d4ed8;color:#fff;border-radius:6px;font-size:10px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+  .controls{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:13px;color:#93a4bd}
+  select{background:#141f36;color:#e8edf5;border:1px solid #243354;border-radius:8px;padding:6px 8px;font-size:13px}
+  .work{background:#141f36;border:1px solid #243354;border-radius:12px;padding:10px 14px;margin-bottom:8px}
+  .work .title{font-size:14px;font-weight:600;line-height:1.4}
+  .work .meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:5px;font-size:12px;color:#93a4bd}
+  .work .meta b{color:#e8edf5}
+  .trend-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:12px;color:#93a4bd}
+  .trend-row .d{width:86px;white-space:nowrap}
+  .trend-bar-wrap{flex:1;background:#141f36;border-radius:6px;height:16px;overflow:hidden}
+  .trend-bar{height:100%;background:#3b82f6;border-radius:6px}
+  .trend-row .v{width:64px;text-align:right;color:#e8edf5}
+  .empty{color:#93a4bd;font-size:13px;padding:8px 0}
+  footer{color:#5f7089;font-size:11px;text-align:center;padding:0 16px 24px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ClickLedger</h1>
+  <div class="sub">クリック・売上管理（GitHub版）<span id="updated"></span></div>
+  <div class="cards" id="totals"></div>
+</header>
+<main>
+  <h2>日別（その日の収益とクリック）</h2>
+  <div id="daily"></div>
+  <h2>クリック推移（累計）</h2>
+  <div id="trend"></div>
+  <h2>作品一覧</h2>
+  <div class="controls">
+    <label for="sort">並び替え</label>
+    <select id="sort">
+      <option value="clicksTotal">クリック合計</option>
+      <option value="clicksWeek">今週のクリック</option>
+      <option value="salesYen">売上金額</option>
+      <option value="salesCount">売上件数</option>
+    </select>
+  </div>
+  <div id="works"></div>
+</main>
+<footer>データは毎日自動で更新されます</footer>
+<script>
+const yen = n => n == null ? '—' : '¥' + n.toLocaleString('ja-JP');
+const num = n => n == null ? '—' : n.toLocaleString('ja-JP');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA = null;
+
+function renderTotals(){
+  const t = DATA.totals || {};
+  const bob = ((DATA.overall && DATA.overall.byAfId) || []).find(x => x.afId === 'bob-006') || {};
+  const monthLabel = DATA.overall && DATA.overall.date ? DATA.overall.date.slice(0,7) : '';
+  document.getElementById('totals').innerHTML = `
+    <div class="card"><div class="label">クリック合計</div><div class="value">${num(t.clicksTotal)}</div></div>
+    <div class="card"><div class="label">作品数</div><div class="value">${num(t.worksCount)}</div></div>
+    <div class="card"><div class="label">売上（計測作品）</div><div class="value">${num(t.salesCount)}<small> 件 / </small>${yen(t.salesYen)}</div></div>
+    <div class="card"><div class="label">DMM bob-006 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div><div class="value">${num(bob.monthCount)}<small> 件 / </small>${yen(bob.monthYen)}</div></div>`;
+  if (DATA.updatedAt) document.getElementById('updated').textContent = ' ・ 更新: ' + DATA.updatedAt.replace('T',' ').slice(0,16);
+}
+
+function renderDaily(){
+  const rows = [...(DATA.daily || [])].sort((a,b) => b.date.localeCompare(a.date));
+  const el = document.getElementById('daily');
+  if (!rows.length){ el.innerHTML = '<div class="empty">日別データがありません</div>'; return; }
+  el.innerHTML = rows.map((d,i) => {
+    const rev = d.revenueYen == null ? '—' : `${num(d.revenueCount)} 件 / ${yen(d.revenueYen)}`;
+    const trk = d.trackedYen == null ? '—' : `${num(d.trackedCount)} 件 / ${yen(d.trackedYen)}`;
+    const prods = (d.products || []).map(p => `
+      <div class="prod"><span class="t">${esc(p.title)}${p.trackedTitle ? '<span class="badge">計測作品</span>' : ''}</span><span class="n">${num(p.dayCount)} 件 / ${yen(p.dayYen)}</span></div>`).join('');
+    return `<div class="day" id="day-${i}">
+      <button class="day-head" onclick="document.getElementById('day-${i}').classList.toggle('open')">
+        <span class="day-date">${esc(d.date)}</span>
+        <span class="day-nums"><span>クリック <b>${num(d.clicks)}</b></span><span>収益 <b>${rev}</b></span><span>うち計測作品 <b>${trk}</b></span></span>
+      </button>
+      <div class="day-products">${prods || '<div class="empty">この日の売上明細はありません</div>'}</div>
+    </div>`;
+  }).join('');
+}
+
+function renderTrend(){
+  const rows = DATA.trend || [];
+  const el = document.getElementById('trend');
+  if (!rows.length){ el.innerHTML = '<div class="empty">推移データがありません</div>'; return; }
+  const max = Math.max(...rows.map(r => r.clicksTotal || 0), 1);
+  el.innerHTML = rows.map(r => `
+    <div class="trend-row"><span class="d">${esc(r.date)}</span>
+    <span class="trend-bar-wrap"><span class="trend-bar" style="display:block;width:${Math.round((r.clicksTotal||0)/max*100)}%"></span></span>
+    <span class="v">${num(r.clicksTotal)}</span></div>`).join('');
+}
+
+function renderWorks(){
+  const key = document.getElementById('sort').value;
+  const rows = [...(DATA.works || [])].sort((a,b) => (b[key] ?? -1) - (a[key] ?? -1));
+  document.getElementById('works').innerHTML = rows.map(w => `
+    <div class="work">
+      <div class="title">${esc(w.title)}</div>
+      <div class="meta">
+        <span>${esc(w.account || '')}</span>
+        <span>クリック合計 <b>${num(w.clicksTotal)}</b></span>
+        <span>今週 <b>${num(w.clicksWeek)}</b></span>
+        <span>今日 <b>${num(w.clicksToday)}</b></span>
+        <span>売上 <b>${w.salesCount == null ? '—' : num(w.salesCount) + ' 件 / ' + yen(w.salesYen)}</b></span>
+      </div>
+    </div>`).join('') || '<div class="empty">作品データがありません</div>';
+}
+
+fetch('data.json').then(r => r.json()).then(d => {
+  DATA = d;
+  renderTotals(); renderDaily(); renderTrend(); renderWorks();
+  document.getElementById('sort').addEventListener('change', renderWorks);
+}).catch(() => {
+  document.getElementById('daily').innerHTML = '<div class="empty">データを読み込めませんでした</div>';
+});
+</script>
+</body>
+</html>

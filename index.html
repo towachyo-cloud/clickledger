@@ -2,60 +2,146 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ClickLedger</title>
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ClickLedger">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <style>
-  :root{color-scheme:dark}
+  :root{
+    color-scheme:dark;
+    --bg:#0b1220; --surface:#141f36; --surface2:#182540;
+    --border:#243354; --text:#e8edf5; --muted:#93a4bd;
+    --accent:#4f8cff; --green:#4ade80; --gold:#fbbf24;
+  }
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#0b1220;color:#e8edf5}
-  header{padding:20px 16px 8px;max-width:860px;margin:0 auto}
-  h1{font-size:22px;margin:0}
-  .sub{color:#93a4bd;font-size:12px;margin-top:4px}
-  main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}
-  .card{background:#141f36;border:1px solid #243354;border-radius:12px;padding:12px 14px}
-  .card .label{font-size:12px;color:#93a4bd}
-  .card .value{font-size:22px;font-weight:700;margin-top:2px}
-  .card .value small{font-size:13px;color:#93a4bd;font-weight:400}
-  h2{font-size:16px;margin:26px 0 10px;border-left:4px solid #3b82f6;padding-left:8px}
-  .day{background:#141f36;border:1px solid #243354;border-radius:12px;margin-bottom:8px;overflow:hidden}
-  .day-head{width:100%;background:none;border:0;color:inherit;text-align:left;padding:12px 14px;cursor:pointer;display:block}
-  .day-date{font-weight:700;font-size:15px}
-  .day-nums{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px;font-size:13px;color:#c4d0e4}
-  .day-nums b{color:#fff;font-size:15px}
-  .day-products{display:none;border-top:1px solid #243354;padding:8px 14px}
+  html{font-size:16px}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-text-size-adjust:100%}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* sticky mini header */
+  .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .brand{font-size:17px;font-weight:800;letter-spacing:.02em}
+  .brand small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+  .upd{font-size:12px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  main{max-width:860px;margin:0 auto;padding:16px 16px calc(40px + env(safe-area-inset-bottom))}
+  h2{font-size:18px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent);display:flex;align-items:baseline;gap:8px}
+  h2 .h-sub{font-size:12px;color:var(--muted);font-weight:400}
+  .empty{color:var(--muted);font-size:14px;padding:10px 0}
+
+  /* level card */
+  .level-card{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#1a2a4a,#141f36);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+  .lv-badge{flex:none;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fde68a,var(--gold) 60%,#b45309);color:#231a00;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;box-shadow:0 2px 10px rgba(251,191,36,.35)}
+  .lv-badge .lv-t{font-size:10px;line-height:1}
+  .lv-badge .lv-n{font-size:24px;line-height:1.1}
+  .lv-main{flex:1;min-width:0}
+  .lv-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+  .lv-row .xp{color:var(--text);font-weight:700;font-size:15px}
+  .lv-bar{height:10px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:8px}
+  .lv-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f59e0b);border-radius:99px}
+
+  /* stat cards 2x2 */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+  .card .label{font-size:12px;color:var(--muted);letter-spacing:.03em}
+  .card .value{font-size:30px;font-weight:800;line-height:1.25;margin-top:2px;font-variant-numeric:tabular-nums}
+  .card .value.yen{color:var(--green)}
+  .card .sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+  /* daily cards */
+  .day{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden}
+  .day.latest{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+  .day-head{width:100%;background:none;border:0;color:inherit;text-align:left;padding:14px 16px;cursor:pointer;display:block;min-height:44px}
+  .day-top{display:flex;align-items:center;gap:8px}
+  .day-date{font-weight:800;font-size:17px}
+  .chip{font-size:11px;font-weight:700;background:var(--gold);color:#231a00;border-radius:99px;padding:2px 8px}
+  .chev{margin-left:auto;color:var(--muted);transition:transform .2s;font-size:14px}
+  .day.open .chev{transform:rotate(180deg)}
+  .day-stats{display:flex;gap:12px;margin-top:10px}
+  .dstat{flex:1;background:#0e1730;border:1px solid var(--border);border-radius:10px;padding:8px 12px}
+  .dstat .s-label{font-size:11px;color:var(--muted)}
+  .dstat .s-value{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3}
+  .dstat .s-value.rev{color:var(--green)}
+  .dstat .s-value small{font-size:12px;font-weight:400;color:var(--muted)}
+  .day-sub{margin-top:8px;font-size:12px;color:var(--muted)}
+  .day-products{display:none;border-top:1px solid var(--border);padding:6px 16px 10px}
   .day.open .day-products{display:block}
-  .prod{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #243354;font-size:13px}
+  .prod{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px dashed var(--border);font-size:14px}
   .prod:last-child{border-bottom:0}
-  .prod .t{color:#dbe4f3}
-  .prod .n{white-space:nowrap;color:#93a4bd}
-  .badge{background:#1d4ed8;color:#fff;border-radius:6px;font-size:10px;padding:1px 5px;margin-left:6px;vertical-align:1px}
-  .controls{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:13px;color:#93a4bd}
-  select{background:#141f36;color:#e8edf5;border:1px solid #243354;border-radius:8px;padding:6px 8px;font-size:13px}
-  .work{background:#141f36;border:1px solid #243354;border-radius:12px;padding:10px 14px;margin-bottom:8px}
-  .work .title{font-size:14px;font-weight:600;line-height:1.4}
-  .work .meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:5px;font-size:12px;color:#93a4bd}
-  .work .meta b{color:#e8edf5}
-  .trend-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:12px;color:#93a4bd}
-  .trend-row .d{width:86px;white-space:nowrap}
-  .trend-bar-wrap{flex:1;background:#141f36;border-radius:6px;height:16px;overflow:hidden}
-  .trend-bar{height:100%;background:#3b82f6;border-radius:6px}
-  .trend-row .v{width:64px;text-align:right;color:#e8edf5}
-  .empty{color:#93a4bd;font-size:13px;padding:8px 0}
-  footer{color:#5f7089;font-size:11px;text-align:center;padding:0 16px 24px}
+  .prod .t{color:#dbe4f3;min-width:0}
+  .prod .n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;color:var(--text)}
+  .badge{background:#1d4ed8;color:#fff;border-radius:6px;font-size:10px;padding:1px 5px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+
+  /* achievements */
+  .ach-summary{font-size:14px;color:var(--muted);margin-bottom:10px}
+  .ach-summary b{color:var(--gold);font-size:17px}
+  .ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:380px){.ach-grid{grid-template-columns:1fr}}
+  .ach{position:relative;display:flex;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px}
+  .ach.unlocked{border-color:var(--gold);background:linear-gradient(160deg,#232a16,#141f36 55%)}
+  .ach-icon{font-size:26px;line-height:1.2;flex:none}
+  .ach.locked .ach-icon{filter:grayscale(1);opacity:.45}
+  .ach-body{flex:1;min-width:0}
+  .ach-name{font-size:14px;font-weight:700;line-height:1.35}
+  .ach-state{font-size:12px;color:var(--gold);margin-top:2px;font-variant-numeric:tabular-nums}
+  .ach.locked .ach-state{color:var(--muted)}
+  .ach-bar{height:7px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:7px}
+  .ach-bar span{display:block;height:100%;background:var(--accent);border-radius:99px}
+  .ach.unlocked .ach-bar span{background:linear-gradient(90deg,var(--gold),#f59e0b)}
+  .ach-remain{font-size:12px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+  .new-badge{position:absolute;top:-7px;right:10px;background:#ef4444;color:#fff;font-size:10px;font-weight:800;border-radius:99px;padding:2px 8px;letter-spacing:.05em;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+
+  /* trend */
+  .trend-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:13px}
+  .trend-row .d{width:86px;white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+  .trend-track{flex:1;background:var(--surface);border:1px solid var(--border);border-radius:7px;height:20px;overflow:hidden}
+  .trend-bar{display:block;height:100%;background:linear-gradient(90deg,#2563eb,var(--accent));border-radius:7px;min-width:2px}
+  .trend-row .v{width:52px;text-align:right;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+  .trend-row .c{width:64px;text-align:right;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+
+  /* works */
+  .controls{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:14px;color:var(--muted)}
+  select{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:14px}
+  .work{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:8px;align-items:flex-start}
+  .rank{flex:none;width:30px;height:30px;border-radius:50%;background:#0e1730;border:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+  .work:nth-child(1) .rank,.work:nth-child(2) .rank,.work:nth-child(3) .rank{border-color:var(--gold);color:var(--gold)}
+  .work-main{flex:1;min-width:0}
+  .work .title{font-size:15px;font-weight:600;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .work .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:5px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .sales-badge{background:#14532d;color:#86efac;border:1px solid #166534;border-radius:99px;font-size:11px;font-weight:700;padding:2px 8px}
+  .work-right{flex:none;text-align:right}
+  .work-right .wc{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+  .work-right .wl{font-size:11px;color:var(--muted)}
+
+  footer{color:#5f7089;font-size:11px;text-align:center;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
 </style>
 </head>
 <body>
-<header>
-  <h1>ClickLedger</h1>
-  <div class="sub">クリック・売上管理（GitHub版）<span id="updated"></span></div>
-  <div class="cards" id="totals"></div>
+<header class="topbar">
+  <span class="brand">ClickLedger<small>クリック・売上管理（GitHub版）</small></span>
+  <span class="upd" id="updated"></span>
 </header>
 <main>
-  <h2>日別（その日の収益とクリック）</h2>
+  <section class="level-card" id="level"></section>
+  <div class="cards" id="totals"></div>
+
+  <h2>日別<span class="h-sub">その日の収益とクリック</span></h2>
   <div id="daily"></div>
-  <h2>クリック推移（累計）</h2>
+
+  <h2>実績<span class="h-sub">ゲーム感覚で解除しよう</span></h2>
+  <div class="ach-summary" id="ach-summary"></div>
+  <div class="ach-grid" id="achievements"></div>
+
+  <h2>クリック推移<span class="h-sub">1日あたり</span></h2>
   <div id="trend"></div>
+
   <h2>作品一覧</h2>
   <div class="controls">
     <label for="sort">並び替え</label>
@@ -73,69 +159,204 @@
 const yen = n => n == null ? '—' : '¥' + n.toLocaleString('ja-JP');
 const num = n => n == null ? '—' : n.toLocaleString('ja-JP');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DOW = ['日','月','火','水','木','金','土'];
+const parseDate = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fmtDate = s => { const dt = parseDate(s); return `${dt.getMonth() + 1}月${dt.getDate()}日（${DOW[dt.getDay()]}）`; };
+const fmtShort = s => { const dt = parseDate(s); return `${dt.getMonth() + 1}/${dt.getDate()}（${DOW[dt.getDay()]}）`; };
 let DATA = null;
 
+/* ===== レベル / XP =====
+   XP = 累計クリック + floor(累計売上金額 / 10)
+   Lv k → k+1 に必要なXPは 200*k（累計: Lv2=200, Lv3=600, Lv4=1200, Lv5=2000, ...） */
+function computeXP(){
+  const t = DATA.totals || {};
+  return (t.clicksTotal || 0) + Math.floor((t.salesYen || 0) / 10);
+}
+function computeLevel(xp){
+  let level = 1, base = 0, need = 200;
+  while (xp >= base + need){ base += need; level++; need = 200 * level; }
+  return { level, into: xp - base, span: need, remain: base + need - xp };
+}
+function renderLevel(){
+  const xp = computeXP();
+  const lv = computeLevel(xp);
+  const pct = Math.min(100, Math.round(lv.into / lv.span * 100));
+  document.getElementById('level').innerHTML = `
+    <div class="lv-badge"><span class="lv-t">LEVEL</span><span class="lv-n">${lv.level}</span></div>
+    <div class="lv-main">
+      <div class="lv-row"><span class="xp num">${num(xp)} XP</span><span>次のレベルまで あと <b class="num">${num(lv.remain)} XP</b></span></div>
+      <div class="lv-bar"><span style="width:${pct}%"></span></div>
+    </div>`;
+}
+
+/* ===== サマリー 2x2 ===== */
 function renderTotals(){
   const t = DATA.totals || {};
   const bob = ((DATA.overall && DATA.overall.byAfId) || []).find(x => x.afId === 'bob-006') || {};
-  const monthLabel = DATA.overall && DATA.overall.date ? DATA.overall.date.slice(0,7) : '';
+  const monthLabel = DATA.overall && DATA.overall.date ? DATA.overall.date.slice(0, 7) : '';
   document.getElementById('totals').innerHTML = `
-    <div class="card"><div class="label">クリック合計</div><div class="value">${num(t.clicksTotal)}</div></div>
-    <div class="card"><div class="label">作品数</div><div class="value">${num(t.worksCount)}</div></div>
-    <div class="card"><div class="label">売上（計測作品）</div><div class="value">${num(t.salesCount)}<small> 件 / </small>${yen(t.salesYen)}</div></div>
-    <div class="card"><div class="label">DMM bob-006 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div><div class="value">${num(bob.monthCount)}<small> 件 / </small>${yen(bob.monthYen)}</div></div>`;
-  if (DATA.updatedAt) document.getElementById('updated').textContent = ' ・ 更新: ' + DATA.updatedAt.replace('T',' ').slice(0,16);
+    <div class="card"><div class="label">クリック合計</div><div class="value">${num(t.clicksTotal)}</div><div class="sub">全作品の累計クリック</div></div>
+    <div class="card"><div class="label">作品数</div><div class="value">${num(t.worksCount)}</div><div class="sub">計測中の作品</div></div>
+    <div class="card"><div class="label">売上（計測作品）</div><div class="value yen">${yen(t.salesYen)}</div><div class="sub">${num(t.salesCount)} 件の売上</div></div>
+    <div class="card"><div class="label">DMM bob-006 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div><div class="value yen">${yen(bob.monthYen)}</div><div class="sub">${num(bob.monthCount)} 件の売上</div></div>`;
+  if (DATA.updatedAt) document.getElementById('updated').textContent = '更新 ' + DATA.updatedAt.slice(5, 10) + ' ' + DATA.updatedAt.slice(11, 16);
 }
 
+/* ===== 日別 ===== */
 function renderDaily(){
-  const rows = [...(DATA.daily || [])].sort((a,b) => b.date.localeCompare(a.date));
+  const rows = [...(DATA.daily || [])].sort((a, b) => b.date.localeCompare(a.date));
   const el = document.getElementById('daily');
   if (!rows.length){ el.innerHTML = '<div class="empty">日別データがありません</div>'; return; }
-  el.innerHTML = rows.map((d,i) => {
-    const rev = d.revenueYen == null ? '—' : `${num(d.revenueCount)} 件 / ${yen(d.revenueYen)}`;
-    const trk = d.trackedYen == null ? '—' : `${num(d.trackedCount)} 件 / ${yen(d.trackedYen)}`;
+  el.innerHTML = rows.map((d, i) => {
+    const latest = i === 0;
+    const revHtml = d.revenueYen == null
+      ? '<span class="s-value">—</span>'
+      : `<span class="s-value rev">${yen(d.revenueYen)}</span> <small>${num(d.revenueCount)} 件</small>`;
+    const trk = d.trackedYen == null ? '' : `<div class="day-sub">うち計測作品 ${num(d.trackedCount)} 件 / ${yen(d.trackedYen)}</div>`;
     const prods = (d.products || []).map(p => `
       <div class="prod"><span class="t">${esc(p.title)}${p.trackedTitle ? '<span class="badge">計測作品</span>' : ''}</span><span class="n">${num(p.dayCount)} 件 / ${yen(p.dayYen)}</span></div>`).join('');
-    return `<div class="day" id="day-${i}">
+    return `<div class="day${latest ? ' latest open' : ''}" id="day-${i}">
       <button class="day-head" onclick="document.getElementById('day-${i}').classList.toggle('open')">
-        <span class="day-date">${esc(d.date)}</span>
-        <span class="day-nums"><span>クリック <b>${num(d.clicks)}</b></span><span>収益 <b>${rev}</b></span><span>うち計測作品 <b>${trk}</b></span></span>
+        <span class="day-top"><span class="day-date">${fmtDate(d.date)}</span>${latest ? '<span class="chip">最新</span>' : ''}<span class="chev">▾</span></span>
+        <span class="day-stats">
+          <span class="dstat"><span class="s-label">クリック</span><br><span class="s-value">${num(d.clicks)}</span></span>
+          <span class="dstat"><span class="s-label">収益</span><br>${revHtml}</span>
+        </span>
+        ${trk}
       </button>
       <div class="day-products">${prods || '<div class="empty">この日の売上明細はありません</div>'}</div>
     </div>`;
   }).join('');
 }
 
-function renderTrend(){
-  const rows = DATA.trend || [];
-  const el = document.getElementById('trend');
-  if (!rows.length){ el.innerHTML = '<div class="empty">推移データがありません</div>'; return; }
-  const max = Math.max(...rows.map(r => r.clicksTotal || 0), 1);
-  el.innerHTML = rows.map(r => `
-    <div class="trend-row"><span class="d">${esc(r.date)}</span>
-    <span class="trend-bar-wrap"><span class="trend-bar" style="display:block;width:${Math.round((r.clicksTotal||0)/max*100)}%"></span></span>
-    <span class="v">${num(r.clicksTotal)}</span></div>`).join('');
+/* ===== 実績 =====
+   すべて data.json の実データからフロント側で判定する（日次同期は data.json を差し替えるだけ）。
+   解除日はデータから判定できるものだけ表示する（クリック累計は trend の累計推移から、
+   1日クリックと連続記録は daily から。作品数・売上累計・DMM当月は履歴がないため日付なし）。 */
+function buildAchievements(){
+  const t = DATA.totals || {};
+  const bob = ((DATA.overall && DATA.overall.byAfId) || []).find(x => x.afId === 'bob-006') || {};
+  const trendAsc = [...(DATA.trend || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const dailyAsc = [...(DATA.daily || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const list = [];
+  const add = (id, icon, name, current, target, opt = {}) => {
+    list.push({ id, icon, name, current: current || 0, target,
+      unit: opt.unit || '', yenMode: !!opt.yen, date: opt.date || null,
+      unlocked: (current || 0) >= target });
+  };
+  // 累計クリック（解除日: trend で初めて到達した日。trend 初日時点で到達済みの場合は不明→null）
+  const clickDate = th => {
+    if (!trendAsc.length || (trendAsc[0].clicksTotal ?? 0) >= th) return null;
+    for (const r of trendAsc){ if ((r.clicksTotal ?? 0) >= th) return r.date; }
+    return null;
+  };
+  for (const th of [100, 500, 1000, 5000, 10000])
+    add('click-' + th, '👆', `累計クリック ${num(th)}`, t.clicksTotal, th, { date: clickDate(th) });
+  // 作品数
+  for (const th of [50, 100, 150])
+    add('works-' + th, '📚', `作品数 ${th}`, t.worksCount, th, { unit: '作品' });
+  // 売上件数・金額（計測作品の累計）
+  for (const th of [10, 50, 100])
+    add('sales-count-' + th, '🛒', `売上 ${th}件`, t.salesCount, th, { unit: '件' });
+  for (const th of [10000, 50000, 100000])
+    add('sales-yen-' + th, '💰', `累計売上 ${yen(th)}`, t.salesYen, th, { yenMode: true });
+  // DMM当月
+  for (const th of [10, 30, 50])
+    add('dmm-count-' + th, '🎯', `DMM当月 ${th}件`, bob.monthCount, th, { unit: '件' });
+  for (const th of [10000, 30000])
+    add('dmm-yen-' + th, '💴', `DMM当月 ${yen(th)}`, bob.monthYen, th, { yenMode: true });
+  // 1日のクリック
+  const maxClicks = dailyAsc.reduce((m, r) => Math.max(m, r.clicks ?? 0), 0);
+  const dailyDate = th => { for (const r of dailyAsc){ if ((r.clicks ?? 0) >= th) return r.date; } return null; };
+  for (const th of [50, 100])
+    add('daily-click-' + th, '📈', `1日のクリック ${th} 突破`, maxClicks, th, { date: dailyDate(th) });
+  // 売上のあった日の連続（daily の日付が暦日で連続し、収益 > 0 の日）
+  let best = 0, cur = 0, prev = null; const reach = {};
+  for (const r of dailyAsc){
+    const day = parseDate(r.date);
+    if (r.revenueYen != null && r.revenueYen > 0){
+      cur = (prev && (day - prev) / 86400000 === 1) ? cur + 1 : 1;
+      if (!(cur in reach)) reach[cur] = r.date;
+      best = Math.max(best, cur);
+    } else cur = 0;
+    prev = day;
+  }
+  for (const th of [3, 5, 7])
+    add('streak-' + th, '🔥', `売上 ${th}日連続`, best, th, { unit: '日', date: reach[th] || null });
+  return list;
+}
+function renderAchievements(){
+  const list = buildAchievements();
+  const unlockedIds = list.filter(a => a.unlocked).map(a => a.id);
+  // 新規解除の検出（前回見た状態と比較。初回は静かに記録だけする）
+  let fresh = new Set();
+  try {
+    const raw = localStorage.getItem('clickledger_seen_achievements_v1');
+    if (raw){ const seen = new Set(JSON.parse(raw)); fresh = new Set(unlockedIds.filter(id => !seen.has(id))); }
+    localStorage.setItem('clickledger_seen_achievements_v1', JSON.stringify(unlockedIds));
+  } catch (e) { /* localStorage が使えない環境では NEW 表示なし */ }
+  document.getElementById('ach-summary').innerHTML =
+    `解除済み <b>${unlockedIds.length}</b> / ${list.length} 実績`;
+  document.getElementById('achievements').innerHTML = list.map(a => {
+    const pct = Math.min(100, Math.round(a.current / a.target * 100));
+    const remain = a.target - a.current;
+    const remainText = a.yenMode ? `あと ${yen(remain)}` : `あと ${num(remain)}${a.unit}`;
+    const state = a.unlocked
+      ? (a.date ? `${fmtShort(a.date)} 解除` : '解除済み')
+      : `進捗 ${num(a.current)} / ${num(a.target)}${a.unit}`;
+    return `<div class="ach ${a.unlocked ? 'unlocked' : 'locked'}">
+      ${fresh.has(a.id) ? '<span class="new-badge">NEW</span>' : ''}
+      <div class="ach-icon">${a.icon}</div>
+      <div class="ach-body">
+        <div class="ach-name">${esc(a.name)}</div>
+        <div class="ach-state">${state}</div>
+        <div class="ach-bar"><span style="width:${a.unlocked ? 100 : pct}%"></span></div>
+        ${a.unlocked ? '' : `<div class="ach-remain">${remainText}</div>`}
+      </div>
+    </div>`;
+  }).join('');
 }
 
+/* ===== クリック推移（1日あたり = 累計の差分） ===== */
+function renderTrend(){
+  const asc = [...(DATA.trend || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const el = document.getElementById('trend');
+  if (!asc.length){ el.innerHTML = '<div class="empty">推移データがありません</div>'; return; }
+  const dailyMap = new Map((DATA.daily || []).map(d => [d.date, d.clicks]));
+  const rows = asc.map((r, i) => ({
+    date: r.date, total: r.clicksTotal,
+    daily: i > 0 ? (r.clicksTotal ?? 0) - (asc[i - 1].clicksTotal ?? 0) : (dailyMap.get(r.date) ?? null)
+  })).reverse();
+  const max = Math.max(...rows.map(r => r.daily ?? 0), 1);
+  el.innerHTML = rows.map(r => `
+    <div class="trend-row"><span class="d">${fmtShort(r.date)}</span>
+    <span class="trend-track"><span class="trend-bar" style="width:${r.daily == null ? 0 : Math.max(2, Math.round(r.daily / max * 100))}%"></span></span>
+    <span class="v">${num(r.daily)}</span><span class="c">累計 ${num(r.total)}</span></div>`).join('');
+}
+
+/* ===== 作品一覧 ===== */
 function renderWorks(){
   const key = document.getElementById('sort').value;
-  const rows = [...(DATA.works || [])].sort((a,b) => (b[key] ?? -1) - (a[key] ?? -1));
-  document.getElementById('works').innerHTML = rows.map(w => `
+  const rows = [...(DATA.works || [])].sort((a, b) => (b[key] ?? -1) - (a[key] ?? -1));
+  document.getElementById('works').innerHTML = rows.map((w, i) => `
     <div class="work">
-      <div class="title">${esc(w.title)}</div>
-      <div class="meta">
-        <span>${esc(w.account || '')}</span>
-        <span>クリック合計 <b>${num(w.clicksTotal)}</b></span>
-        <span>今週 <b>${num(w.clicksWeek)}</b></span>
-        <span>今日 <b>${num(w.clicksToday)}</b></span>
-        <span>売上 <b>${w.salesCount == null ? '—' : num(w.salesCount) + ' 件 / ' + yen(w.salesYen)}</b></span>
+      <span class="rank">${i + 1}</span>
+      <div class="work-main">
+        <div class="title">${esc(w.title)}</div>
+        <div class="meta">
+          <span>${esc(w.account || '')}</span>
+          <span>今週 ${num(w.clicksWeek)}</span>
+          <span>今日 ${num(w.clicksToday)}</span>
+          ${w.salesCount != null && w.salesCount > 0 ? `<span class="sales-badge">売上 ${num(w.salesCount)}件 ${yen(w.salesYen)}</span>` : ''}
+        </div>
       </div>
+      <div class="work-right"><div class="wc">${num(w.clicksTotal)}</div><div class="wl">クリック</div></div>
     </div>`).join('') || '<div class="empty">作品データがありません</div>';
 }
 
-fetch('data.json').then(r => r.json()).then(d => {
+fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
   DATA = d;
-  renderTotals(); renderDaily(); renderTrend(); renderWorks();
+  renderLevel(); renderTotals(); renderDaily(); renderAchievements(); renderTrend(); renderWorks();
   document.getElementById('sort').addEventListener('change', renderWorks);
 }).catch(() => {
   document.getElementById('daily').innerHTML = '<div class="empty">データを読み込めませんでした</div>';

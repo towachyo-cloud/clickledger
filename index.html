@@ -15,16 +15,15 @@
 <style>
   :root{
     color-scheme:dark;
-    --bg:#0b1220; --surface:#141f36; --surface2:#182540;
-    --border:#243354; --text:#e8edf5; --muted:#93a4bd;
-    --accent:#4f8cff; --green:#4ade80; --gold:#fbbf24;
+    --bg:#0b1220; --surface:#141f36; --border:#243354;
+    --text:#e8edf5; --muted:#93a4bd;
+    --accent:#4f8cff; --green:#4ade80; --gold:#fbbf24; --red:#ef4444;
   }
   *{box-sizing:border-box}
   html{font-size:16px}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-text-size-adjust:100%}
   .num{font-variant-numeric:tabular-nums}
 
-  /* sticky mini header */
   .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;
     padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
   .brand{font-size:17px;font-weight:800;letter-spacing:.02em}
@@ -42,10 +41,32 @@
   .lv-badge .lv-t{font-size:10px;line-height:1}
   .lv-badge .lv-n{font-size:24px;line-height:1.1}
   .lv-main{flex:1;min-width:0}
-  .lv-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+  .lv-title{font-size:19px;font-weight:800}
+  .lv-title .lv-name{color:var(--gold)}
+  .lv-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap;margin-top:2px}
   .lv-row .xp{color:var(--text);font-weight:700;font-size:15px}
   .lv-bar{height:10px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:8px}
   .lv-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f59e0b);border-radius:99px}
+  .lv-next-title{font-size:12px;color:var(--muted);margin-top:6px}
+
+  /* hero cards （今日の成果 / 次の実績） */
+  .hero{border-radius:14px;padding:16px;margin-bottom:12px;border:1px solid var(--border)}
+  .hero-today{background:linear-gradient(135deg,#14351f,#141f36 70%);border-color:#166534}
+  .hero-next{background:linear-gradient(135deg,#3a2a08,#141f36 70%);border-color:#92600a}
+  .hero-label{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--muted)}
+  .hero-today .hero-label{color:#86efac}
+  .hero-next .hero-label{color:var(--gold)}
+  .hero-main{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;align-items:baseline}
+  .hero-stat .v{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+  .hero-stat .v.green{color:var(--green)}
+  .hero-stat .l{font-size:12px;color:var(--muted)}
+  .hero-next-name{font-size:20px;font-weight:800;margin-top:4px}
+  .hero-next-remain{font-size:15px;margin-top:2px}
+  .hero-next-remain b{color:var(--gold);font-size:19px}
+  .hero-bar{height:14px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:10px}
+  .hero-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f59e0b);border-radius:99px}
+  .hero-pct{font-size:12px;color:var(--muted);margin-top:5px;text-align:right;font-variant-numeric:tabular-nums}
+  .hero-done{font-size:19px;font-weight:800;color:var(--gold);margin-top:6px}
 
   /* stat cards 2x2 */
   .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -54,6 +75,17 @@
   .card .value{font-size:30px;font-weight:800;line-height:1.25;margin-top:2px;font-variant-numeric:tabular-nums}
   .card .value.yen{color:var(--green)}
   .card .sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+  /* month meter */
+  .meter-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+  .meter-row{margin-top:12px}
+  .meter-row:first-of-type{margin-top:6px}
+  .meter-head{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+  .meter-head .cur{color:var(--text);font-weight:700;font-variant-numeric:tabular-nums}
+  .meter-bar{height:12px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:6px}
+  .meter-bar span{display:block;height:100%;background:linear-gradient(90deg,#2563eb,var(--accent));border-radius:99px}
+  .meter-bar span.over{background:linear-gradient(90deg,var(--gold),#f59e0b)}
+  .over-badge{display:inline-block;background:var(--gold);color:#231a00;font-weight:800;font-size:13px;border-radius:99px;padding:3px 12px;margin-left:8px}
 
   /* daily cards */
   .day{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden}
@@ -85,18 +117,28 @@
   .ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   @media (max-width:380px){.ach-grid{grid-template-columns:1fr}}
   .ach{position:relative;display:flex;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px}
-  .ach.unlocked{border-color:var(--gold);background:linear-gradient(160deg,#232a16,#141f36 55%)}
-  .ach-icon{font-size:26px;line-height:1.2;flex:none}
-  .ach.locked .ach-icon{filter:grayscale(1);opacity:.45}
+  .ach.unlocked{border-color:var(--rarity,#fbbf24);background:linear-gradient(160deg,rgba(251,191,36,.08),#141f36 60%)}
+  .ach-icon{flex:none;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;background:#0e1730;border:2px solid var(--rarity,#243354)}
+  .ach.locked .ach-icon{filter:grayscale(1);opacity:.5}
   .ach-body{flex:1;min-width:0}
   .ach-name{font-size:14px;font-weight:700;line-height:1.35}
+  .rarity{font-size:10px;font-weight:800;letter-spacing:.05em;color:var(--rarity,#93a4bd)}
   .ach-state{font-size:12px;color:var(--gold);margin-top:2px;font-variant-numeric:tabular-nums}
   .ach.locked .ach-state{color:var(--muted)}
   .ach-bar{height:7px;background:#0b1220;border:1px solid var(--border);border-radius:99px;overflow:hidden;margin-top:7px}
   .ach-bar span{display:block;height:100%;background:var(--accent);border-radius:99px}
-  .ach.unlocked .ach-bar span{background:linear-gradient(90deg,var(--gold),#f59e0b)}
+  .ach.unlocked .ach-bar span{background:var(--rarity,#fbbf24)}
   .ach-remain{font-size:12px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
-  .new-badge{position:absolute;top:-7px;right:10px;background:#ef4444;color:#fff;font-size:10px;font-weight:800;border-radius:99px;padding:2px 8px;letter-spacing:.05em;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+  .new-badge{position:absolute;top:-7px;right:10px;background:var(--red);color:#fff;font-size:10px;font-weight:800;border-radius:99px;padding:2px 8px;letter-spacing:.05em;box-shadow:0 2px 6px rgba(0,0,0,.4);z-index:2}
+
+  /* records （自己ベスト / ストリーク) */
+  .rec-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .rec{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px}
+  .rec .r-label{font-size:12px;color:var(--muted)}
+  .rec .r-value{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3;margin-top:2px}
+  .rec .r-value small{font-size:13px;font-weight:400;color:var(--muted)}
+  .rec .r-sub{font-size:12px;color:var(--gold);margin-top:2px}
+  .rec.wide{grid-column:1 / -1}
 
   /* trend */
   .trend-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:13px}
@@ -111,7 +153,7 @@
   select{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:14px}
   .work{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:8px;align-items:flex-start}
   .rank{flex:none;width:30px;height:30px;border-radius:50%;background:#0e1730;border:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
-  .work:nth-child(1) .rank,.work:nth-child(2) .rank,.work:nth-child(3) .rank{border-color:var(--gold);color:var(--gold)}
+  .work.top .rank{border-color:var(--gold);color:var(--gold)}
   .work-main{flex:1;min-width:0}
   .work .title{font-size:15px;font-weight:600;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .work .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:5px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -130,14 +172,22 @@
 </header>
 <main>
   <section class="level-card" id="level"></section>
+  <section class="hero hero-today" id="today"></section>
+  <section class="hero hero-next" id="next"></section>
   <div class="cards" id="totals"></div>
+
+  <h2>先月超えチャレンジ<span class="h-sub">DMM月間</span></h2>
+  <div id="month-meter"></div>
 
   <h2>日別<span class="h-sub">その日の収益とクリック</span></h2>
   <div id="daily"></div>
 
-  <h2>実績<span class="h-sub">ゲーム感覚で解除しよう</span></h2>
+  <h2>実績<span class="h-sub">集めるほど楽しくなる</span></h2>
   <div class="ach-summary" id="ach-summary"></div>
   <div class="ach-grid" id="achievements"></div>
+
+  <h2>記録<span class="h-sub">自己ベストと連続記録</span></h2>
+  <div class="rec-grid" id="records"></div>
 
   <h2>クリック推移<span class="h-sub">1日あたり</span></h2>
   <div id="trend"></div>
@@ -163,11 +213,15 @@ const DOW = ['日','月','火','水','木','金','土'];
 const parseDate = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const fmtDate = s => { const dt = parseDate(s); return `${dt.getMonth() + 1}月${dt.getDate()}日（${DOW[dt.getDay()]}）`; };
 const fmtShort = s => { const dt = parseDate(s); return `${dt.getMonth() + 1}/${dt.getDate()}（${DOW[dt.getDay()]}）`; };
+const fmtMonth = ym => { const [y,m] = ym.split('-').map(Number); return `${y}年${m}月`; };
 let DATA = null;
+let ACH = [];
 
-/* ===== レベル / XP =====
+/* ===== レベル / XP / 称号 =====
    XP = 累計クリック + floor(累計売上金額 / 10)
-   Lv k → k+1 に必要なXPは 200*k（累計: Lv2=200, Lv3=600, Lv4=1200, Lv5=2000, ...） */
+   Lv k → k+1 に必要なXPは 200*k（累計: Lv2=200, Lv3=600, Lv4=1200, Lv5=2000, ...）
+   称号はレベル帯で決まる（10以上は最高称号のまま） */
+const TITLES = ['見習い記録係','駆け出しコレクター','クリック職人','売上ハンター','バズ仕掛け人','数字の魔術師','王座への挑戦者','カリスマ店長','伝説の番人','クリックの神'];
 function computeXP(){
   const t = DATA.totals || {};
   return (t.clicksTotal || 0) + Math.floor((t.salesYen || 0) / 10);
@@ -177,16 +231,59 @@ function computeLevel(xp){
   while (xp >= base + need){ base += need; level++; need = 200 * level; }
   return { level, into: xp - base, span: need, remain: base + need - xp };
 }
+function titleFor(level){ return TITLES[Math.min(level - 1, TITLES.length - 1)]; }
 function renderLevel(){
   const xp = computeXP();
   const lv = computeLevel(xp);
   const pct = Math.min(100, Math.round(lv.into / lv.span * 100));
+  const nextTitle = lv.level < TITLES.length ? TITLES[lv.level] : null;
   document.getElementById('level').innerHTML = `
     <div class="lv-badge"><span class="lv-t">LEVEL</span><span class="lv-n">${lv.level}</span></div>
     <div class="lv-main">
+      <div class="lv-title">Lv.${lv.level} <span class="lv-name">${esc(titleFor(lv.level))}</span></div>
       <div class="lv-row"><span class="xp num">${num(xp)} XP</span><span>次のレベルまで あと <b class="num">${num(lv.remain)} XP</b></span></div>
       <div class="lv-bar"><span style="width:${pct}%"></span></div>
+      ${nextTitle ? `<div class="lv-next-title">次は Lv.${lv.level + 1}「${esc(nextTitle)}」— あと少し！</div>` : `<div class="lv-next-title">最高称号に到達中。その調子で伸ばし続けよう！</div>`}
     </div>`;
+}
+
+/* ===== 今日の成果（最新日） ===== */
+function renderToday(){
+  const el = document.getElementById('today');
+  const rows = [...(DATA.daily || [])].sort((a, b) => b.date.localeCompare(a.date));
+  if (!rows.length){ el.innerHTML = '<div class="hero-label">🌟 今日の成果</div><div class="empty">まだ記録がありません</div>'; return; }
+  const d = rows[0];
+  const rev = d.revenueYen == null
+    ? '<div class="hero-stat"><div class="v">—</div><div class="l">売上（記録待ち）</div></div>'
+    : `<div class="hero-stat"><div class="v green">${yen(d.revenueYen)}</div><div class="l">売上 ${num(d.revenueCount)} 件 🎉</div></div>`;
+  el.innerHTML = `
+    <div class="hero-label">🌟 今日の成果（${fmtDate(d.date)}）</div>
+    <div class="hero-main">
+      <div class="hero-stat"><div class="v">+${num(d.clicks)}</div><div class="l">クリック</div></div>
+      ${rev}
+    </div>`;
+}
+
+/* ===== 次の実績（最も近い未解除を1つ大きく） ===== */
+function remainText(a){
+  const remain = a.target - a.current;
+  return a.yenMode ? yen(remain) : `${num(remain)}${a.unit}`;
+}
+function renderNext(){
+  const el = document.getElementById('next');
+  const locked = ACH.filter(a => !a.unlocked);
+  if (!locked.length){
+    el.innerHTML = '<div class="hero-label">🏆 次の実績</div><div class="hero-done">全実績を解除済み！完全制覇おめでとう 🎉</div>';
+    return;
+  }
+  const next = locked.sort((a, b) => (b.current / b.target) - (a.current / a.target) || (a.target - a.current) - (b.target - b.current))[0];
+  const pct = Math.min(100, Math.round(next.current / next.target * 100));
+  el.innerHTML = `
+    <div class="hero-label">🏆 次の実績まであと少し</div>
+    <div class="hero-next-name">${next.icon} ${esc(next.name)}</div>
+    <div class="hero-next-remain">あと <b>${remainText(next)}</b> で解除！</div>
+    <div class="hero-bar"><span style="width:${pct}%"></span></div>
+    <div class="hero-pct">${num(next.current)} / ${num(next.target)}${next.unit}（${pct}%）</div>`;
 }
 
 /* ===== サマリー 2x2 ===== */
@@ -200,6 +297,45 @@ function renderTotals(){
     <div class="card"><div class="label">売上（計測作品）</div><div class="value yen">${yen(t.salesYen)}</div><div class="sub">${num(t.salesCount)} 件の売上</div></div>
     <div class="card"><div class="label">DMM bob-006 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div><div class="value yen">${yen(bob.monthYen)}</div><div class="sub">${num(bob.monthCount)} 件の売上</div></div>`;
   if (DATA.updatedAt) document.getElementById('updated').textContent = '更新 ' + DATA.updatedAt.slice(5, 10) + ' ' + DATA.updatedAt.slice(11, 16);
+}
+
+/* ===== 先月超えメーター =====
+   先月の実績は overall.history から「その月の最後の行」の monthCount/monthYen を使う。
+   先月データが history に無い場合はセクションごと出さない。 */
+function monthMapFromHistory(){
+  const h = [...((DATA.overall && DATA.overall.history) || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const map = new Map();
+  for (const r of h) map.set(r.date.slice(0, 7), r);
+  return map;
+}
+function renderMonthMeter(){
+  const el = document.getElementById('month-meter');
+  const ov = DATA.overall || {};
+  const bob = (ov.byAfId || []).find(x => x.afId === 'bob-006') || {};
+  const curKey = (ov.date || '').slice(0, 7);
+  if (!curKey || bob.monthCount == null){ el.innerHTML = '<div class="empty">今月のデータがまだありません</div>'; return; }
+  const [cy, cm] = curKey.split('-').map(Number);
+  const prev = new Date(cy, cm - 2, 1);
+  const lastKey = `${prev.getFullYear()}-${String(prev.getMonth() + 1).padStart(2, '0')}`;
+  const last = monthMapFromHistory().get(lastKey);
+  if (!last || !last.monthCount || !last.monthYen){
+    el.innerHTML = `<div class="meter-card"><div class="meter-head"><span>先月（${fmtMonth(lastKey)}）の記録がまだ無いので、今月の数字が最初のベンチマークになります</span></div></div>`;
+    return;
+  }
+  const pctC = bob.monthCount / last.monthCount * 100;
+  const pctY = bob.monthYen / last.monthYen * 100;
+  const bar = (label, cur, lastV, pct, isYen) => `
+    <div class="meter-row">
+      <div class="meter-head"><span>${label}</span><span class="cur">${isYen ? yen(cur) : num(cur) + ' 件'} / 先月 ${isYen ? yen(lastV) : num(lastV) + ' 件'}（${pct.toFixed(1)}%）</span></div>
+      <div class="meter-bar"><span class="${pct >= 100 ? 'over' : ''}" style="width:${Math.min(100, pct)}%"></span></div>
+    </div>`;
+  const exceeded = pctC >= 100 || pctY >= 100;
+  el.innerHTML = `<div class="meter-card">
+    <div class="meter-head"><span>今月（${fmtMonth(curKey)}） vs 先月（${fmtMonth(lastKey)}）</span>${exceeded ? '<span class="over-badge">🎉 先月超え達成！</span>' : ''}</div>
+    ${bar('件数', bob.monthCount, last.monthCount, pctC, false)}
+    ${bar('金額', bob.monthYen, last.monthYen, pctY, true)}
+    ${exceeded ? '' : '<div class="day-sub" style="margin-top:10px">先月超えまであと少し。この調子で積み上げよう！</div>'}
+  </div>`;
 }
 
 /* ===== 日別 ===== */
@@ -232,7 +368,14 @@ function renderDaily(){
 /* ===== 実績 =====
    すべて data.json の実データからフロント側で判定する（日次同期は data.json を差し替えるだけ）。
    解除日はデータから判定できるものだけ表示する（クリック累計は trend の累計推移から、
-   1日クリックと連続記録は daily から。作品数・売上累計・DMM当月は履歴がないため日付なし）。 */
+   1日クリックと連続記録は daily から。作品数・売上累計・DMM当月は履歴がないため日付なし）。
+   レア度はカテゴリ内の難易度で色分け（ブロンズ→シルバー→ゴールド→プラチナ）。 */
+const RARITY = {
+  bronze:   { label: 'ブロンズ', color: '#e09a5f' },
+  silver:   { label: 'シルバー', color: '#c7cede' },
+  gold:     { label: 'ゴールド', color: '#fbbf24' },
+  platinum: { label: 'プラチナ', color: '#67e8f9' }
+};
 function buildAchievements(){
   const t = DATA.totals || {};
   const bob = ((DATA.overall && DATA.overall.byAfId) || []).find(x => x.afId === 'bob-006') || {};
@@ -242,35 +385,36 @@ function buildAchievements(){
   const add = (id, icon, name, current, target, opt = {}) => {
     list.push({ id, icon, name, current: current || 0, target,
       unit: opt.unit || '', yenMode: !!opt.yen, date: opt.date || null,
-      unlocked: (current || 0) >= target });
+      rarity: opt.rarity || 'bronze', unlocked: (current || 0) >= target });
   };
-  // 累計クリック（解除日: trend で初めて到達した日。trend 初日時点で到達済みの場合は不明→null）
   const clickDate = th => {
     if (!trendAsc.length || (trendAsc[0].clicksTotal ?? 0) >= th) return null;
     for (const r of trendAsc){ if ((r.clicksTotal ?? 0) >= th) return r.date; }
     return null;
   };
+  const clickRarity = { 100: 'bronze', 500: 'silver', 1000: 'gold', 5000: 'gold', 10000: 'platinum' };
   for (const th of [100, 500, 1000, 5000, 10000])
-    add('click-' + th, '👆', `累計クリック ${num(th)}`, t.clicksTotal, th, { date: clickDate(th) });
-  // 作品数
+    add('click-' + th, '👆', `累計クリック ${num(th)}`, t.clicksTotal, th, { date: clickDate(th), rarity: clickRarity[th] });
+  const worksRarity = { 50: 'bronze', 100: 'silver', 150: 'gold' };
   for (const th of [50, 100, 150])
-    add('works-' + th, '📚', `作品数 ${th}`, t.worksCount, th, { unit: '作品' });
-  // 売上件数・金額（計測作品の累計）
+    add('works-' + th, '📚', `作品数 ${th}`, t.worksCount, th, { unit: '作品', rarity: worksRarity[th] });
+  const scRarity = { 10: 'bronze', 50: 'silver', 100: 'gold' };
   for (const th of [10, 50, 100])
-    add('sales-count-' + th, '🛒', `売上 ${th}件`, t.salesCount, th, { unit: '件' });
+    add('sales-count-' + th, '🛒', `売上 ${th}件`, t.salesCount, th, { unit: '件', rarity: scRarity[th] });
+  const syRarity = { 10000: 'bronze', 50000: 'silver', 100000: 'platinum' };
   for (const th of [10000, 50000, 100000])
-    add('sales-yen-' + th, '💰', `累計売上 ${yen(th)}`, t.salesYen, th, { yenMode: true });
-  // DMM当月
+    add('sales-yen-' + th, '💰', `累計売上 ${yen(th)}`, t.salesYen, th, { yenMode: true, rarity: syRarity[th] });
+  const dcRarity = { 10: 'bronze', 30: 'silver', 50: 'gold' };
   for (const th of [10, 30, 50])
-    add('dmm-count-' + th, '🎯', `DMM当月 ${th}件`, bob.monthCount, th, { unit: '件' });
+    add('dmm-count-' + th, '🎯', `DMM当月 ${th}件`, bob.monthCount, th, { unit: '件', rarity: dcRarity[th] });
+  const dyRarity = { 10000: 'silver', 30000: 'gold' };
   for (const th of [10000, 30000])
-    add('dmm-yen-' + th, '💴', `DMM当月 ${yen(th)}`, bob.monthYen, th, { yenMode: true });
-  // 1日のクリック
+    add('dmm-yen-' + th, '💴', `DMM当月 ${yen(th)}`, bob.monthYen, th, { yenMode: true, rarity: dyRarity[th] });
   const maxClicks = dailyAsc.reduce((m, r) => Math.max(m, r.clicks ?? 0), 0);
   const dailyDate = th => { for (const r of dailyAsc){ if ((r.clicks ?? 0) >= th) return r.date; } return null; };
+  const dclRarity = { 50: 'bronze', 100: 'gold' };
   for (const th of [50, 100])
-    add('daily-click-' + th, '📈', `1日のクリック ${th} 突破`, maxClicks, th, { date: dailyDate(th) });
-  // 売上のあった日の連続（daily の日付が暦日で連続し、収益 > 0 の日）
+    add('daily-click-' + th, '📈', `1日のクリック ${th} 突破`, maxClicks, th, { date: dailyDate(th), rarity: dclRarity[th] });
   let best = 0, cur = 0, prev = null; const reach = {};
   for (const r of dailyAsc){
     const day = parseDate(r.date);
@@ -281,40 +425,87 @@ function buildAchievements(){
     } else cur = 0;
     prev = day;
   }
+  const stRarity = { 3: 'bronze', 5: 'silver', 7: 'platinum' };
   for (const th of [3, 5, 7])
-    add('streak-' + th, '🔥', `売上 ${th}日連続`, best, th, { unit: '日', date: reach[th] || null });
+    add('streak-' + th, '🔥', `売上 ${th}日連続`, best, th, { unit: '日', date: reach[th] || null, rarity: stRarity[th] });
   return list;
 }
 function renderAchievements(){
-  const list = buildAchievements();
-  const unlockedIds = list.filter(a => a.unlocked).map(a => a.id);
-  // 新規解除の検出（前回見た状態と比較。初回は静かに記録だけする）
+  const unlockedIds = ACH.filter(a => a.unlocked).map(a => a.id);
   let fresh = new Set();
   try {
     const raw = localStorage.getItem('clickledger_seen_achievements_v1');
     if (raw){ const seen = new Set(JSON.parse(raw)); fresh = new Set(unlockedIds.filter(id => !seen.has(id))); }
     localStorage.setItem('clickledger_seen_achievements_v1', JSON.stringify(unlockedIds));
   } catch (e) { /* localStorage が使えない環境では NEW 表示なし */ }
+  const goldPlus = ACH.filter(a => a.unlocked && (a.rarity === 'gold' || a.rarity === 'platinum')).length;
   document.getElementById('ach-summary').innerHTML =
-    `解除済み <b>${unlockedIds.length}</b> / ${list.length} 実績`;
-  document.getElementById('achievements').innerHTML = list.map(a => {
+    `実績 <b>${unlockedIds.length}</b> / ${ACH.length} 解除${goldPlus ? ` ・ ゴールド以上 ${goldPlus} 個獲得中 ✨` : ''}`;
+  document.getElementById('achievements').innerHTML = ACH.map(a => {
+    const r = RARITY[a.rarity] || RARITY.bronze;
     const pct = Math.min(100, Math.round(a.current / a.target * 100));
-    const remain = a.target - a.current;
-    const remainText = a.yenMode ? `あと ${yen(remain)}` : `あと ${num(remain)}${a.unit}`;
     const state = a.unlocked
       ? (a.date ? `${fmtShort(a.date)} 解除` : '解除済み')
       : `進捗 ${num(a.current)} / ${num(a.target)}${a.unit}`;
-    return `<div class="ach ${a.unlocked ? 'unlocked' : 'locked'}">
+    return `<div class="ach ${a.unlocked ? 'unlocked' : 'locked'}" style="--rarity:${r.color}">
       ${fresh.has(a.id) ? '<span class="new-badge">NEW</span>' : ''}
       <div class="ach-icon">${a.icon}</div>
       <div class="ach-body">
         <div class="ach-name">${esc(a.name)}</div>
+        <div class="rarity">${r.label}</div>
         <div class="ach-state">${state}</div>
         <div class="ach-bar"><span style="width:${a.unlocked ? 100 : pct}%"></span></div>
-        ${a.unlocked ? '' : `<div class="ach-remain">${remainText}</div>`}
+        ${a.unlocked ? '' : `<div class="ach-remain">あと ${remainText(a)}</div>`}
       </div>
     </div>`;
   }).join('');
+}
+
+/* ===== 記録（自己ベスト / 連続記録） =====
+   月間ベストは overall.history の「その月の最後の行」の monthYen が最大の月。
+   ストリークは最新日を起点にした現在の連続を優先表示し、途切れている場合は
+   最高記録＋前向きな一言に切り替える（責める文面は出さない）。 */
+function renderRecords(){
+  const el = document.getElementById('records');
+  const asc = [...(DATA.daily || [])].sort((a, b) => a.date.localeCompare(b.date));
+  if (!asc.length){ el.innerHTML = '<div class="empty">まだ記録がありません</div>'; return; }
+  const bestClick = asc.reduce((b, r) => (r.clicks ?? -1) > (b ? (b.clicks ?? -1) : -1) ? r : b, null);
+  const bestRev = asc.reduce((b, r) => (r.revenueYen ?? -1) > (b ? (b.revenueYen ?? -1) : -1) ? r : b, null);
+  const byMonth = monthMapFromHistory();
+  let bestMonth = null;
+  for (const [m, r] of byMonth){ if (!bestMonth || (r.monthYen ?? 0) > (bestMonth.row.monthYen ?? 0)) bestMonth = { month: m, row: r }; }
+  // 売上ストリーク（現在 / 最高）
+  let bestSales = 0, curSales = 0, prev = null;
+  for (const r of asc){
+    const day = parseDate(r.date);
+    if (r.revenueYen != null && r.revenueYen > 0){
+      curSales = (prev && (day - prev) / 86400000 === 1) ? curSales + 1 : 1;
+      bestSales = Math.max(bestSales, curSales);
+    } else curSales = 0;
+    prev = day;
+  }
+  // クリック前日超えストリーク（増加回数の連続。日数換算は +1 日）
+  let bestUp = 0, curUp = 0;
+  for (let i = 1; i < asc.length; i++){
+    const c = asc[i].clicks, p = asc[i - 1].clicks;
+    if (c != null && p != null && c > p){ curUp++; bestUp = Math.max(bestUp, curUp); } else curUp = 0;
+  }
+  const salesStreakHtml = curSales > 0
+    ? `<div class="r-value">🔥 ${curSales}日連続</div><div class="r-sub">売上が出た日が続いています。この波に乗ろう！</div>`
+    : (bestSales > 0
+      ? `<div class="r-value">🔥 最高 ${bestSales}日連続</div><div class="r-sub">記録更新まであと少し。今日からまた積み上げよう！</div>`
+      : `<div class="r-value">🔥 挑戦中</div><div class="r-sub">売上が続けば記録スタート！</div>`);
+  const upStreakHtml = curUp > 0
+    ? `<div class="r-value">📈 ${curUp + 1}日連続</div><div class="r-sub">クリックが前日超えを続けています！</div>`
+    : (bestUp > 0
+      ? `<div class="r-value">📈 最高 ${bestUp + 1}日連続</div><div class="r-sub">前日超え連続の記録更新を狙おう！</div>`
+      : `<div class="r-value">📈 挑戦中</div><div class="r-sub">前日超えが続くと記録になります</div>`);
+  el.innerHTML = `
+    <div class="rec"><div class="r-label">📈 1日のクリック最高</div><div class="r-value">${num(bestClick.clicks)}</div><div class="r-sub">${fmtDate(bestClick.date)} の記録</div></div>
+    <div class="rec"><div class="r-label">💰 1日の売上最高</div><div class="r-value">${yen(bestRev.revenueYen)} <small>${num(bestRev.revenueCount)} 件</small></div><div class="r-sub">${fmtDate(bestRev.date)} の記録</div></div>
+    ${bestMonth ? `<div class="rec"><div class="r-label">🏅 月間売上ベスト</div><div class="r-value">${yen(bestMonth.row.monthYen)} <small>${num(bestMonth.row.monthCount)} 件</small></div><div class="r-sub">${fmtMonth(bestMonth.month)} の記録</div></div>` : ''}
+    <div class="rec"><div class="r-label">売上ストリーク</div>${salesStreakHtml}</div>
+    <div class="rec wide"><div class="r-label">クリック前日超えストリーク</div>${upStreakHtml}</div>`;
 }
 
 /* ===== クリック推移（1日あたり = 累計の差分） ===== */
@@ -339,7 +530,7 @@ function renderWorks(){
   const key = document.getElementById('sort').value;
   const rows = [...(DATA.works || [])].sort((a, b) => (b[key] ?? -1) - (a[key] ?? -1));
   document.getElementById('works').innerHTML = rows.map((w, i) => `
-    <div class="work">
+    <div class="work${i < 3 ? ' top' : ''}">
       <span class="rank">${i + 1}</span>
       <div class="work-main">
         <div class="title">${esc(w.title)}</div>
@@ -356,7 +547,9 @@ function renderWorks(){
 
 fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
   DATA = d;
-  renderLevel(); renderTotals(); renderDaily(); renderAchievements(); renderTrend(); renderWorks();
+  ACH = buildAchievements();
+  renderLevel(); renderToday(); renderNext(); renderTotals(); renderMonthMeter();
+  renderDaily(); renderAchievements(); renderRecords(); renderTrend(); renderWorks();
   document.getElementById('sort').addEventListener('change', renderWorks);
 }).catch(() => {
   document.getElementById('daily').innerHTML = '<div class="empty">データを読み込めませんでした</div>';

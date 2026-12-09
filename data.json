@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-08T10:06:19+09:00",
+ "updatedAt": "2026-12-09T10:06:16+09:00",
  "status": {
-  "igCheckedAt": "2026-12-08T00:13:37.475Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-09T00:14:19.626Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied / content.read）ため、再生数などの指標を取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-08T00:10:39.978Z",
+  "lastRefreshAt": "2026-12-09T00:10:43.043Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-08T01:04:49.047Z",
-  "today": "2026-12-08"
+  "salesSyncedAt": "2026-12-09T01:06:02.280Z",
+  "today": "2026-12-09"
  },
  "totals": {
-  "clicksDelta": 16,
+  "clicksDelta": 12,
   "clicksToday": 0,
-  "clicksTotal": 1792,
+  "clicksTotal": 1804,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -24,7 +24,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 144
+  "worksCount": 166
  },
  "overall": {
   "byAfId": [
@@ -51,16 +51,16 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 1,
-    "dayYen": 231,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": 32,
     "monthYen": 8989
    }
   ],
   "categoryMonthCount": 22,
   "categoryMonthYen": 1044,
-  "clicksMonth": 2797,
-  "date": "2026-12-08",
+  "clicksMonth": 3155,
+  "date": "2026-12-09",
   "directMonthCount": 7,
   "directMonthYen": 2145,
   "history": [
@@ -126,6 +126,13 @@
     "dayYen": 231,
     "monthCount": 32,
     "monthYen": 8989
+   },
+   {
+    "date": "2026-12-09",
+    "dayCount": 0,
+    "dayYen": 0,
+    "monthCount": 32,
+    "monthYen": 8989
    }
   ],
   "monthCount": 32,
@@ -134,12 +141,12 @@
   "productMonthYen": null,
   "serviceMonthCount": 3,
   "serviceMonthYen": 5800,
-  "todayCount": 1,
-  "todayYen": 231,
+  "todayCount": 0,
+  "todayYen": 0,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 1,
-  "untrackedTodayYen": 231
+  "untrackedTodayCount": 0,
+  "untrackedTodayYen": 0
  },
  "trend": [
   {
@@ -201,9 +208,22 @@
   {
    "clicksTotal": 1792,
    "date": "2026-12-08"
+  },
+  {
+   "clicksTotal": 1804,
+   "date": "2026-12-09"
   }
  ],
  "daily": [
+  {
+   "clicks": 12,
+   "date": "2026-12-09",
+   "products": [],
+   "revenueCount": 0,
+   "revenueYen": 0,
+   "trackedCount": 0,
+   "trackedYen": 0
+  },
   {
    "clicks": 16,
    "date": "2026-12-08",
@@ -598,7 +618,7 @@
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m3011",
    "clicksTotal": 173,
-   "clicksWeek": 14,
+   "clicksWeek": 13,
    "clicksToday": 0,
    "salesCount": 2,
    "salesYen": 290
@@ -675,7 +695,7 @@
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m3024",
    "clicksTotal": 118,
-   "clicksWeek": 10,
+   "clicksWeek": 9,
    "clicksToday": 0,
    "salesCount": 2,
    "salesYen": 462
@@ -718,8 +738,8 @@
    "title": "怪盗シャテーニュ二世〜機械アクメに散る純潔〜",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m3035",
-   "clicksTotal": 25,
-   "clicksWeek": 5,
+   "clicksTotal": 26,
+   "clicksWeek": 6,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -773,8 +793,8 @@
    "title": "瞳キラキラ願いごと",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m3057",
-   "clicksTotal": 156,
-   "clicksWeek": 40,
+   "clicksTotal": 157,
+   "clicksWeek": 35,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -928,7 +948,7 @@
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4128",
    "clicksTotal": 3,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1059,8 +1079,8 @@
    "title": "Last Layout",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4005",
-   "clicksTotal": 73,
-   "clicksWeek": 5,
+   "clicksTotal": 75,
+   "clicksWeek": 7,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1236,7 +1256,7 @@
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m5003",
    "clicksTotal": 24,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1280,7 +1300,7 @@
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m5022",
    "clicksTotal": 6,
-   "clicksWeek": 5,
+   "clicksWeek": 4,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1378,8 +1398,8 @@
    "title": "お客さんにはしないコト（単話）",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m5072",
-   "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksTotal": 5,
+   "clicksWeek": 4,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1467,7 +1487,7 @@
    "account": "@mtten_8ix_eigght",
    "shortUrl": "https://is.gd/b6m5102",
    "clicksTotal": 25,
-   "clicksWeek": 4,
+   "clicksWeek": 3,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1478,7 +1498,7 @@
    "account": "@mtten_8ix_eigght",
    "shortUrl": "https://is.gd/b6m5103",
    "clicksTotal": 8,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1488,8 +1508,8 @@
    "title": "白百合と黒鴉〜清楚令嬢は冷酷公爵に嫁ぎたい〜（単話）",
    "account": "@mtten_8ix_eigght",
    "shortUrl": "https://is.gd/b6m5104",
-   "clicksTotal": 13,
-   "clicksWeek": 6,
+   "clicksTotal": 14,
+   "clicksWeek": 5,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1500,7 +1520,7 @@
    "account": "@mtten_8ix_eigght",
    "shortUrl": "https://is.gd/b6m5105",
    "clicksTotal": 6,
-   "clicksWeek": 6,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1511,7 +1531,7 @@
    "account": "@mtten_8ix_eigght",
    "shortUrl": "https://is.gd/b6m5106",
    "clicksTotal": 8,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1642,8 +1662,8 @@
    "title": "バス停ふぁっきゅー！",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m6183",
-   "clicksTotal": 2,
-   "clicksWeek": 2,
+   "clicksTotal": 3,
+   "clicksWeek": 3,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1654,7 +1674,7 @@
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4158",
    "clicksTotal": 3,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1664,8 +1684,8 @@
    "title": "すきあり",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m6104",
-   "clicksTotal": 6,
-   "clicksWeek": 6,
+   "clicksTotal": 7,
+   "clicksWeek": 5,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1708,8 +1728,8 @@
    "title": "恋人をいいなりにする指輪を手に入れた話 前編",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m6193",
-   "clicksTotal": 2,
-   "clicksWeek": 2,
+   "clicksTotal": 3,
+   "clicksWeek": 3,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1775,7 +1795,7 @@
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m6113",
    "clicksTotal": 9,
-   "clicksWeek": 9,
+   "clicksWeek": 6,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1785,8 +1805,8 @@
    "title": "白昼夢",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m6176",
-   "clicksTotal": 4,
-   "clicksWeek": 4,
+   "clicksTotal": 5,
+   "clicksWeek": 5,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1796,8 +1816,8 @@
    "title": "神咲主任の日常",
    "account": "@lara307025",
    "shortUrl": "https://is.gd/b6m6124",
-   "clicksTotal": 7,
-   "clicksWeek": 7,
+   "clicksTotal": 8,
+   "clicksWeek": 8,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -1873,8 +1893,8 @@
    "title": "Secret Garden",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4176",
-   "clicksTotal": 6,
-   "clicksWeek": 6,
+   "clicksTotal": 7,
+   "clicksWeek": 7,
    "clicksToday": 0,
    "salesCount": null,
    "salesYen": null
@@ -2162,6 +2182,248 @@
    "clicksTotal": 2,
    "clicksWeek": 2,
    "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7073",
+   "title": "僕の理想のメイド様（単話）",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7073",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7037",
+   "title": "ふたり足踏み",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7037",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7001",
+   "title": "フラストレーション",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7001",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7039",
+   "title": "弱体魔法には勝てなかったよ",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7039",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7074",
+   "title": "街で困っている所を助けていただきまして",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7074",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7080",
+   "title": "お花畑でキノコさがし",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7080",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7006",
+   "title": "…（not）because of romance only（単話）",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7006",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7004",
+   "title": "卵焼きがおいしい店",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7004",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7058",
+   "title": "「ア●コも洗ってあげますね…？」看護師とお風呂でくちゅくちゅ本気SEX",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7058",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7007",
+   "title": "落下流水",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7007",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7014",
+   "title": "メリーさんは愛されたい",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7014",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7086",
+   "title": "上手にデキました",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7086",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7015",
+   "title": "乾くまでのあいだに",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7015",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7042",
+   "title": "きっと初恋",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7042",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7045",
+   "title": "免許合宿で運命の出会いをしちゃった話",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7045",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7053",
+   "title": "インプレッション（単話）",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7053",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7044",
+   "title": "もう一度、してみたい。",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7044",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7048",
+   "title": "隻腕女剣士―武士道無惨伝―",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7048",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7096",
+   "title": "会社ズル休み！あまあまエッチ",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7096",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7110",
+   "title": "食べちゃっていいですか",
+   "account": "@lara307025",
+   "shortUrl": "https://is.gd/b6m7110",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7136",
+   "title": "めすまま",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7136",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7150",
+   "title": "濡れる、溺れる、それは恋。【デジタル特装版】",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7150",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   }

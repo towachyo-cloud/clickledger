@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-10T23:45:47+09:00",
+ "updatedAt": "2026-12-11T00:45:45+09:00",
  "status": {
-  "igCheckedAt": "2026-12-10T13:47:52.394Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-10T14:47:11.718Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標は取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-10T13:46:12.550Z",
+  "lastRefreshAt": "2026-12-10T14:45:49.971Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
   "salesSyncedAt": "2026-12-10T13:12:30.608Z",
-  "today": "2026-12-10"
+  "today": "2026-12-11"
  },
  "totals": {
-  "clicksDelta": 7,
-  "clicksToday": 22,
+  "clicksDelta": 6,
+  "clicksToday": 1,
   "clicksTotal": 1857,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": 0,
+  "salesTodayCount": null,
   "salesTodayPartial": false,
-  "salesTodayYen": 0,
+  "salesTodayYen": null,
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
@@ -51,8 +51,8 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 2,
-    "dayYen": 364,
+    "dayCount": null,
+    "dayYen": null,
     "monthCount": 36,
     "monthYen": 11318
    }
@@ -148,12 +148,12 @@
   "productMonthYen": null,
   "serviceMonthCount": 4,
   "serviceMonthYen": 7600,
-  "todayCount": 2,
-  "todayYen": 364,
+  "todayCount": null,
+  "todayYen": null,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 2,
-  "untrackedTodayYen": 364
+  "untrackedTodayCount": null,
+  "untrackedTodayYen": null
  },
  "trend": [
   {
@@ -223,9 +223,22 @@
   {
    "clicksTotal": 1857,
    "date": "2026-12-10"
+  },
+  {
+   "clicksTotal": 1351,
+   "date": "2026-12-11"
   }
  ],
  "daily": [
+  {
+   "clicks": 0,
+   "date": "2026-12-11",
+   "products": [],
+   "revenueCount": null,
+   "revenueYen": null,
+   "trackedCount": null,
+   "trackedYen": null
+  },
   {
    "clicks": 7,
    "date": "2026-12-10",
@@ -1355,7 +1368,7 @@
    "shortUrl": "https://is.gd/b6m5039",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1366,18 +1379,18 @@
    "shortUrl": "https://is.gd/b6m5029",
    "clicksTotal": 13,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
   {
    "slug": "b6m5026",
-   "title": "納得いかねぇ！！",
+   "title": "納得いかねぇ！!",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b6m5026",
    "clicksTotal": 43,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1388,7 +1401,7 @@
    "shortUrl": "https://is.gd/b6m5033",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1399,7 +1412,7 @@
    "shortUrl": "https://is.gd/b6m5040",
    "clicksTotal": 6,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1410,7 +1423,7 @@
    "shortUrl": "https://is.gd/b6m5042",
    "clicksTotal": 36,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1421,7 +1434,7 @@
    "shortUrl": "https://is.gd/b6m5048",
    "clicksTotal": 6,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1432,7 +1445,7 @@
    "shortUrl": "https://is.gd/b6m5043",
    "clicksTotal": 5,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1443,7 +1456,7 @@
    "shortUrl": "https://is.gd/b6m5072",
    "clicksTotal": 5,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1454,7 +1467,7 @@
    "shortUrl": "https://is.gd/b6m5075",
    "clicksTotal": 5,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1465,7 +1478,7 @@
    "shortUrl": "https://is.gd/b6m5070",
    "clicksTotal": 4,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1476,7 +1489,7 @@
    "shortUrl": "https://is.gd/b6m5065",
    "clicksTotal": 11,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1487,7 +1500,7 @@
    "shortUrl": "https://is.gd/b6m5088",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1498,7 +1511,7 @@
    "shortUrl": "https://is.gd/b6m5097",
    "clicksTotal": 6,
    "clicksWeek": 4,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1509,7 +1522,7 @@
    "shortUrl": "https://is.gd/b6m5091",
    "clicksTotal": 5,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1520,7 +1533,7 @@
    "shortUrl": "https://is.gd/b6m5101",
    "clicksTotal": 4,
    "clicksWeek": 4,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1531,7 +1544,7 @@
    "shortUrl": "https://is.gd/b6m5102",
    "clicksTotal": 25,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1542,7 +1555,7 @@
    "shortUrl": "https://is.gd/b6m5103",
    "clicksTotal": 8,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1553,7 +1566,7 @@
    "shortUrl": "https://is.gd/b6m5104",
    "clicksTotal": 14,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1564,7 +1577,7 @@
    "shortUrl": "https://is.gd/b6m5105",
    "clicksTotal": 6,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1575,7 +1588,7 @@
    "shortUrl": "https://is.gd/b6m5106",
    "clicksTotal": 8,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1586,7 +1599,7 @@
    "shortUrl": "https://is.gd/b6m5107",
    "clicksTotal": 30,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1597,7 +1610,7 @@
    "shortUrl": "https://is.gd/b6m5108",
    "clicksTotal": 13,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1608,7 +1621,7 @@
    "shortUrl": "https://is.gd/b6m5109",
    "clicksTotal": 10,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1619,7 +1632,7 @@
    "shortUrl": "https://is.gd/b6m5110",
    "clicksTotal": 9,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1630,7 +1643,7 @@
    "shortUrl": "https://is.gd/b6m5111",
    "clicksTotal": 7,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1641,7 +1654,7 @@
    "shortUrl": "https://is.gd/b6m5112",
    "clicksTotal": 8,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1652,7 +1665,7 @@
    "shortUrl": "https://is.gd/b6m5113",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1663,7 +1676,7 @@
    "shortUrl": "https://is.gd/b6m5114",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1674,7 +1687,7 @@
    "shortUrl": "https://is.gd/b6m5115",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1685,7 +1698,7 @@
    "shortUrl": "https://is.gd/b6m6128",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1696,7 +1709,7 @@
    "shortUrl": "https://is.gd/b6m6142",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1707,7 +1720,7 @@
    "shortUrl": "https://is.gd/b6m6183",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1718,7 +1731,7 @@
    "shortUrl": "https://is.gd/b6m4158",
    "clicksTotal": 3,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1729,7 +1742,7 @@
    "shortUrl": "https://is.gd/b6m6104",
    "clicksTotal": 7,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1740,7 +1753,7 @@
    "shortUrl": "https://is.gd/b6m6173",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1751,7 +1764,7 @@
    "shortUrl": "https://is.gd/b6m6122",
    "clicksTotal": 4,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1762,7 +1775,7 @@
    "shortUrl": "https://is.gd/b6m5116",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1773,7 +1786,7 @@
    "shortUrl": "https://is.gd/b6m6193",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1784,7 +1797,7 @@
    "shortUrl": "https://is.gd/b6m6147",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1795,7 +1808,7 @@
    "shortUrl": "https://is.gd/b6m4172",
    "clicksTotal": 4,
    "clicksWeek": 3,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1806,7 +1819,7 @@
    "shortUrl": "https://is.gd/b6m6123",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1817,7 +1830,7 @@
    "shortUrl": "https://is.gd/b6m6174",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1828,7 +1841,7 @@
    "shortUrl": "https://is.gd/b6m5117",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1839,7 +1852,7 @@
    "shortUrl": "https://is.gd/b6m6113",
    "clicksTotal": 9,
    "clicksWeek": 6,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1850,7 +1863,7 @@
    "shortUrl": "https://is.gd/b6m6176",
    "clicksTotal": 5,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1861,7 +1874,7 @@
    "shortUrl": "https://is.gd/b6m6124",
    "clicksTotal": 8,
    "clicksWeek": 8,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1872,7 +1885,7 @@
    "shortUrl": "https://is.gd/b6m6117",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1883,7 +1896,7 @@
    "shortUrl": "https://is.gd/b6m4171",
    "clicksTotal": 5,
    "clicksWeek": 3,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1894,7 +1907,7 @@
    "shortUrl": "https://is.gd/b6m5118",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1905,7 +1918,7 @@
    "shortUrl": "https://is.gd/b6m6181",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1916,7 +1929,7 @@
    "shortUrl": "https://is.gd/b6m6118",
    "clicksTotal": 6,
    "clicksWeek": 4,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1927,7 +1940,7 @@
    "shortUrl": "https://is.gd/b6m6130",
    "clicksTotal": 4,
    "clicksWeek": 4,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1938,7 +1951,7 @@
    "shortUrl": "https://is.gd/b6m4176",
    "clicksTotal": 8,
    "clicksWeek": 5,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1949,7 +1962,7 @@
    "shortUrl": "https://is.gd/b6m5121",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1960,7 +1973,7 @@
    "shortUrl": "https://is.gd/b6m4179",
    "clicksTotal": 8,
    "clicksWeek": 8,
-   "clicksToday": 2,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1971,7 +1984,7 @@
    "shortUrl": "https://is.gd/b6m6131",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1982,7 +1995,7 @@
    "shortUrl": "https://is.gd/b6m6133",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -1993,18 +2006,18 @@
    "shortUrl": "https://is.gd/b6m5122",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
   {
    "slug": "b6m4188",
-   "title": "りょこまるに差されたい！？",
+   "title": "りょこまるに差されたい！?",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4188",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2015,7 +2028,7 @@
    "shortUrl": "https://is.gd/b6m4190",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2026,7 +2039,7 @@
    "shortUrl": "https://is.gd/b6m5123",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2037,7 +2050,7 @@
    "shortUrl": "https://is.gd/b6m6138",
    "clicksTotal": 4,
    "clicksWeek": 4,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2048,7 +2061,7 @@
    "shortUrl": "https://is.gd/b6m4189",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2059,7 +2072,7 @@
    "shortUrl": "https://is.gd/b6m5125",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2070,7 +2083,7 @@
    "shortUrl": "https://is.gd/b6m5126",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2081,7 +2094,7 @@
    "shortUrl": "https://is.gd/b6m4197",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2092,7 +2105,7 @@
    "shortUrl": "https://is.gd/b6m5127",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2103,7 +2116,7 @@
    "shortUrl": "https://is.gd/b6m5129",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2114,7 +2127,7 @@
    "shortUrl": "https://is.gd/b6m5130",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2125,7 +2138,7 @@
    "shortUrl": "https://is.gd/b6m4210",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2136,7 +2149,7 @@
    "shortUrl": "https://is.gd/b6m4215",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2147,7 +2160,7 @@
    "shortUrl": "https://is.gd/b6m4226",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2158,7 +2171,7 @@
    "shortUrl": "https://is.gd/b6m5119",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2169,7 +2182,7 @@
    "shortUrl": "https://is.gd/b6m5124",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2180,7 +2193,7 @@
    "shortUrl": "https://is.gd/b6m5128",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2191,7 +2204,7 @@
    "shortUrl": "https://is.gd/b6m4232",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2202,7 +2215,7 @@
    "shortUrl": "https://is.gd/b6m4247",
    "clicksTotal": 6,
    "clicksWeek": 6,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2213,7 +2226,7 @@
    "shortUrl": "https://is.gd/b6m4239",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2224,7 +2237,7 @@
    "shortUrl": "https://is.gd/b6m5120",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2235,7 +2248,7 @@
    "shortUrl": "https://is.gd/b6m7073",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2246,7 +2259,7 @@
    "shortUrl": "https://is.gd/b6m7037",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2257,7 +2270,7 @@
    "shortUrl": "https://is.gd/b6m7001",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2268,7 +2281,7 @@
    "shortUrl": "https://is.gd/b6m7039",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2279,7 +2292,7 @@
    "shortUrl": "https://is.gd/b6m7074",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2290,7 +2303,7 @@
    "shortUrl": "https://is.gd/b6m7080",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2301,7 +2314,7 @@
    "shortUrl": "https://is.gd/b6m7006",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2312,7 +2325,7 @@
    "shortUrl": "https://is.gd/b6m7004",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2323,7 +2336,7 @@
    "shortUrl": "https://is.gd/b6m7058",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2334,7 +2347,7 @@
    "shortUrl": "https://is.gd/b6m7007",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 2,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2345,7 +2358,7 @@
    "shortUrl": "https://is.gd/b6m7014",
    "clicksTotal": 3,
    "clicksWeek": 3,
-   "clicksToday": 2,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2356,7 +2369,7 @@
    "shortUrl": "https://is.gd/b6m7086",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2367,7 +2380,7 @@
    "shortUrl": "https://is.gd/b6m7015",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2378,7 +2391,7 @@
    "shortUrl": "https://is.gd/b6m7042",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2389,7 +2402,7 @@
    "shortUrl": "https://is.gd/b6m7045",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2400,7 +2413,7 @@
    "shortUrl": "https://is.gd/b6m7053",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2411,7 +2424,7 @@
    "shortUrl": "https://is.gd/b6m7044",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2422,7 +2435,7 @@
    "shortUrl": "https://is.gd/b6m7048",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2433,7 +2446,7 @@
    "shortUrl": "https://is.gd/b6m7096",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2444,7 +2457,7 @@
    "shortUrl": "https://is.gd/b6m7110",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2455,7 +2468,7 @@
    "shortUrl": "https://is.gd/b6m7136",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2466,7 +2479,7 @@
    "shortUrl": "https://is.gd/b6m7150",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 0,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2477,7 +2490,7 @@
    "shortUrl": "https://is.gd/b7e066",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2488,7 +2501,7 @@
    "shortUrl": "https://is.gd/b7e021",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2499,7 +2512,7 @@
    "shortUrl": "https://is.gd/b7e032",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2510,7 +2523,7 @@
    "shortUrl": "https://is.gd/b7e049",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2521,7 +2534,7 @@
    "shortUrl": "https://is.gd/b7e170",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2532,7 +2545,7 @@
    "shortUrl": "https://is.gd/b7e9151",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2543,7 +2556,7 @@
    "shortUrl": "https://is.gd/b7e230",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2554,7 +2567,7 @@
    "shortUrl": "https://is.gd/b7e9203",
    "clicksTotal": 2,
    "clicksWeek": 2,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2565,7 +2578,7 @@
    "shortUrl": "https://is.gd/b7e292",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2576,7 +2589,7 @@
    "shortUrl": "https://is.gd/b7e399",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2587,7 +2600,7 @@
    "shortUrl": "https://is.gd/b7e413",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2598,7 +2611,7 @@
    "shortUrl": "https://is.gd/b7e414",
    "clicksTotal": 1,
    "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   },
@@ -2607,8 +2620,8 @@
    "title": "むちむち女芸人は業界みんなの肉オナホ",
    "account": null,
    "shortUrl": "https://is.gd/b6m7151",
-   "clicksTotal": null,
-   "clicksWeek": null,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
    "clicksToday": null,
    "salesCount": null,
    "salesYen": null

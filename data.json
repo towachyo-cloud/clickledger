@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-10T22:46:23+09:00",
+ "updatedAt": "2026-12-10T23:45:47+09:00",
  "status": {
-  "igCheckedAt": "2026-12-10T00:14:22.286Z",
+  "igCheckedAt": "2026-12-10T13:47:52.394Z",
   "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿指標を取得できませんでした。",
   "igStatus": "denied",
   "lastRefreshAt": "2026-12-10T13:46:12.550Z",
@@ -24,7 +24,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 178
+  "worksCount": 179
  },
  "overall": {
   "byAfId": [
@@ -1174,7 +1174,7 @@
   },
   {
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！！",
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！!",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4044",
    "clicksTotal": 30,
@@ -2599,6 +2599,17 @@
    "clicksTotal": 1,
    "clicksWeek": 1,
    "clicksToday": 1,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "b6m7151",
+   "title": "むちむち女芸人は業界みんなの肉オナホ",
+   "account": null,
+   "shortUrl": "https://is.gd/b6m7151",
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "clicksToday": null,
    "salesCount": null,
    "salesYen": null
   }

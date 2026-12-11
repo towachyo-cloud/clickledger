@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-11T21:45:50+09:00",
+  "updatedAt": "2026-12-11T22:46:01+09:00",
   "status": {
-    "igCheckedAt": "2026-12-11T11:47:48.837Z",
+    "igCheckedAt": "2026-12-11T12:48:42.431Z",
     "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-11T11:45:53.263Z",
+    "lastRefreshAt": "2026-12-11T12:45:54.169Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-11T07:10:51.697Z",
+    "salesSyncedAt": "2026-12-11T13:08:59.971Z",
     "today": "2026-12-11"
   },
   "totals": {
-    "clicksDelta": 12,
-    "clicksToday": 8,
-    "clicksTotal": 1869,
+    "clicksDelta": 13,
+    "clicksToday": 9,
+    "clicksTotal": 1870,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -51,14 +51,14 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 3,
-        "dayYen": 2531,
-        "monthCount": 39,
-        "monthYen": 13849
+        "dayCount": 4,
+        "dayYen": 2611,
+        "monthCount": 40,
+        "monthYen": 13929
       }
     ],
-    "categoryMonthCount": 23,
-    "categoryMonthYen": 1177,
+    "categoryMonthCount": 24,
+    "categoryMonthYen": 1257,
     "clicksMonth": 4263,
     "date": "2026-12-11",
     "directMonthCount": 11,
@@ -143,24 +143,24 @@
       },
       {
         "date": "2026-12-11",
-        "dayCount": 3,
-        "dayYen": 2531,
-        "monthCount": 39,
-        "monthYen": 13849
+        "dayCount": 4,
+        "dayYen": 2611,
+        "monthCount": 40,
+        "monthYen": 13929
       }
     ],
-    "monthCount": 39,
-    "monthYen": 13849,
+    "monthCount": 40,
+    "monthYen": 13929,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 5,
     "serviceMonthYen": 9400,
-    "todayCount": 3,
-    "todayYen": 2531,
+    "todayCount": 4,
+    "todayYen": 2611,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 3,
-    "untrackedTodayYen": 2531
+    "untrackedTodayCount": 4,
+    "untrackedTodayYen": 2611
   },
   "trend": [
     {
@@ -232,13 +232,13 @@
       "date": "2026-12-10"
     },
     {
-      "clicksTotal": 1869,
+      "clicksTotal": 1870,
       "date": "2026-12-11"
     }
   ],
   "daily": [
     {
-      "clicks": 12,
+      "clicks": 13,
       "date": "2026-12-11",
       "products": [
         {
@@ -249,6 +249,20 @@
           "trackedTitle": null
         },
         {
+          "code": "d_799530",
+          "dayCount": 1,
+          "dayYen": 467,
+          "title": "オトナをナメてるビッチなデカ乳●●がオジさんのアヘらせセックスでイキ狂って●●●●●！孕ませ専用生オナホに堕ちる！ The Motion Anime",
+          "trackedTitle": null
+        },
+        {
+          "code": "oremo609st",
+          "dayCount": 1,
+          "dayYen": 80,
+          "title": "あおいちゃん＆さなちゃん",
+          "trackedTitle": null
+        },
+        {
           "code": "k740aplst08024",
           "dayCount": 1,
           "dayYen": 38,
@@ -256,8 +270,8 @@
           "trackedTitle": null
         }
       ],
-      "revenueCount": 3,
-      "revenueYen": 2531,
+      "revenueCount": 4,
+      "revenueYen": 2611,
       "trackedCount": 0,
       "trackedYen": 0
     },
@@ -2543,9 +2557,9 @@
       "title": "タバコミュニケーションによる好奇心と行動変容",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b7e049",
-      "clicksTotal": 1,
-      "clicksWeek": 1,
-      "clicksToday": 0,
+      "clicksTotal": 2,
+      "clicksWeek": 2,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

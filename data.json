@@ -578,10 +578,10 @@
   "untrackedTodayYen": 2531
  },
  "status": {
-  "igCheckedAt": "2026-12-11T08:49:01.101Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）ため、投稿メトリクスを取得できませんでした。",
+  "igCheckedAt": "2026-12-11T09:46:38.704Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿指標を取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-11T08:45:53.372Z",
+  "lastRefreshAt": "2026-12-11T09:45:53.575Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -677,7 +677,7 @@
    "date": "2026-12-11"
   }
  ],
- "updatedAt": "2026-12-11T18:45:47+09:00",
+ "updatedAt": "2026-12-11T19:45:49+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1216,7 +1216,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
   },
   {
    "account": "@eliane67007",
@@ -1414,7 +1414,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m5026",
    "slug": "b6m5026",
-   "title": "納得いかねぇ！！"
+   "title": "納得いかねぇ！!"
   },
   {
    "account": "@natalia671902",
@@ -2041,7 +2041,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4188",
    "slug": "b6m4188",
-   "title": "りょこまるに差されたい！？"
+   "title": "りょこまるに差されたい！?"
   },
   {
    "account": "@eliane67007",

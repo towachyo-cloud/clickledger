@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T22:46:01+09:00",
+  "updatedAt": "2026-12-11T23:45:50+09:00",
   "status": {
-    "igCheckedAt": "2026-12-11T12:48:42.431Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read denied）。",
+    "igCheckedAt": "2026-12-11T13:50:11.351Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、投稿指標を取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-11T12:45:54.169Z",
+    "lastRefreshAt": "2026-12-11T13:46:05.466Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -13,8 +13,8 @@
   },
   "totals": {
     "clicksDelta": 13,
-    "clicksToday": 9,
-    "clicksTotal": 1870,
+    "clicksToday": 13,
+    "clicksTotal": 1874,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -232,7 +232,7 @@
       "date": "2026-12-10"
     },
     {
-      "clicksTotal": 1870,
+      "clicksTotal": 1874,
       "date": "2026-12-11"
     }
   ],
@@ -2678,9 +2678,9 @@
       "title": "おほ安検査",
       "account": null,
       "shortUrl": "https://is.gd/ig4g002",
-      "clicksTotal": 0,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 1,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2689,9 +2689,9 @@
       "title": "異世界転生したら毎日射精できるというだけで激レア能力者認定された件",
       "account": null,
       "shortUrl": "https://is.gd/ig4g003",
-      "clicksTotal": 0,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 1,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2700,9 +2700,9 @@
       "title": "なんとスライムがおきあがりおしりにはいりたそうにこちらをみている",
       "account": null,
       "shortUrl": "https://is.gd/ig4g007",
-      "clicksTotal": 0,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 1,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2711,9 +2711,9 @@
       "title": "雌ガチャ",
       "account": null,
       "shortUrl": "https://is.gd/ig4g010",
-      "clicksTotal": 0,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 1,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

@@ -19,8 +19,8 @@
      "trackedTitle": null
     }
    ],
-   "revenueCount": 2,
-   "revenueYen": 731,
+   "revenueCount": 3,
+   "revenueYen": 2531,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -466,10 +466,10 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 2,
-    "dayYen": 731,
-    "monthCount": 38,
-    "monthYen": 12049
+    "dayCount": 3,
+    "dayYen": 2531,
+    "monthCount": 39,
+    "monthYen": 13849
    }
   ],
   "categoryMonthCount": 23,
@@ -558,34 +558,34 @@
    },
    {
     "date": "2026-12-11",
-    "dayCount": 2,
-    "dayYen": 731,
-    "monthCount": 38,
-    "monthYen": 12049
+    "dayCount": 3,
+    "dayYen": 2531,
+    "monthCount": 39,
+    "monthYen": 13849
    }
   ],
-  "monthCount": 38,
-  "monthYen": 12049,
+  "monthCount": 39,
+  "monthYen": 13849,
   "productMonthCount": null,
   "productMonthYen": null,
-  "serviceMonthCount": 4,
-  "serviceMonthYen": 7600,
-  "todayCount": 2,
-  "todayYen": 731,
+  "serviceMonthCount": 5,
+  "serviceMonthYen": 9400,
+  "todayCount": 3,
+  "todayYen": 2531,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 2,
-  "untrackedTodayYen": 731
+  "untrackedTodayCount": 3,
+  "untrackedTodayYen": 2531
  },
  "status": {
-  "igCheckedAt": "2026-12-11T05:48:19.561Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（content.read denied / policy_denied）ため、投稿指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-11T06:52:59.092Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（content.read denied）ため、投稿メトリクスを取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-11T05:45:53.379Z",
+  "lastRefreshAt": "2026-12-11T06:46:06.806Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-11T01:05:52.311Z",
+  "salesSyncedAt": "2026-12-11T07:10:51.697Z",
   "today": "2026-12-11"
  },
  "totals": {
@@ -677,7 +677,7 @@
    "date": "2026-12-11"
   }
  ],
- "updatedAt": "2026-12-11T15:46:05+09:00",
+ "updatedAt": "2026-12-11T16:45:49+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2242,7 +2242,7 @@
    "title": "筆おろしデリバリー"
   },
   {
-   "account": null,
+   "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,

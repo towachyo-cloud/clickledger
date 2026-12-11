@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 4,
    "date": "2026-12-11",
    "products": [],
    "revenueCount": null,
@@ -556,10 +556,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-10T20:48:55.212Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）",
+  "igCheckedAt": "2026-12-10T23:49:27.180Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（content.read denied）ため、再生数などの指標を取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-10T21:45:53.867Z",
+  "lastRefreshAt": "2026-12-10T23:45:53.396Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -567,9 +567,9 @@
   "today": "2026-12-11"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 25,
-  "clicksTotal": 1860,
+  "clicksDelta": 4,
+  "clicksToday": 26,
+  "clicksTotal": 1861,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -651,11 +651,11 @@
    "date": "2026-12-10"
   },
   {
-   "clicksTotal": 1860,
+   "clicksTotal": 1861,
    "date": "2026-12-11"
   }
  ],
- "updatedAt": "2026-12-11T06:46:38+09:00",
+ "updatedAt": "2026-12-11T09:03:18+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2012,9 +2012,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 3,
-   "clicksWeek": 3,
+   "clicksToday": 1,
+   "clicksTotal": 4,
+   "clicksWeek": 4,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4188",
@@ -2242,7 +2242,7 @@
    "title": "素晴らしき哉、遠キョリ！"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2253,7 +2253,7 @@
    "title": "僕の理想のメイド様（単話）"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2264,7 +2264,7 @@
    "title": "ふたり足踏み"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2275,7 +2275,7 @@
    "title": "フラストレーション"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2286,7 +2286,7 @@
    "title": "弱体魔法には勝てなかったよ"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2297,7 +2297,7 @@
    "title": "街で困っている所を助けていただきまして"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2308,7 +2308,7 @@
    "title": "お花畑でキノコさがし"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2319,7 +2319,7 @@
    "title": "…（not）because of romance only（単話）"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2330,7 +2330,7 @@
    "title": "卵焼きがおいしい店"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2341,7 +2341,7 @@
    "title": "「ア●コも洗ってあげますね…？」看護師とお風呂でくちゅくちゅ本気SEX"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 2,
    "clicksTotal": 3,
    "clicksWeek": 3,
@@ -2352,7 +2352,7 @@
    "title": "落下流水"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 2,
    "clicksTotal": 3,
    "clicksWeek": 3,
@@ -2374,7 +2374,7 @@
    "title": "上手にデキました"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 1,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2385,7 +2385,7 @@
    "title": "乾くまでのあいだに"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2396,7 +2396,7 @@
    "title": "きっと初恋"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2407,7 +2407,7 @@
    "title": "免許合宿で運命の出会いをしちゃった話"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2418,7 +2418,7 @@
    "title": "インプレッション（単話）"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2429,7 +2429,7 @@
    "title": "もう一度、してみたい。"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2440,7 +2440,7 @@
    "title": "隻腕女剣士―武士道無惨伝―"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2462,7 +2462,7 @@
    "title": "食べちゃっていいですか"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
@@ -2473,7 +2473,7 @@
    "title": "めすまま"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,

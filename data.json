@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 10,
+   "clicks": 11,
    "date": "2026-12-11",
    "products": [
     {
@@ -578,10 +578,10 @@
   "untrackedTodayYen": 731
  },
  "status": {
-  "igCheckedAt": "2026-12-11T01:49:19.139Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）ため、リール指標は取得できませんでした。",
+  "igCheckedAt": "2026-12-11T02:48:57.597Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）ため、投稿指標を取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-11T01:45:53.980Z",
+  "lastRefreshAt": "2026-12-11T02:45:53.012Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -589,9 +589,9 @@
   "today": "2026-12-11"
  },
  "totals": {
-  "clicksDelta": 10,
-  "clicksToday": 6,
-  "clicksTotal": 1867,
+  "clicksDelta": 11,
+  "clicksToday": 7,
+  "clicksTotal": 1868,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -673,11 +673,11 @@
    "date": "2026-12-10"
   },
   {
-   "clicksTotal": 1867,
+   "clicksTotal": 1868,
    "date": "2026-12-11"
   }
  ],
- "updatedAt": "2026-12-11T11:45:48+09:00",
+ "updatedAt": "2026-12-11T12:45:52+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1748,9 +1748,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 3,
-   "clicksWeek": 2,
+   "clicksToday": 1,
+   "clicksTotal": 4,
+   "clicksWeek": 3,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4158",
@@ -2132,7 +2132,7 @@
    "title": "視られてみたいっ！（単話）"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2143,7 +2143,7 @@
    "title": "すきくらべ（単話）"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -2825,7 +2825,7 @@
    "title": "コスプレを見られた32歳が開き直ったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,

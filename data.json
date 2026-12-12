@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T19:46:33+09:00",
+  "updatedAt": "2026-12-12T22:10:42+09:00",
   "status": {
-    "igCheckedAt": "2026-12-12T09:49:00.842Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read denied）。",
+    "igCheckedAt": "2026-12-12T12:49:39.297Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-12T10:46:20.360Z",
+    "lastRefreshAt": "2026-12-12T12:45:53.083Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-12T07:04:51.178Z",
+    "salesSyncedAt": "2026-12-12T13:05:39.036Z",
     "today": "2026-12-12"
   },
   "totals": {
@@ -51,14 +51,14 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 2,
-        "dayYen": 478,
-        "monthCount": 66,
-        "monthYen": 14897
+        "dayCount": 3,
+        "dayYen": 537,
+        "monthCount": 67,
+        "monthYen": 14956
       }
     ],
-    "categoryMonthCount": 48,
-    "categoryMonthYen": 1747,
+    "categoryMonthCount": 49,
+    "categoryMonthYen": 1806,
     "clicksMonth": 4726,
     "date": "2026-12-12",
     "directMonthCount": 13,
@@ -150,24 +150,24 @@
       },
       {
         "date": "2026-12-12",
-        "dayCount": 2,
-        "dayYen": 478,
-        "monthCount": 66,
-        "monthYen": 14897
+        "dayCount": 3,
+        "dayYen": 537,
+        "monthCount": 67,
+        "monthYen": 14956
       }
     ],
-    "monthCount": 66,
-    "monthYen": 14897,
+    "monthCount": 67,
+    "monthYen": 14956,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 5,
     "serviceMonthYen": 9400,
-    "todayCount": 2,
-    "todayYen": 478,
+    "todayCount": 3,
+    "todayYen": 537,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 2,
-    "untrackedTodayYen": 478
+    "untrackedTodayCount": 3,
+    "untrackedTodayYen": 537
   },
   "trend": [
     {
@@ -265,10 +265,17 @@
           "dayYen": 231,
           "title": "ヤバいパパ活から後輩を救った話",
           "trackedTitle": null
+        },
+        {
+          "code": "s011akamj03140",
+          "dayCount": 1,
+          "dayYen": 59,
+          "title": "機械仕掛けの腕",
+          "trackedTitle": null
         }
       ],
-      "revenueCount": 2,
-      "revenueYen": 478,
+      "revenueCount": 3,
+      "revenueYen": 537,
       "trackedCount": 0,
       "trackedYen": 0
     },

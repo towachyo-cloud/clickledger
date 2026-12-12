@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T18:46:03+09:00",
+  "updatedAt": "2026-12-12T19:46:33+09:00",
   "status": {
-    "igCheckedAt": "2026-12-12T08:49:03.389Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）",
+    "igCheckedAt": "2026-12-12T09:49:00.842Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-12T08:45:52.932Z",
+    "lastRefreshAt": "2026-12-12T10:46:20.360Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-12"
   },
   "totals": {
-    "clicksDelta": 5,
-    "clicksToday": 4,
-    "clicksTotal": 1881,
+    "clicksDelta": 7,
+    "clicksToday": 6,
+    "clicksTotal": 1883,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -243,13 +243,13 @@
       "date": "2026-12-11"
     },
     {
-      "clicksTotal": 1881,
+      "clicksTotal": 1883,
       "date": "2026-12-12"
     }
   ],
   "daily": [
     {
-      "clicks": 5,
+      "clicks": 7,
       "date": "2026-12-12",
       "products": [
         {
@@ -2383,9 +2383,9 @@
       "title": "…（not）because of romance only（単話）",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7006",
-      "clicksTotal": 4,
-      "clicksWeek": 4,
-      "clicksToday": 0,
+      "clicksTotal": 5,
+      "clicksWeek": 5,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2460,9 +2460,9 @@
       "title": "きっと初恋",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7042",
-      "clicksTotal": 1,
-      "clicksWeek": 1,
-      "clicksToday": 0,
+      "clicksTotal": 2,
+      "clicksWeek": 2,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

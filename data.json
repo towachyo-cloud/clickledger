@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-12T14:46:15+09:00",
+  "updatedAt": "2026-12-12T16:07:35+09:00",
   "status": {
-    "igCheckedAt": "2026-12-12T04:48:02.111Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）ため、投稿指標を取得できませんでした。",
+    "igCheckedAt": "2026-12-12T06:49:34.493Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-12T04:45:53.951Z",
+    "lastRefreshAt": "2026-12-12T06:45:52.926Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-12T01:05:33.772Z",
+    "salesSyncedAt": "2026-12-12T07:04:51.178Z",
     "today": "2026-12-12"
   },
   "totals": {
-    "clicksDelta": 3,
-    "clicksToday": 2,
-    "clicksTotal": 1879,
+    "clicksDelta": 4,
+    "clicksToday": 3,
+    "clicksTotal": 1880,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -51,18 +51,18 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 0,
-        "dayYen": 0,
-        "monthCount": 64,
-        "monthYen": 14419
+        "dayCount": 2,
+        "dayYen": 478,
+        "monthCount": 66,
+        "monthYen": 14897
       }
     ],
     "categoryMonthCount": 48,
     "categoryMonthYen": 1747,
-    "clicksMonth": 4753,
+    "clicksMonth": 4726,
     "date": "2026-12-12",
-    "directMonthCount": 11,
-    "directMonthYen": 3272,
+    "directMonthCount": 13,
+    "directMonthYen": 3750,
     "history": [
       {
         "date": "2026-11-24",
@@ -150,24 +150,24 @@
       },
       {
         "date": "2026-12-12",
-        "dayCount": 0,
-        "dayYen": 0,
-        "monthCount": 64,
-        "monthYen": 14419
+        "dayCount": 2,
+        "dayYen": 478,
+        "monthCount": 66,
+        "monthYen": 14897
       }
     ],
-    "monthCount": 64,
-    "monthYen": 14419,
+    "monthCount": 66,
+    "monthYen": 14897,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 5,
     "serviceMonthYen": 9400,
-    "todayCount": 0,
-    "todayYen": 0,
+    "todayCount": 2,
+    "todayYen": 478,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 0,
-    "untrackedTodayYen": 0
+    "untrackedTodayCount": 2,
+    "untrackedTodayYen": 478
   },
   "trend": [
     {
@@ -243,17 +243,32 @@
       "date": "2026-12-11"
     },
     {
-      "clicksTotal": 1879,
+      "clicksTotal": 1880,
       "date": "2026-12-12"
     }
   ],
   "daily": [
     {
-      "clicks": 3,
+      "clicks": 4,
       "date": "2026-12-12",
-      "products": [],
-      "revenueCount": 0,
-      "revenueYen": 0,
+      "products": [
+        {
+          "code": "d_671034",
+          "dayCount": 1,
+          "dayYen": 247,
+          "title": "ブラック企業の仮眠室がヤリ部屋になってた話",
+          "trackedTitle": null
+        },
+        {
+          "code": "b915awnmg04061",
+          "dayCount": 1,
+          "dayYen": 231,
+          "title": "ヤバいパパ活から後輩を救った話",
+          "trackedTitle": null
+        }
+      ],
+      "revenueCount": 2,
+      "revenueYen": 478,
       "trackedCount": 0,
       "trackedYen": 0
     },
@@ -2456,9 +2471,9 @@
       "title": "免許合宿で運命の出会いをしちゃった話",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7045",
-      "clicksTotal": 2,
-      "clicksWeek": 2,
-      "clicksToday": 1,
+      "clicksTotal": 3,
+      "clicksWeek": 3,
+      "clicksToday": 2,
       "salesCount": null,
       "salesYen": null
     },

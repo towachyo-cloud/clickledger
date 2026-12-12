@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T16:46:06+09:00",
+  "updatedAt": "2026-12-12T17:46:06+09:00",
   "status": {
-    "igCheckedAt": "2026-12-12T06:49:34.493Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
+    "igCheckedAt": "2026-12-12T07:49:30.522Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（content.read policy_denied）",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-12T06:45:52.926Z",
+    "lastRefreshAt": "2026-12-12T07:45:53.399Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -1258,7 +1258,7 @@
     },
     {
       "slug": "b6m4044",
-      "title": "陰キャJD えみるちゃんはハメてみたい！！！！",
+      "title": "陰キャJD えみるちゃんはハメてみたい！！！!",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4044",
       "clicksTotal": 30,

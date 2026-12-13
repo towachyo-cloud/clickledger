@@ -1,7 +1,7 @@
 {
   "daily": [
     {
-      "clicks": 4,
+      "clicks": 5,
       "date": "2026-12-13",
       "products": [
         {
@@ -780,10 +780,10 @@
     "untrackedTodayYen": 800
   },
   "status": {
-    "igCheckedAt": "2026-12-13T06:48:40.833Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）",
+    "igCheckedAt": "2026-12-13T07:51:15.991Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-13T06:45:53.385Z",
+    "lastRefreshAt": "2026-12-13T07:45:53.571Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -791,9 +791,9 @@
     "today": "2026-12-13"
   },
   "totals": {
-    "clicksDelta": 4,
-    "clicksToday": 1,
-    "clicksTotal": 1889,
+    "clicksDelta": 5,
+    "clicksToday": 2,
+    "clicksTotal": 1890,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -883,11 +883,11 @@
       "date": "2026-12-12"
     },
     {
-      "clicksTotal": 1889,
+      "clicksTotal": 1890,
       "date": "2026-12-13"
     }
   ],
-  "updatedAt": "2026-12-13T16:46:04+09:00",
+  "updatedAt": "2026-12-13T17:46:04+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -902,9 +902,9 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 0,
-      "clicksTotal": 174,
-      "clicksWeek": 2,
+      "clicksToday": 1,
+      "clicksTotal": 175,
+      "clicksWeek": 3,
       "salesCount": 2,
       "salesYen": 290,
       "shortUrl": "https://is.gd/b6m3011",

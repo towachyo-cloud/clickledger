@@ -661,10 +661,10 @@
     "untrackedTodayYen": 231
   },
   "status": {
-    "igCheckedAt": "2026-12-13T01:52:21.570Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、投稿メトリクスは取得できませんでした。",
+    "igCheckedAt": "2026-12-13T02:49:55.938Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-13T01:45:53.515Z",
+    "lastRefreshAt": "2026-12-13T02:45:54.059Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -768,7 +768,7 @@
       "date": "2026-12-13"
     }
   ],
-  "updatedAt": "2026-12-13T11:45:56+09:00",
+  "updatedAt": "2026-12-13T12:45:54+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -2300,7 +2300,7 @@
       "title": "ギャルになるなんて聞いてない！"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 2,
       "clicksWeek": 0,
@@ -2344,7 +2344,7 @@
       "title": "性処理課の川上さん（単話）"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 2,
       "clicksWeek": 0,
@@ -2795,7 +2795,7 @@
       "title": "雌ガチャ"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -2949,7 +2949,7 @@
       "title": "強すぎて恨まれた女格闘家が"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,

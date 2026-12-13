@@ -789,10 +789,10 @@
     "untrackedTodayYen": null
   },
   "status": {
-    "igCheckedAt": "2026-12-13T15:49:50.098Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（policy_denied）。",
+    "igCheckedAt": "2026-12-13T21:52:09.982Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、再生数を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-13T15:46:16.074Z",
+    "lastRefreshAt": "2026-12-13T21:45:53.781Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -812,7 +812,7 @@
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
-    "worksCount": 204
+    "worksCount": 205
   },
   "trend": [
     {
@@ -900,7 +900,7 @@
       "date": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-14T01:45:57+09:00",
+  "updatedAt": "2026-12-14T07:18:52+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -2344,7 +2344,7 @@
       "title": "ライター貸したら童貞卒業できた話"
     },
     {
-      "account": null,
+      "account": "@lara307025",
       "clicksToday": 0,
       "clicksTotal": 2,
       "clicksWeek": 0,
@@ -3145,6 +3145,17 @@
       "shortUrl": "https://is.gd/ig5g021",
       "slug": "ig5g021",
       "title": "天才漫画家の策士な行動が"
+    },
+    {
+      "account": null,
+      "clicksToday": 0,
+      "clicksTotal": 0,
+      "clicksWeek": 0,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/b6m7152",
+      "slug": "b6m7152",
+      "title": "ブラック企業の仮眠室がヤリ部屋になってた話2"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
   "daily": [
     {
+      "clicks": 0,
+      "date": "2026-12-14",
+      "products": [],
+      "revenueCount": null,
+      "revenueYen": null,
+      "trackedCount": null,
+      "trackedYen": null
+    },
+    {
       "clicks": 6,
       "date": "2026-12-13",
       "products": [
@@ -654,8 +663,8 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 19,
-        "dayYen": 1031,
+        "dayCount": null,
+        "dayYen": null,
         "monthCount": 87,
         "monthYen": 16071
       }
@@ -772,34 +781,34 @@
     "productMonthYen": null,
     "serviceMonthCount": 5,
     "serviceMonthYen": 9400,
-    "todayCount": 19,
-    "todayYen": 1031,
+    "todayCount": null,
+    "todayYen": null,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 18,
-    "untrackedTodayYen": 800
+    "untrackedTodayCount": null,
+    "untrackedTodayYen": null
   },
   "status": {
-    "igCheckedAt": "2026-12-13T13:49:36.403Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数を取得できませんでした",
+    "igCheckedAt": "2026-12-13T14:50:59.801Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-13T14:46:18.110Z",
+    "lastRefreshAt": "2026-12-13T15:46:16.074Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
     "salesSyncedAt": "2026-12-13T13:04:52.155Z",
-    "today": "2026-12-13"
+    "today": "2026-12-14"
   },
   "totals": {
-    "clicksDelta": 6,
+    "clicksDelta": 0,
     "clicksToday": 3,
     "clicksTotal": 1891,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
-    "salesTodayCount": 1,
+    "salesTodayCount": null,
     "salesTodayPartial": false,
-    "salesTodayYen": 231,
+    "salesTodayYen": null,
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
@@ -885,9 +894,13 @@
     {
       "clicksTotal": 1891,
       "date": "2026-12-13"
+    },
+    {
+      "clicksTotal": 1891,
+      "date": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-13T23:46:42+09:00",
+  "updatedAt": "2026-12-14T00:46:23+09:00",
   "works": [
     {
       "account": "@eliane67007",

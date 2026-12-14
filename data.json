@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T10:47:59+09:00",
+  "updatedAt": "2026-12-14T11:46:24+09:00",
   "status": {
-    "igCheckedAt": "2026-12-14T01:01:48.914Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）ため、再生数などの指標を取得できませんでした。",
+    "igCheckedAt": "2026-12-14T02:02:28.000Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標は取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-14T00:46:22.294Z",
+    "lastRefreshAt": "2026-12-14T01:46:42.354Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-14"
   },
   "totals": {
-    "clicksDelta": 6,
-    "clicksToday": 2,
-    "clicksTotal": 1897,
+    "clicksDelta": 9,
+    "clicksToday": 5,
+    "clicksTotal": 1900,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -24,7 +24,7 @@
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
-    "worksCount": 208
+    "worksCount": 215
   },
   "overall": {
     "byAfId": [
@@ -258,13 +258,13 @@
       "date": "2026-12-13"
     },
     {
-      "clicksTotal": 1897,
+      "clicksTotal": 1900,
       "date": "2026-12-14"
     }
   ],
   "daily": [
     {
-      "clicks": 6,
+      "clicks": 9,
       "date": "2026-12-14",
       "products": [
         {
@@ -926,9 +926,9 @@
       "title": "恋する一等星",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m3011",
-      "clicksTotal": 175,
-      "clicksWeek": 2,
-      "clicksToday": 0,
+      "clicksTotal": 176,
+      "clicksWeek": 3,
+      "clicksToday": 1,
       "salesCount": 2,
       "salesYen": 290
     },
@@ -1707,9 +1707,9 @@
       "title": "お客さんにはしないコト（単話）",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m5072",
-      "clicksTotal": 5,
-      "clicksWeek": 1,
-      "clicksToday": 0,
+      "clicksTotal": 6,
+      "clicksWeek": 2,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2543,9 +2543,9 @@
       "title": "街で困っている所を助けていただきまして",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7074",
-      "clicksTotal": 7,
-      "clicksWeek": 7,
-      "clicksToday": 2,
+      "clicksTotal": 8,
+      "clicksWeek": 8,
+      "clicksToday": 3,
       "salesCount": null,
       "salesYen": null
     },
@@ -3170,9 +3170,9 @@
       "title": "ぎぶあんどていく！",
       "account": null,
       "shortUrl": "https://is.gd/b8e9076",
-      "clicksTotal": null,
-      "clicksWeek": null,
-      "clicksToday": null,
+      "clicksTotal": 0,
+      "clicksWeek": 0,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -3181,9 +3181,9 @@
       "title": "エロ同人ならえっちしちゃう流れだよね",
       "account": null,
       "shortUrl": "https://is.gd/b8e083",
-      "clicksTotal": null,
-      "clicksWeek": null,
-      "clicksToday": null,
+      "clicksTotal": 0,
+      "clicksWeek": 0,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -3192,6 +3192,83 @@
       "title": "ランデヴー・ピッチ・マニューバ",
       "account": null,
       "shortUrl": "https://is.gd/b8e119",
+      "clicksTotal": 0,
+      "clicksWeek": 0,
+      "clicksToday": 0,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b7m8002",
+      "title": "25時のシンデレラ",
+      "account": null,
+      "shortUrl": "https://is.gd/b7m8002",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b7m8018",
+      "title": "ふゆごもり",
+      "account": null,
+      "shortUrl": "https://is.gd/b7m8018",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b7m8035",
+      "title": "恋は読むものサカるもの",
+      "account": "@natalia671902",
+      "shortUrl": "https://is.gd/b7m8035",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b8e120",
+      "title": "ふたりぼっちキャンプ",
+      "account": null,
+      "shortUrl": "https://is.gd/b8e120",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b8e9124",
+      "title": "虹が咲かなくても",
+      "account": "@lara307025",
+      "shortUrl": "https://is.gd/b8e9124",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b8e126",
+      "title": "ラピダリィ",
+      "account": null,
+      "shortUrl": "https://is.gd/b8e126",
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "clicksToday": null,
+      "salesCount": null,
+      "salesYen": null
+    },
+    {
+      "slug": "b8f190",
+      "title": "酔った後輩が素直になるまで（単話）",
+      "account": null,
+      "shortUrl": "https://is.gd/b8f190",
       "clicksTotal": null,
       "clicksWeek": null,
       "clicksToday": null,

@@ -789,8 +789,8 @@
     "untrackedTodayYen": null
   },
   "status": {
-    "igCheckedAt": "2026-12-13T22:50:58.363Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
+    "igCheckedAt": "2026-12-14T00:00:48.397Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read: policy_denied）",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-13T23:46:18.412Z",
     "salesMonth": "2026-12",
@@ -801,7 +801,7 @@
   },
   "totals": {
     "clicksDelta": 0,
-    "clicksToday": 3,
+    "clicksToday": 0,
     "clicksTotal": 1891,
     "salesCount": 9,
     "salesMonthCount": null,
@@ -900,7 +900,7 @@
       "date": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-14T08:47:23+09:00",
+  "updatedAt": "2026-12-14T09:46:38+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -915,9 +915,9 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 1,
+      "clicksToday": 0,
       "clicksTotal": 175,
-      "clicksWeek": 3,
+      "clicksWeek": 2,
       "salesCount": 2,
       "salesYen": 290,
       "shortUrl": "https://is.gd/b6m3011",
@@ -1049,7 +1049,7 @@
       "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 50,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m3040",
@@ -1093,7 +1093,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 159,
-      "clicksWeek": 5,
+      "clicksWeek": 3,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m3057",
@@ -1335,7 +1335,7 @@
       "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 4,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m4116",
@@ -1377,9 +1377,9 @@
     },
     {
       "account": "@eliane67007",
-      "clicksToday": 1,
+      "clicksToday": 0,
       "clicksTotal": 76,
-      "clicksWeek": 4,
+      "clicksWeek": 3,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m4005",
@@ -1439,7 +1439,7 @@
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m4044",
       "slug": "b6m4044",
-      "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
+      "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
     },
     {
       "account": "@eliane67007",
@@ -1564,7 +1564,7 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 1,
+      "clicksToday": 0,
       "clicksTotal": 30,
       "clicksWeek": 1,
       "salesCount": null,
@@ -1632,7 +1632,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 43,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m5026",
@@ -1731,7 +1731,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 11,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m5065",
@@ -1775,7 +1775,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 4,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m5101",
@@ -2105,7 +2105,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 5,
-      "clicksWeek": 3,
+      "clicksWeek": 1,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m6176",
@@ -2171,7 +2171,7 @@
       "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 6,
-      "clicksWeek": 2,
+      "clicksWeek": 1,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m6118",

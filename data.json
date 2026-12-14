@@ -1,7 +1,7 @@
 {
   "daily": [
     {
-      "clicks": 11,
+      "clicks": 16,
       "date": "2026-12-14",
       "products": [
         {
@@ -797,20 +797,20 @@
     "untrackedTodayYen": 128
   },
   "status": {
-    "igCheckedAt": "2026-12-14T03:50:14.377Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿の再生数などの指標を取得できませんでした（content.read が policy_denied）。",
+    "igCheckedAt": "2026-12-14T08:50:30.310Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-14T04:46:53.572Z",
+    "lastRefreshAt": "2026-12-14T08:45:58.028Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-14T01:13:14.001Z",
+    "salesSyncedAt": "2026-12-14T07:04:08.731Z",
     "today": "2026-12-14"
   },
   "totals": {
-    "clicksDelta": 11,
-    "clicksToday": 7,
-    "clicksTotal": 1902,
+    "clicksDelta": 16,
+    "clicksToday": 12,
+    "clicksTotal": 1907,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -904,11 +904,11 @@
       "date": "2026-12-13"
     },
     {
-      "clicksTotal": 1902,
+      "clicksTotal": 1907,
       "date": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-14T13:46:59+09:00",
+  "updatedAt": "2026-12-14T18:07:34+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -1890,7 +1890,7 @@
       "title": "人狼らぶハント！"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 7,
       "clicksWeek": 0,
@@ -2551,9 +2551,9 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 1,
-      "clicksTotal": 2,
-      "clicksWeek": 2,
+      "clicksToday": 6,
+      "clicksTotal": 7,
+      "clicksWeek": 7,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m7080",
@@ -2968,7 +2968,7 @@
       "title": "バイトの先輩と飲みに行ったら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -2979,7 +2979,7 @@
       "title": "最後というから全力出してみた"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3001,7 +3001,7 @@
       "title": "行き詰まった漫画家がとった行動が"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3034,7 +3034,7 @@
       "title": "不器用美人がすれ違ったら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3067,7 +3067,7 @@
       "title": "旦那に1年間放置された嫁が"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3078,7 +3078,7 @@
       "title": "彼女の本音を聞いたら"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3100,7 +3100,7 @@
       "title": "いつも行く店の店員さんとデートしたら"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3122,7 +3122,7 @@
       "title": "40歳の担当保育士がヤバすぎた"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3144,7 +3144,7 @@
       "title": "厳しい言葉で別れた彼女と再開したら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3155,7 +3155,7 @@
       "title": "天才漫画家の策士な行動が"
     },
     {
-      "account": null,
+      "account": "@lara307025",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3166,7 +3166,7 @@
       "title": "ブラック企業の仮眠室がヤリ部屋になってた話2"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3177,7 +3177,7 @@
       "title": "ぎぶあんどていく！"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3188,7 +3188,7 @@
       "title": "エロ同人ならえっちしちゃう流れだよね"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3199,7 +3199,7 @@
       "title": "ランデヴー・ピッチ・マニューバ"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3210,7 +3210,7 @@
       "title": "25時のシンデレラ"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3232,7 +3232,7 @@
       "title": "恋は読むものサカるもの"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3254,7 +3254,7 @@
       "title": "虹が咲かなくても"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3265,7 +3265,7 @@
       "title": "ラピダリィ"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3276,7 +3276,7 @@
       "title": "酔った後輩が素直になるまで（単話）"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3298,7 +3298,7 @@
       "title": "ヤバいシーシャ屋さん"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3309,7 +3309,7 @@
       "title": "YES，My Darling"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3320,7 +3320,7 @@
       "title": "理痴的ヴィーナス【デジタル版限定おまけ付き】"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3331,7 +3331,7 @@
       "title": "潮泊り"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3342,7 +3342,7 @@
       "title": "S・EXPチャンス！"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,

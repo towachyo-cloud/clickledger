@@ -814,10 +814,10 @@
     "untrackedTodayYen": 308
   },
   "status": {
-    "igCheckedAt": "2026-12-15T09:50:18.654Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（content.read policy_denied）",
+    "igCheckedAt": "2026-12-15T11:49:59.954Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-15T09:45:55.940Z",
+    "lastRefreshAt": "2026-12-15T11:45:55.877Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -929,7 +929,7 @@
       "date": "2026-12-15"
     }
   ],
-  "updatedAt": "2026-12-15T19:45:52+09:00",
+  "updatedAt": "2026-12-15T21:18:57+09:00",
   "works": [
     {
       "account": "@eliane67007",

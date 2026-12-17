@@ -1,11 +1,26 @@
 {
  "daily": [
   {
-   "clicks": 7,
+   "clicks": 8,
    "date": "2026-12-17",
-   "products": [],
-   "revenueCount": 0,
-   "revenueYen": 0,
+   "products": [
+    {
+     "code": "d_852086",
+     "dayCount": 1,
+     "dayYen": 74,
+     "title": "いろんな女友達に「おっぱい見せて」ってお願いしてみた",
+     "trackedTitle": null
+    },
+    {
+     "code": "b061bangl03275",
+     "dayCount": 1,
+     "dayYen": 23,
+     "title": "ケダモノの代理人 【単話】",
+     "trackedTitle": null
+    }
+   ],
+   "revenueCount": 2,
+   "revenueYen": 97,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -721,18 +736,18 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 91,
-    "monthYen": 16903
+    "dayCount": 2,
+    "dayYen": 97,
+    "monthCount": 93,
+    "monthYen": 17000
    }
   ],
-  "categoryMonthCount": 66,
-  "categoryMonthYen": 2076,
+  "categoryMonthCount": 67,
+  "categoryMonthYen": 2150,
   "clicksMonth": 6826,
   "date": "2026-12-17",
-  "directMonthCount": 20,
-  "directMonthYen": 5427,
+  "directMonthCount": 21,
+  "directMonthYen": 5450,
   "history": [
    {
     "date": "2026-12-04",
@@ -827,40 +842,40 @@
    },
    {
     "date": "2026-12-17",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 91,
-    "monthYen": 16903
+    "dayCount": 2,
+    "dayYen": 97,
+    "monthCount": 93,
+    "monthYen": 17000
    }
   ],
-  "monthCount": 91,
-  "monthYen": 16903,
+  "monthCount": 93,
+  "monthYen": 17000,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 5,
   "serviceMonthYen": 9400,
-  "todayCount": 0,
-  "todayYen": 0,
+  "todayCount": 2,
+  "todayYen": 97,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 0,
-  "untrackedTodayYen": 0
+  "untrackedTodayCount": 2,
+  "untrackedTodayYen": 97
  },
  "status": {
-  "igCheckedAt": "2026-12-17T12:05:42.393Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-17T12:49:35.035Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、投稿の指標を取得できませんでした（content.read が policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-17T11:51:42.839Z",
+  "lastRefreshAt": "2026-12-17T13:46:40.182Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-17T07:05:25.651Z",
+  "salesSyncedAt": "2026-12-17T13:06:19.001Z",
   "today": "2026-12-17"
  },
  "totals": {
-  "clicksDelta": 7,
-  "clicksToday": 6,
-  "clicksTotal": 1975,
+  "clicksDelta": 8,
+  "clicksToday": 7,
+  "clicksTotal": 1976,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -966,11 +981,11 @@
    "date": "2026-12-16"
   },
   {
-   "clicksTotal": 1975,
+   "clicksTotal": 1976,
    "date": "2026-12-17"
   }
  ],
- "updatedAt": "2026-12-17T21:46:07+09:00",
+ "updatedAt": "2026-12-17T22:47:15+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2778,9 +2793,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksToday": 1,
+   "clicksTotal": 5,
+   "clicksWeek": 4,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7136",
@@ -3052,7 +3067,7 @@
    "title": "ネットカフェで知らない子に話しかけられたら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3195,7 +3210,7 @@
    "title": "元風紀委員長が3次会に来たら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3415,7 +3430,7 @@
    "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害者つまみ食いしてもいいよね"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3426,7 +3441,7 @@
    "title": "メガネ美人が元インキャの友達と幸せになったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3470,7 +3485,7 @@
    "title": "魔力を封じられたエルフの末路が"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3602,7 +3617,7 @@
    "title": "愛に飢えた女性の最終手段が"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3613,7 +3628,7 @@
    "title": "ぼくっ子冒険者が戦力外通告を受けたら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,

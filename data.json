@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 4,
    "date": "2026-12-18",
    "products": [],
    "revenueCount": null,
@@ -882,9 +882,9 @@
   "today": "2026-12-18"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 10,
-  "clicksTotal": 1979,
+  "clicksDelta": 4,
+  "clicksToday": 11,
+  "clicksTotal": 1980,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -994,11 +994,11 @@
    "date": "2026-12-17"
   },
   {
-   "clicksTotal": 1979,
+   "clicksTotal": 1980,
    "date": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T07:58:59+09:00",
+ "updatedAt": "2026-12-18T08:46:04+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2806,9 +2806,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
-   "clicksTotal": 5,
-   "clicksWeek": 4,
+   "clicksToday": 2,
+   "clicksTotal": 6,
+   "clicksWeek": 5,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7136",

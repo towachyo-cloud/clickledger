@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 4,
+   "clicks": 5,
    "date": "2026-12-17",
    "products": [],
    "revenueCount": 0,
@@ -847,10 +847,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-17T08:51:12.259Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read policy_denied）。",
+  "igCheckedAt": "2026-12-17T09:50:26.232Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標は取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-17T08:45:58.393Z",
+  "lastRefreshAt": "2026-12-17T10:46:07.052Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -858,9 +858,9 @@
   "today": "2026-12-17"
  },
  "totals": {
-  "clicksDelta": 4,
-  "clicksToday": 3,
-  "clicksTotal": 1972,
+  "clicksDelta": 5,
+  "clicksToday": 4,
+  "clicksTotal": 1973,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -966,11 +966,11 @@
    "date": "2026-12-16"
   },
   {
-   "clicksTotal": 1972,
+   "clicksTotal": 1973,
    "date": "2026-12-17"
   }
  ],
- "updatedAt": "2026-12-17T18:46:14+09:00",
+ "updatedAt": "2026-12-17T19:46:39+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2877,9 +2877,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 9,
-   "clicksWeek": 7,
+   "clicksToday": 1,
+   "clicksTotal": 10,
+   "clicksWeek": 8,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7e9203",

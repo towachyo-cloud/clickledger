@@ -1,7 +1,16 @@
 {
   "daily": [
     {
-      "clicks": 16,
+      "clicks": 0,
+      "date": "2026-12-17",
+      "products": [],
+      "revenueCount": null,
+      "revenueYen": null,
+      "trackedCount": null,
+      "trackedYen": null
+    },
+    {
+      "clicks": 17,
       "date": "2026-12-16",
       "products": [
         {
@@ -10,10 +19,17 @@
           "dayYen": 231,
           "title": "白百合のトリセツ",
           "trackedTitle": null
+        },
+        {
+          "code": "d_262236",
+          "dayCount": 1,
+          "dayYen": 165,
+          "title": "嘘もつかない純粋な存在〜下校中、仲良し学級のゆうちゃんにレ●プされた話〜",
+          "trackedTitle": null
         }
       ],
-      "revenueCount": 1,
-      "revenueYen": 231,
+      "revenueCount": 2,
+      "revenueYen": 396,
       "trackedCount": 0,
       "trackedYen": 0
     },
@@ -705,18 +721,18 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 1,
-        "dayYen": 231,
-        "monthCount": 90,
-        "monthYen": 16738
+        "dayCount": null,
+        "dayYen": null,
+        "monthCount": 91,
+        "monthYen": 16903
       }
     ],
     "categoryMonthCount": 66,
     "categoryMonthYen": 2076,
     "clicksMonth": 6528,
     "date": "2026-12-16",
-    "directMonthCount": 19,
-    "directMonthYen": 5262,
+    "directMonthCount": 20,
+    "directMonthYen": 5427,
     "history": [
       {
         "date": "2026-12-03",
@@ -811,46 +827,46 @@
       },
       {
         "date": "2026-12-16",
-        "dayCount": 1,
-        "dayYen": 231,
-        "monthCount": 90,
-        "monthYen": 16738
+        "dayCount": 2,
+        "dayYen": 396,
+        "monthCount": 91,
+        "monthYen": 16903
       }
     ],
-    "monthCount": 90,
-    "monthYen": 16738,
+    "monthCount": 91,
+    "monthYen": 16903,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 5,
     "serviceMonthYen": 9400,
-    "todayCount": 1,
-    "todayYen": 231,
+    "todayCount": null,
+    "todayYen": null,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 1,
-    "untrackedTodayYen": 231
+    "untrackedTodayCount": null,
+    "untrackedTodayYen": null
   },
   "status": {
-    "igCheckedAt": "2026-12-16T11:50:42.560Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read が policy_denied）。",
+    "igCheckedAt": "2026-12-16T18:55:06.106Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（policy_denied / content.read denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-16T12:46:32.537Z",
+    "lastRefreshAt": "2026-12-16T18:45:55.260Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-16T07:10:39.672Z",
-    "today": "2026-12-16"
+    "salesSyncedAt": "2026-12-16T13:11:53.166Z",
+    "today": "2026-12-17"
   },
   "totals": {
-    "clicksDelta": 16,
-    "clicksToday": 13,
-    "clicksTotal": 1967,
+    "clicksDelta": 0,
+    "clicksToday": 14,
+    "clicksTotal": 1968,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
-    "salesTodayCount": 0,
+    "salesTodayCount": null,
     "salesTodayPartial": false,
-    "salesTodayYen": 0,
+    "salesTodayYen": null,
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
@@ -946,11 +962,15 @@
       "date": "2026-12-15"
     },
     {
-      "clicksTotal": 1967,
+      "clicksTotal": 1968,
       "date": "2026-12-16"
+    },
+    {
+      "clicksTotal": 1968,
+      "date": "2026-12-17"
     }
   ],
-  "updatedAt": "2026-12-16T21:46:42+09:00",
+  "updatedAt": "2026-12-17T04:24:14+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -2747,9 +2767,9 @@
     },
     {
       "account": "@lara307025",
-      "clicksToday": 1,
-      "clicksTotal": 4,
-      "clicksWeek": 3,
+      "clicksToday": 2,
+      "clicksTotal": 5,
+      "clicksWeek": 4,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m7110",
@@ -2911,7 +2931,7 @@
       "title": "最強スキルで異世界無双！ 〜全ての女は俺専用の生オナホ〜"
     },
     {
-      "account": null,
+      "account": "@lara307025",
       "clicksToday": 0,
       "clicksTotal": 2,
       "clicksWeek": 2,
@@ -2944,7 +2964,7 @@
       "title": "おほ安検査"
     },
     {
-      "account": null,
+      "account": "@lara307025",
       "clicksToday": 0,
       "clicksTotal": 1,
       "clicksWeek": 1,

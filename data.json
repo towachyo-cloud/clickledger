@@ -850,7 +850,7 @@
     "igCheckedAt": "2026-12-17T02:52:06.131Z",
     "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-17T02:45:58.050Z",
+    "lastRefreshAt": "2026-12-17T03:46:10.863Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -970,7 +970,7 @@
       "date": "2026-12-17"
     }
   ],
-  "updatedAt": "2026-12-17T12:16:11+09:00",
+  "updatedAt": "2026-12-17T12:46:36+09:00",
   "works": [
     {
       "account": "@eliane67007",

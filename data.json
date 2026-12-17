@@ -862,8 +862,8 @@
   "untrackedTodayYen": 97
  },
  "status": {
-  "igCheckedAt": "2026-12-17T12:49:35.035Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、投稿の指標を取得できませんでした（content.read が policy_denied）。",
+  "igCheckedAt": "2026-12-17T13:52:30.244Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（policy_denied）。",
   "igStatus": "denied",
   "lastRefreshAt": "2026-12-17T13:46:40.182Z",
   "salesMonth": "2026-12",
@@ -985,7 +985,7 @@
    "date": "2026-12-17"
   }
  ],
- "updatedAt": "2026-12-17T22:47:15+09:00",
+ "updatedAt": "2026-12-17T23:46:26+09:00",
  "works": [
   {
    "account": "@eliane67007",

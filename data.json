@@ -1,7 +1,7 @@
 {
   "daily": [
     {
-      "clicks": 1,
+      "clicks": 2,
       "date": "2026-12-17",
       "products": [],
       "revenueCount": 0,
@@ -847,8 +847,8 @@
     "untrackedTodayYen": 0
   },
   "status": {
-    "igCheckedAt": "2026-12-17T02:52:06.131Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（content.read policy_denied）。",
+    "igCheckedAt": "2026-12-17T03:57:24.016Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（content.read が policy_denied）。",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-17T03:46:10.863Z",
     "salesMonth": "2026-12",
@@ -858,9 +858,9 @@
     "today": "2026-12-17"
   },
   "totals": {
-    "clicksDelta": 1,
-    "clicksToday": 0,
-    "clicksTotal": 1969,
+    "clicksDelta": 2,
+    "clicksToday": 1,
+    "clicksTotal": 1970,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -870,7 +870,7 @@
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
-    "worksCount": 222
+    "worksCount": 243
   },
   "trend": [
     {
@@ -966,11 +966,11 @@
       "date": "2026-12-16"
     },
     {
-      "clicksTotal": 1969,
+      "clicksTotal": 1970,
       "date": "2026-12-17"
     }
   ],
-  "updatedAt": "2026-12-17T12:46:36+09:00",
+  "updatedAt": "2026-12-17T13:46:09+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -1634,9 +1634,9 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 0,
-      "clicksTotal": 30,
-      "clicksWeek": 1,
+      "clicksToday": 1,
+      "clicksTotal": 31,
+      "clicksWeek": 2,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m5009",
@@ -3413,6 +3413,237 @@
       "shortUrl": "https://is.gd/b8r9345",
       "slug": "b8r9345",
       "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害者つまみ食いしてもいいよね"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g022",
+      "slug": "ig5g022",
+      "title": "メガネ美人が元インキャの友達と幸せになったら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g023",
+      "slug": "ig5g023",
+      "title": "魔王を倒して求婚したら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g024",
+      "slug": "ig5g024",
+      "title": "初恋相手の正体がサキュバスだったら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g025",
+      "slug": "ig5g025",
+      "title": "無敗の女剣豪に抜刀したら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g026",
+      "slug": "ig5g026",
+      "title": "魔力を封じられたエルフの末路が"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g027",
+      "slug": "ig5g027",
+      "title": "バナナが決め手のラーメン屋が"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g028",
+      "slug": "ig5g028",
+      "title": "3年ぶりに幼馴染と再開したら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g029",
+      "slug": "ig5g029",
+      "title": "泥酔した女性を家まで送ったら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g030",
+      "slug": "ig5g030",
+      "title": "デートしたらママも付いてきて"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g031",
+      "slug": "ig5g031",
+      "title": "会社の後輩が気持ちを爆発させたら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g032",
+      "slug": "ig5g032",
+      "title": "異種族上司のドラゴンが"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g033",
+      "slug": "ig5g033",
+      "title": "親会社に派遣されたら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g034",
+      "slug": "ig5g034",
+      "title": "配達のお姉さんを助けたら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g035",
+      "slug": "ig5g035",
+      "title": "陰キャ女子大生の発散方法が"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g036",
+      "slug": "ig5g036",
+      "title": "ズル休みしてお隣さんに相談したら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g037",
+      "slug": "ig5g037",
+      "title": "ボーイッシュ幼馴染がえほん好きだったら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g038",
+      "slug": "ig5g038",
+      "title": "愛に飢えた女性の最終手段が"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g039",
+      "slug": "ig5g039",
+      "title": "ぼくっ子冒険者が戦力外通告を受けたら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g040",
+      "slug": "ig5g040",
+      "title": "肉まんを食べ過ぎたら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g041",
+      "slug": "ig5g041",
+      "title": "30歳フリーターの魔法少女と仲良くなったら"
+    },
+    {
+      "account": null,
+      "clicksToday": null,
+      "clicksTotal": null,
+      "clicksWeek": null,
+      "salesCount": null,
+      "salesYen": null,
+      "shortUrl": "https://is.gd/ig5g042",
+      "slug": "ig5g042",
+      "title": "上司と仲良くなったら"
     }
   ]
 }

@@ -4,10 +4,10 @@
    "clicks": 5,
    "date": "2026-12-18",
    "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
+   "revenueCount": 0,
+   "revenueYen": 0,
+   "trackedCount": 0,
+   "trackedYen": 0
   },
   {
    "clicks": 8,
@@ -745,26 +745,19 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": 93,
     "monthYen": 17000
    }
   ],
   "categoryMonthCount": 67,
   "categoryMonthYen": 2150,
-  "clicksMonth": 6826,
-  "date": "2026-12-17",
+  "clicksMonth": 7140,
+  "date": "2026-12-18",
   "directMonthCount": 21,
   "directMonthYen": 5450,
   "history": [
-   {
-    "date": "2026-12-04",
-    "dayCount": 10,
-    "dayYen": 2306,
-    "monthCount": 18,
-    "monthYen": 6048
-   },
    {
     "date": "2026-12-05",
     "dayCount": 11,
@@ -855,6 +848,13 @@
     "dayYen": 97,
     "monthCount": 93,
     "monthYen": 17000
+   },
+   {
+    "date": "2026-12-18",
+    "dayCount": 0,
+    "dayYen": 0,
+    "monthCount": 93,
+    "monthYen": 17000
    }
   ],
   "monthCount": 93,
@@ -863,22 +863,22 @@
   "productMonthYen": null,
   "serviceMonthCount": 5,
   "serviceMonthYen": 9400,
-  "todayCount": null,
-  "todayYen": null,
+  "todayCount": 0,
+  "todayYen": 0,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 0,
+  "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-17T23:50:30.205Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-18T00:49:39.373Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
   "igStatus": "denied",
   "lastRefreshAt": "2026-12-18T00:45:57.196Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-17T13:06:19.001Z",
+  "salesSyncedAt": "2026-12-18T01:09:56.805Z",
   "today": "2026-12-18"
  },
  "totals": {
@@ -888,9 +888,9 @@
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": null,
+  "salesTodayCount": 0,
   "salesTodayPartial": false,
-  "salesTodayYen": null,
+  "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
@@ -998,7 +998,7 @@
    "date": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T09:46:27+09:00",
+ "updatedAt": "2026-12-18T10:46:00+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1537,7 +1537,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
   },
   {
    "account": "@eliane67007",

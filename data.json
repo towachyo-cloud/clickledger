@@ -4,8 +4,8 @@
    "clicks": 10,
    "date": "2026-12-18",
    "products": [],
-   "revenueCount": 0,
-   "revenueYen": 0,
+   "revenueCount": 1,
+   "revenueYen": 2000,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -745,10 +745,10 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 93,
-    "monthYen": 17000
+    "dayCount": 1,
+    "dayYen": 2000,
+    "monthCount": 94,
+    "monthYen": 19000
    }
   ],
   "categoryMonthCount": 67,
@@ -851,34 +851,34 @@
    },
    {
     "date": "2026-12-18",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 93,
-    "monthYen": 17000
+    "dayCount": 1,
+    "dayYen": 2000,
+    "monthCount": 94,
+    "monthYen": 19000
    }
   ],
-  "monthCount": 93,
-  "monthYen": 17000,
+  "monthCount": 94,
+  "monthYen": 19000,
   "productMonthCount": null,
   "productMonthYen": null,
-  "serviceMonthCount": 5,
-  "serviceMonthYen": 9400,
-  "todayCount": 0,
-  "todayYen": 0,
+  "serviceMonthCount": 6,
+  "serviceMonthYen": 11400,
+  "todayCount": 1,
+  "todayYen": 2000,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 0,
-  "untrackedTodayYen": 0
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 2000
  },
  "status": {
-  "igCheckedAt": "2026-12-18T11:51:39.625Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-18T12:52:05.696Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、投稿メトリクスを取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-18T11:46:36.505Z",
+  "lastRefreshAt": "2026-12-18T13:45:59.253Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-18T07:11:50.782Z",
+  "salesSyncedAt": "2026-12-18T13:06:26.965Z",
   "today": "2026-12-18"
  },
  "totals": {
@@ -998,7 +998,7 @@
    "date": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T21:46:06+09:00",
+ "updatedAt": "2026-12-18T22:46:20+09:00",
  "works": [
   {
    "account": "@eliane67007",

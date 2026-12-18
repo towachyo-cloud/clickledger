@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 6,
+   "clicks": 9,
    "date": "2026-12-18",
    "products": [],
    "revenueCount": 0,
@@ -871,10 +871,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-18T02:52:11.725Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
+  "igCheckedAt": "2026-12-18T03:50:20.926Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（posts読み取りがpolicy_deniedのため指標を取得できませんでした）",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-18T02:45:57.276Z",
+  "lastRefreshAt": "2026-12-18T04:46:26.279Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -882,9 +882,9 @@
   "today": "2026-12-18"
  },
  "totals": {
-  "clicksDelta": 6,
-  "clicksToday": 1,
-  "clicksTotal": 1982,
+  "clicksDelta": 9,
+  "clicksToday": 4,
+  "clicksTotal": 1985,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -994,11 +994,11 @@
    "date": "2026-12-17"
   },
   {
-   "clicksTotal": 1982,
+   "clicksTotal": 1985,
    "date": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T12:46:04+09:00",
+ "updatedAt": "2026-12-18T13:46:54+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2806,9 +2806,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 6,
-   "clicksWeek": 5,
+   "clicksToday": 1,
+   "clicksTotal": 7,
+   "clicksWeek": 6,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7136",
@@ -2894,9 +2894,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksToday": 1,
+   "clicksTotal": 5,
+   "clicksWeek": 4,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7e230",
@@ -3257,9 +3257,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 0,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 1,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b8e9076",

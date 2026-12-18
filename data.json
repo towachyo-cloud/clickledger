@@ -1,6 +1,15 @@
 {
  "daily": [
   {
+   "clicks": 1,
+   "date": "2026-12-19",
+   "products": [],
+   "revenueCount": null,
+   "revenueYen": null,
+   "trackedCount": null,
+   "trackedYen": null
+  },
+  {
    "clicks": 10,
    "date": "2026-12-18",
    "products": [],
@@ -745,8 +754,8 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 1,
-    "dayYen": 2000,
+    "dayCount": null,
+    "dayYen": null,
     "monthCount": 94,
     "monthYen": 19000
    }
@@ -863,34 +872,34 @@
   "productMonthYen": null,
   "serviceMonthCount": 6,
   "serviceMonthYen": 11400,
-  "todayCount": 1,
-  "todayYen": 2000,
+  "todayCount": null,
+  "todayYen": null,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 1,
-  "untrackedTodayYen": 2000
+  "untrackedTodayCount": null,
+  "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-18T13:49:55.324Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-18T14:54:14.728Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などのメトリクスは取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-18T13:45:59.253Z",
+  "lastRefreshAt": "2026-12-18T15:46:31.916Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
   "salesSyncedAt": "2026-12-18T13:06:26.965Z",
-  "today": "2026-12-18"
+  "today": "2026-12-19"
  },
  "totals": {
-  "clicksDelta": 10,
-  "clicksToday": 5,
-  "clicksTotal": 1986,
+  "clicksDelta": 1,
+  "clicksToday": 6,
+  "clicksTotal": 1987,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": 0,
+  "salesTodayCount": null,
   "salesTodayPartial": false,
-  "salesTodayYen": 0,
+  "salesTodayYen": null,
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
@@ -996,9 +1005,13 @@
   {
    "clicksTotal": 1986,
    "date": "2026-12-18"
+  },
+  {
+   "clicksTotal": 1987,
+   "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-18T23:46:08+09:00",
+ "updatedAt": "2026-12-19T00:46:44+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1134,9 +1147,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 29,
-   "clicksWeek": 2,
+   "clicksToday": 1,
+   "clicksTotal": 30,
+   "clicksWeek": 3,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m3035",
@@ -1537,7 +1550,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！！ "
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
   },
   {
    "account": "@eliane67007",

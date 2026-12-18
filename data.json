@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 5,
+   "clicks": 6,
    "date": "2026-12-18",
    "products": [],
    "revenueCount": 0,
@@ -871,10 +871,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-18T00:49:39.373Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
+  "igCheckedAt": "2026-12-18T02:52:11.725Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-18T00:45:57.196Z",
+  "lastRefreshAt": "2026-12-18T02:45:57.276Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -882,9 +882,9 @@
   "today": "2026-12-18"
  },
  "totals": {
-  "clicksDelta": 5,
-  "clicksToday": 0,
-  "clicksTotal": 1981,
+  "clicksDelta": 6,
+  "clicksToday": 1,
+  "clicksTotal": 1982,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -994,11 +994,11 @@
    "date": "2026-12-17"
   },
   {
-   "clicksTotal": 1981,
+   "clicksTotal": 1982,
    "date": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T10:46:00+09:00",
+ "updatedAt": "2026-12-18T12:18:34+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1537,7 +1537,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
   },
   {
    "account": "@eliane67007",
@@ -2795,9 +2795,9 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": 0,
-   "clicksTotal": 5,
-   "clicksWeek": 4,
+   "clicksToday": 1,
+   "clicksTotal": 6,
+   "clicksWeek": 5,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7110",
@@ -3465,7 +3465,7 @@
    "title": "魔王を倒して求婚したら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3531,7 +3531,7 @@
    "title": "泥酔した女性を家まで送ったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3586,7 +3586,7 @@
    "title": "配達のお姉さんを助けたら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3608,7 +3608,7 @@
    "title": "ズル休みしてお隣さんに相談したら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3663,7 +3663,7 @@
    "title": "30歳フリーターの魔法少女と仲良くなったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,

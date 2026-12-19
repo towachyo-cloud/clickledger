@@ -880,10 +880,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-19T03:48:08.815Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（content.read / policy_denied）。",
+  "igCheckedAt": "2026-12-19T05:00:32.030Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read: policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T04:45:50.105Z",
+  "lastRefreshAt": "2026-12-19T05:46:26.145Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -903,7 +903,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 243
+  "worksCount": 245
  },
  "trend": [
   {
@@ -1011,7 +1011,7 @@
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T13:46:16+09:00",
+ "updatedAt": "2026-12-19T14:47:01+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1550,7 +1550,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
   },
   {
    "account": "@eliane67007",
@@ -3685,6 +3685,28 @@
    "shortUrl": "https://is.gd/ig5g042",
    "slug": "ig5g042",
    "title": "上司と仲良くなったら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b7m8292",
+   "slug": "b7m8292",
+   "title": "搾精病棟〜性格最悪のナースしかいない病院で射精管理生活〜"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b7m8319",
+   "slug": "b7m8319",
+   "title": "恋は微熱を孕んで"
   }
  ]
 }

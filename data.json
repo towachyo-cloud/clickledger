@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 5,
    "date": "2026-12-19",
    "products": [
     {
@@ -888,20 +888,20 @@
   "untrackedTodayYen": 59
  },
  "status": {
-  "igCheckedAt": "2026-12-19T09:49:51.213Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、リールの再生数等は取得できませんでした（content.read が policy_denied）。",
+  "igCheckedAt": "2026-12-19T13:50:46.733Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、投稿の再生数などの指標を取得できませんでした（content.read が policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T09:46:10.904Z",
+  "lastRefreshAt": "2026-12-19T13:45:52.434Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-19T07:15:56.300Z",
+  "salesSyncedAt": "2026-12-19T13:05:00.145Z",
   "today": "2026-12-19"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 1,
-  "clicksTotal": 1989,
+  "clicksDelta": 5,
+  "clicksToday": 3,
+  "clicksTotal": 1991,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1015,11 +1015,11 @@
    "date": "2026-12-18"
   },
   {
-   "clicksTotal": 1989,
+   "clicksTotal": 1991,
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T19:45:54+09:00",
+ "updatedAt": "2026-12-19T22:51:21+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1287,9 +1287,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 36,
-   "clicksWeek": 1,
+   "clicksToday": 1,
+   "clicksTotal": 37,
+   "clicksWeek": 2,
    "salesCount": 2,
    "salesYen": 309,
    "shortUrl": "https://is.gd/b6m3128",
@@ -2805,9 +2805,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 1,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 2,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7096",
@@ -3971,9 +3971,9 @@
   },
   {
    "account": null,
-   "clicksToday": null,
-   "clicksTotal": null,
-   "clicksWeek": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b8m9060",

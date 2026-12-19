@@ -3,9 +3,17 @@
   {
    "clicks": 3,
    "date": "2026-12-19",
-   "products": [],
-   "revenueCount": 0,
-   "revenueYen": 0,
+   "products": [
+    {
+     "code": "k568agotp13698",
+     "dayCount": 1,
+     "dayYen": 59,
+     "title": "先輩！ とりま1発ヤりません？",
+     "trackedTitle": null
+    }
+   ],
+   "revenueCount": 1,
+   "revenueYen": 59,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -754,14 +762,14 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 94,
-    "monthYen": 19000
+    "dayCount": 1,
+    "dayYen": 59,
+    "monthCount": 95,
+    "monthYen": 19059
    }
   ],
-  "categoryMonthCount": 67,
-  "categoryMonthYen": 2150,
+  "categoryMonthCount": 68,
+  "categoryMonthYen": 2209,
   "clicksMonth": 7444,
   "date": "2026-12-19",
   "directMonthCount": 21,
@@ -860,34 +868,34 @@
    },
    {
     "date": "2026-12-19",
-    "dayCount": 0,
-    "dayYen": 0,
-    "monthCount": 94,
-    "monthYen": 19000
+    "dayCount": 1,
+    "dayYen": 59,
+    "monthCount": 95,
+    "monthYen": 19059
    }
   ],
-  "monthCount": 94,
-  "monthYen": 19000,
+  "monthCount": 95,
+  "monthYen": 19059,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 6,
   "serviceMonthYen": 11400,
-  "todayCount": 0,
-  "todayYen": 0,
+  "todayCount": 1,
+  "todayYen": 59,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 0,
-  "untrackedTodayYen": 0
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 59
  },
  "status": {
-  "igCheckedAt": "2026-12-19T06:08:07.686Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（policy_denied）。",
+  "igCheckedAt": "2026-12-19T06:51:43.684Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（content.read が policy_denied）ため、再生数などの指標は取得できませんでした。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T06:46:16.292Z",
+  "lastRefreshAt": "2026-12-19T07:46:14.501Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-19T01:06:59.450Z",
+  "salesSyncedAt": "2026-12-19T07:15:56.300Z",
   "today": "2026-12-19"
  },
  "totals": {
@@ -1011,7 +1019,7 @@
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T15:47:37+09:00",
+ "updatedAt": "2026-12-19T16:46:50+09:00",
  "works": [
   {
    "account": "@eliane67007",

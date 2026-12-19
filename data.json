@@ -880,10 +880,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-19T05:00:32.030Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read: policy_denied）。",
+  "igCheckedAt": "2026-12-19T06:08:07.686Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T05:46:26.145Z",
+  "lastRefreshAt": "2026-12-19T06:46:16.292Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -903,7 +903,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 245
+  "worksCount": 267
  },
  "trend": [
   {
@@ -1011,7 +1011,7 @@
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T14:47:01+09:00",
+ "updatedAt": "2026-12-19T15:47:37+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3707,6 +3707,248 @@
    "shortUrl": "https://is.gd/b7m8319",
    "slug": "b7m8319",
    "title": "恋は微熱を孕んで"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g043",
+   "slug": "ig5g043",
+   "title": "お助けロボットが壊れたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g044",
+   "slug": "ig5g044",
+   "title": "年上の女性が成長したら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g045",
+   "slug": "ig5g045",
+   "title": "ドジっ子ハウスキーパーが本気を出したら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g046",
+   "slug": "ig5g046",
+   "title": "同窓会で久しぶりに会ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g047",
+   "slug": "ig5g047",
+   "title": "お堅い同僚が本気を出したら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g048",
+   "slug": "ig5g048",
+   "title": "自由気ままな田舎生活がヤバすぎた"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g049",
+   "slug": "ig5g049",
+   "title": "後輩に懐かれたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g050",
+   "slug": "ig5g050",
+   "title": "美人な先輩が鍵を無くしたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g051",
+   "slug": "ig5g051",
+   "title": "マウントをとった男の末路が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g052",
+   "slug": "ig5g052",
+   "title": "筋トレ女子の私服姿が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g053",
+   "slug": "ig5g053",
+   "title": "意外すぎる人物が来たら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g054",
+   "slug": "ig5g054",
+   "title": "彼女に好きなところを聞いたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g055",
+   "slug": "ig5g055",
+   "title": "元カレとよりを戻そうとしたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g056",
+   "slug": "ig5g056",
+   "title": "ライブ後に打ち上げに行ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g057",
+   "slug": "ig5g057",
+   "title": "ケモミミさんに助けて貰ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g058",
+   "slug": "ig5g058",
+   "title": "愛犬が人間の姿になったら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g059",
+   "slug": "ig5g059",
+   "title": "一目惚れした美女の正体が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g060",
+   "slug": "ig5g060",
+   "title": "バーで出会った女性が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g061",
+   "slug": "ig5g061",
+   "title": "子宝を授かりたい妻が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g062",
+   "slug": "ig5g062",
+   "title": "喫煙所から始まる関係が"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g063",
+   "slug": "ig5g063",
+   "title": "犬猿の仲の同僚と仲良くしたら"
+  },
+  {
+   "account": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b8m9030",
+   "slug": "b8m9030",
+   "title": "Room13"
   }
  ]
 }

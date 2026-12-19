@@ -897,8 +897,8 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-19T14:52:02.176Z",
-  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿の再生数等を取得できませんでした。",
+  "igCheckedAt": "2026-12-19T15:53:59.068Z",
+  "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、投稿の指標を取得できませんでした。",
   "igStatus": "denied",
   "lastRefreshAt": "2026-12-19T15:46:25.992Z",
   "salesMonth": "2026-12",
@@ -1032,7 +1032,7 @@
    "date": "2026-12-20"
   }
  ],
- "updatedAt": "2026-12-20T00:46:50+09:00",
+ "updatedAt": "2026-12-20T01:46:08+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3840,7 +3840,7 @@
    "title": "筋トレ女子の私服姿が"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,

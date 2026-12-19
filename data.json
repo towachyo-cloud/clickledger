@@ -888,10 +888,10 @@
   "untrackedTodayYen": 59
  },
  "status": {
-  "igCheckedAt": "2026-12-19T13:50:46.733Z",
+  "igCheckedAt": "2026-12-19T13:53:08.241Z",
   "igNote": "Instagramの読み取り権限が拒否されているため、投稿の再生数などの指標を取得できませんでした（content.read が policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T13:45:52.434Z",
+  "lastRefreshAt": "2026-12-19T14:45:51.222Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -911,7 +911,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 269
+  "worksCount": 271
  },
  "trend": [
   {
@@ -1019,7 +1019,7 @@
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T22:51:21+09:00",
+ "updatedAt": "2026-12-19T23:46:14+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3695,7 +3695,7 @@
    "title": "上司と仲良くなったら"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3706,7 +3706,7 @@
    "title": "搾精病棟〜性格最悪のナースしかいない病院で射精管理生活〜"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3948,7 +3948,7 @@
    "title": "犬猿の仲の同僚と仲良くしたら"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3959,7 +3959,7 @@
    "title": "Room13"
   },
   {
-   "account": null,
+   "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3970,7 +3970,7 @@
    "title": "神に届かぬ祈りでも 後編"
   },
   {
-   "account": null,
+   "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -3979,6 +3979,28 @@
    "shortUrl": "https://is.gd/b8m9060",
    "slug": "b8m9060",
    "title": "神様 働いてください！"
+  },
+  {
+   "account": "@natalia671902",
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b8m9616",
+   "slug": "b8m9616",
+   "title": "BEHIND THE MASK"
+  },
+  {
+   "account": "@natalia671902",
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b8m9623",
+   "slug": "b8m9623",
+   "title": "すいーとクロスオーバー"
   }
  ]
 }

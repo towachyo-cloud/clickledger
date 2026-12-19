@@ -888,10 +888,10 @@
   "untrackedTodayYen": 59
  },
  "status": {
-  "igCheckedAt": "2026-12-19T08:49:32.044Z",
-  "igNote": "Instagramの読み取り権限が拒否されているため、投稿の再生数などの指標を取得できませんでした（content.read が policy_denied）。",
+  "igCheckedAt": "2026-12-19T09:49:51.213Z",
+  "igNote": "Instagramの読み取り権限が拒否されているため、リールの再生数等は取得できませんでした（content.read が policy_denied）。",
   "igStatus": "denied",
-  "lastRefreshAt": "2026-12-19T08:45:50.651Z",
+  "lastRefreshAt": "2026-12-19T09:46:10.904Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -911,7 +911,7 @@
   "salesYen": 1754,
   "viewsKnown": 0,
   "viewsTotal": 0,
-  "worksCount": 268
+  "worksCount": 269
  },
  "trend": [
   {
@@ -1019,7 +1019,7 @@
    "date": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T18:46:22+09:00",
+ "updatedAt": "2026-12-19T19:45:54+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3960,14 +3960,25 @@
   },
   {
    "account": null,
-   "clicksToday": null,
-   "clicksTotal": null,
-   "clicksWeek": null,
+   "clicksToday": 0,
+   "clicksTotal": 0,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b9f002",
    "slug": "b9f002",
    "title": "神に届かぬ祈りでも 後編"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b8m9060",
+   "slug": "b8m9060",
+   "title": "神様 働いてください！"
   }
  ]
 }

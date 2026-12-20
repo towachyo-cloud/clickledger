@@ -17,10 +17,17 @@
           "dayYen": 134,
           "title": "バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜",
           "trackedTitle": null
+        },
+        {
+          "code": "b915awnmg03956",
+          "dayCount": 1,
+          "dayYen": 23,
+          "title": "芯まで温めて",
+          "trackedTitle": null
         }
       ],
-      "revenueCount": 2,
-      "revenueYen": 365,
+      "revenueCount": 4,
+      "revenueYen": 2388,
       "trackedCount": 1,
       "trackedYen": 231
     },
@@ -786,18 +793,18 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 2,
-        "dayYen": 365,
-        "monthCount": 97,
-        "monthYen": 19424
+        "dayCount": 4,
+        "dayYen": 2388,
+        "monthCount": 99,
+        "monthYen": 21447
       }
     ],
     "categoryMonthCount": 69,
     "categoryMonthYen": 2343,
     "clicksMonth": 7791,
     "date": "2026-12-20",
-    "directMonthCount": 22,
-    "directMonthYen": 5681,
+    "directMonthCount": 23,
+    "directMonthYen": 5704,
     "history": [
       {
         "date": "2026-12-07",
@@ -892,34 +899,34 @@
       },
       {
         "date": "2026-12-20",
-        "dayCount": 2,
-        "dayYen": 365,
-        "monthCount": 97,
-        "monthYen": 19424
+        "dayCount": 4,
+        "dayYen": 2388,
+        "monthCount": 99,
+        "monthYen": 21447
       }
     ],
-    "monthCount": 97,
-    "monthYen": 19424,
+    "monthCount": 99,
+    "monthYen": 21447,
     "productMonthCount": null,
     "productMonthYen": null,
-    "serviceMonthCount": 6,
-    "serviceMonthYen": 11400,
-    "todayCount": 2,
-    "todayYen": 365,
+    "serviceMonthCount": 7,
+    "serviceMonthYen": 13400,
+    "todayCount": 4,
+    "todayYen": 2388,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 1,
-    "untrackedTodayYen": 134
+    "untrackedTodayCount": 3,
+    "untrackedTodayYen": 2157
   },
   "status": {
-    "igCheckedAt": "2026-12-20T11:50:26.858Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
+    "igCheckedAt": "2026-12-20T12:53:49.604Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-20T12:45:51.172Z",
+    "lastRefreshAt": "2026-12-20T13:45:50.187Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-20T07:14:51.345Z",
+    "salesSyncedAt": "2026-12-20T13:09:01.345Z",
     "today": "2026-12-20"
   },
   "totals": {
@@ -1047,7 +1054,7 @@
       "date": "2026-12-20"
     }
   ],
-  "updatedAt": "2026-12-20T21:46:11+09:00",
+  "updatedAt": "2026-12-20T22:46:10+09:00",
   "works": [
     {
       "account": "@eliane67007",

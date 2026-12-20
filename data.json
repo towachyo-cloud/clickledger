@@ -1,7 +1,7 @@
 {
   "daily": [
     {
-      "clicks": 17,
+      "clicks": 18,
       "date": "2026-12-20",
       "products": [
         {
@@ -10,10 +10,17 @@
           "dayYen": 231,
           "title": "元陰キャ達の同窓会",
           "trackedTitle": "メガネ美人が元インキャの友達と幸せになったら"
+        },
+        {
+          "code": "d_783660",
+          "dayCount": 1,
+          "dayYen": 134,
+          "title": "バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜",
+          "trackedTitle": null
         }
       ],
-      "revenueCount": 1,
-      "revenueYen": 231,
+      "revenueCount": 2,
+      "revenueYen": 365,
       "trackedCount": 1,
       "trackedYen": 231
     },
@@ -779,14 +786,14 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 1,
-        "dayYen": 231,
-        "monthCount": 96,
-        "monthYen": 19290
+        "dayCount": 2,
+        "dayYen": 365,
+        "monthCount": 97,
+        "monthYen": 19424
       }
     ],
-    "categoryMonthCount": 68,
-    "categoryMonthYen": 2209,
+    "categoryMonthCount": 69,
+    "categoryMonthYen": 2343,
     "clicksMonth": 7791,
     "date": "2026-12-20",
     "directMonthCount": 22,
@@ -885,40 +892,40 @@
       },
       {
         "date": "2026-12-20",
-        "dayCount": 1,
-        "dayYen": 231,
-        "monthCount": 96,
-        "monthYen": 19290
+        "dayCount": 2,
+        "dayYen": 365,
+        "monthCount": 97,
+        "monthYen": 19424
       }
     ],
-    "monthCount": 96,
-    "monthYen": 19290,
+    "monthCount": 97,
+    "monthYen": 19424,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 6,
     "serviceMonthYen": 11400,
-    "todayCount": 1,
-    "todayYen": 231,
+    "todayCount": 2,
+    "todayYen": 365,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 0,
-    "untrackedTodayYen": 0
+    "untrackedTodayCount": 1,
+    "untrackedTodayYen": 134
   },
   "status": {
-    "igCheckedAt": "2026-12-20T05:50:34.982Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数等の指標は取得できませんでした。",
+    "igCheckedAt": "2026-12-20T07:51:11.825Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-20T05:45:49.857Z",
+    "lastRefreshAt": "2026-12-20T07:45:50.273Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-20T01:08:30.065Z",
+    "salesSyncedAt": "2026-12-20T07:14:51.345Z",
     "today": "2026-12-20"
   },
   "totals": {
-    "clicksDelta": 17,
-    "clicksToday": 4,
-    "clicksTotal": 2008,
+    "clicksDelta": 18,
+    "clicksToday": 5,
+    "clicksTotal": 2009,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -1036,11 +1043,11 @@
       "date": "2026-12-19"
     },
     {
-      "clicksTotal": 2008,
+      "clicksTotal": 2009,
       "date": "2026-12-20"
     }
   ],
-  "updatedAt": "2026-12-20T15:46:06+09:00",
+  "updatedAt": "2026-12-20T16:52:11+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -1946,9 +1953,9 @@
     },
     {
       "account": "@mtten_8ix_eigght",
-      "clicksToday": 1,
-      "clicksTotal": 17,
-      "clicksWeek": 2,
+      "clicksToday": 2,
+      "clicksTotal": 18,
+      "clicksWeek": 3,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m5104",

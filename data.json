@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T08:16:39+09:00",
+  "updatedAt": "2026-12-21T08:46:52+09:00",
   "status": {
     "igCheckedAt": "2026-12-20T22:53:20.563Z",
     "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-20T22:45:50.279Z",
+    "lastRefreshAt": "2026-12-20T23:46:41.918Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-21"
   },
   "totals": {
-    "clicksDelta": 2,
-    "clicksToday": 9,
-    "clicksTotal": 2013,
+    "clicksDelta": 3,
+    "clicksToday": 10,
+    "clicksTotal": 2014,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -286,13 +286,13 @@
       "date": "2026-12-20"
     },
     {
-      "clicksTotal": 2013,
+      "clicksTotal": 2014,
       "date": "2026-12-21"
     }
   ],
   "daily": [
     {
-      "clicks": 2,
+      "clicks": 3,
       "date": "2026-12-21",
       "products": [],
       "revenueCount": null,
@@ -3329,9 +3329,9 @@
       "title": "ぎぶあんどていく！",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b8e9076",
-      "clicksTotal": 2,
-      "clicksWeek": 2,
-      "clicksToday": 1,
+      "clicksTotal": 3,
+      "clicksWeek": 3,
+      "clicksToday": 2,
       "salesCount": null,
       "salesYen": null
     },

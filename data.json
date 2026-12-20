@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T00:46:15+09:00",
+  "updatedAt": "2026-12-21T01:46:02+09:00",
   "status": {
-    "igCheckedAt": "2026-12-20T14:54:25.288Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）",
+    "igCheckedAt": "2026-12-20T15:51:20.452Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標は取得できませんでした（content.read / policy_denied）。",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-20T15:46:05.893Z",
     "salesMonth": "2026-12",
@@ -12,9 +12,9 @@
     "today": "2026-12-21"
   },
   "totals": {
-    "clicksDelta": 0,
-    "clicksToday": 7,
-    "clicksTotal": 2011,
+    "clicksDelta": 1,
+    "clicksToday": 8,
+    "clicksTotal": 2012,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -286,13 +286,13 @@
       "date": "2026-12-20"
     },
     {
-      "clicksTotal": 2011,
+      "clicksTotal": 2012,
       "date": "2026-12-21"
     }
   ],
   "daily": [
     {
-      "clicks": 0,
+      "clicks": 1,
       "date": "2026-12-21",
       "products": [],
       "revenueCount": null,
@@ -1602,9 +1602,9 @@
       "title": "陰キャJD えみるちゃんはハメてみたい！！！！",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4044",
-      "clicksTotal": 30,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 31,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

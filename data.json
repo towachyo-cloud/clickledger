@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T03:46:23+09:00",
+  "updatedAt": "2026-12-21T08:16:39+09:00",
   "status": {
-    "igCheckedAt": "2026-12-20T17:51:56.062Z",
+    "igCheckedAt": "2026-12-20T22:53:20.563Z",
     "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-20T18:46:16.671Z",
+    "lastRefreshAt": "2026-12-20T22:45:50.279Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-21"
   },
   "totals": {
-    "clicksDelta": 1,
-    "clicksToday": 8,
-    "clicksTotal": 2012,
+    "clicksDelta": 2,
+    "clicksToday": 9,
+    "clicksTotal": 2013,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -286,13 +286,13 @@
       "date": "2026-12-20"
     },
     {
-      "clicksTotal": 2012,
+      "clicksTotal": 2013,
       "date": "2026-12-21"
     }
   ],
   "daily": [
     {
-      "clicks": 1,
+      "clicks": 2,
       "date": "2026-12-21",
       "products": [],
       "revenueCount": null,
@@ -2867,9 +2867,9 @@
       "title": "食べちゃっていいですか",
       "account": "@lara307025",
       "shortUrl": "https://is.gd/b6m7110",
-      "clicksTotal": 7,
-      "clicksWeek": 6,
-      "clicksToday": 1,
+      "clicksTotal": 8,
+      "clicksWeek": 7,
+      "clicksToday": 2,
       "salesCount": null,
       "salesYen": null
     },

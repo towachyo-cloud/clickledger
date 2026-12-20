@@ -1,7 +1,7 @@
 {
   "daily": [
     {
-      "clicks": 16,
+      "clicks": 17,
       "date": "2026-12-20",
       "products": [
         {
@@ -905,7 +905,7 @@
     "untrackedTodayYen": 0
   },
   "status": {
-    "igCheckedAt": "2026-12-20T02:51:50.897Z",
+    "igCheckedAt": "2026-12-20T03:55:42.078Z",
     "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-20T03:46:07.341Z",
@@ -916,9 +916,9 @@
     "today": "2026-12-20"
   },
   "totals": {
-    "clicksDelta": 16,
-    "clicksToday": 3,
-    "clicksTotal": 2007,
+    "clicksDelta": 17,
+    "clicksToday": 4,
+    "clicksTotal": 2008,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -1036,11 +1036,11 @@
       "date": "2026-12-19"
     },
     {
-      "clicksTotal": 2007,
+      "clicksTotal": 2008,
       "date": "2026-12-20"
     }
   ],
-  "updatedAt": "2026-12-20T12:46:23+09:00",
+  "updatedAt": "2026-12-20T13:46:07+09:00",
   "works": [
     {
       "account": "@eliane67007",
@@ -2561,7 +2561,7 @@
       "title": "幼馴染セラピー（単話）"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 2,
       "clicksWeek": 0,
@@ -2639,9 +2639,9 @@
     },
     {
       "account": "@natalia671902",
-      "clicksToday": 0,
-      "clicksTotal": 8,
-      "clicksWeek": 6,
+      "clicksToday": 1,
+      "clicksTotal": 9,
+      "clicksWeek": 7,
       "salesCount": null,
       "salesYen": null,
       "shortUrl": "https://is.gd/b6m7037",
@@ -3078,7 +3078,7 @@
       "title": "後輩とサシ飲みに行ったらヤバすぎた"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3089,7 +3089,7 @@
       "title": "キャバ嬢の幼馴染とデートしたら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3155,7 +3155,7 @@
       "title": "年上エルフを好きになったら"
     },
     {
-      "account": null,
+      "account": "@eliane67007",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3826,7 +3826,7 @@
       "title": "美人な先輩が鍵を無くしたら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3903,7 +3903,7 @@
       "title": "ケモミミさんに助けて貰ったら"
     },
     {
-      "account": null,
+      "account": "@natalia671902",
       "clicksToday": 0,
       "clicksTotal": 0,
       "clicksWeek": 0,

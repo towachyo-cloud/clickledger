@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21T22:46:06+09:00",
+  "updatedAt": "2026-12-22T05:47:04+09:00",
   "status": {
-    "igCheckedAt": "2026-12-21T12:51:37.959Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（content.read / policy_denied）。",
+    "igCheckedAt": "2026-12-21T19:52:55.958Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-21T13:45:49.679Z",
+    "lastRefreshAt": "2026-12-21T20:45:52.382Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
     "salesSyncedAt": "2026-12-21T13:06:05.641Z",
-    "today": "2026-12-21"
+    "today": "2026-12-22"
   },
   "totals": {
-    "clicksDelta": 11,
+    "clicksDelta": 0,
     "clicksToday": 8,
     "clicksTotal": 2022,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
-    "salesTodayCount": 0,
+    "salesTodayCount": null,
     "salesTodayPartial": false,
-    "salesTodayYen": 0,
+    "salesTodayYen": null,
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
@@ -51,8 +51,8 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 5,
-        "dayYen": 668,
+        "dayCount": null,
+        "dayYen": null,
         "monthCount": 104,
         "monthYen": 22115
       }
@@ -169,12 +169,12 @@
     "productMonthYen": null,
     "serviceMonthCount": 7,
     "serviceMonthYen": 13400,
-    "todayCount": 5,
-    "todayYen": 668,
+    "todayCount": null,
+    "todayYen": null,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 5,
-    "untrackedTodayYen": 668
+    "untrackedTodayCount": null,
+    "untrackedTodayYen": null
   },
   "trend": [
     {
@@ -288,9 +288,22 @@
     {
       "clicksTotal": 2022,
       "date": "2026-12-21"
+    },
+    {
+      "clicksTotal": 2022,
+      "date": "2026-12-22"
     }
   ],
   "daily": [
+    {
+      "clicks": 0,
+      "date": "2026-12-22",
+      "products": [],
+      "revenueCount": null,
+      "revenueYen": null,
+      "trackedCount": null,
+      "trackedYen": null
+    },
     {
       "clicks": 11,
       "date": "2026-12-21",

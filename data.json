@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:46:52+09:00",
+  "updatedAt": "2026-12-21T09:46:26+09:00",
   "status": {
-    "igCheckedAt": "2026-12-20T22:53:20.563Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などの指標を取得できませんでした。",
+    "igCheckedAt": "2026-12-20T23:52:45.168Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-20T23:46:41.918Z",
     "salesMonth": "2026-12",
@@ -13,7 +13,7 @@
   },
   "totals": {
     "clicksDelta": 3,
-    "clicksToday": 10,
+    "clicksToday": 1,
     "clicksTotal": 2014,
     "salesCount": 9,
     "salesMonthCount": null,
@@ -1086,7 +1086,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m3011",
       "clicksTotal": 178,
-      "clicksWeek": 3,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": 2,
       "salesYen": 290
@@ -1163,7 +1163,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m3024",
       "clicksTotal": 120,
-      "clicksWeek": 2,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": 2,
       "salesYen": 462
@@ -1207,7 +1207,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m3035",
       "clicksTotal": 30,
-      "clicksWeek": 3,
+      "clicksWeek": 2,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -1218,7 +1218,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m3040",
       "clicksTotal": 51,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -1318,7 +1318,7 @@
       "shortUrl": "https://is.gd/b6m3125",
       "clicksTotal": 35,
       "clicksWeek": 2,
-      "clicksToday": 1,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -1604,7 +1604,7 @@
       "shortUrl": "https://is.gd/b6m4044",
       "clicksTotal": 31,
       "clicksWeek": 1,
-      "clicksToday": 1,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -1867,7 +1867,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m5072",
       "clicksTotal": 6,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -1978,7 +1978,7 @@
       "shortUrl": "https://is.gd/b6m5104",
       "clicksTotal": 18,
       "clicksWeek": 3,
-      "clicksToday": 2,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -2659,7 +2659,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7073",
       "clicksTotal": 3,
-      "clicksWeek": 2,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2671,7 +2671,7 @@
       "shortUrl": "https://is.gd/b6m7037",
       "clicksTotal": 9,
       "clicksWeek": 7,
-      "clicksToday": 1,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -2703,7 +2703,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7074",
       "clicksTotal": 10,
-      "clicksWeek": 5,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2714,7 +2714,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7080",
       "clicksTotal": 10,
-      "clicksWeek": 9,
+      "clicksWeek": 2,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2758,7 +2758,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7007",
       "clicksTotal": 4,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2780,7 +2780,7 @@
       "account": "@lara307025",
       "shortUrl": "https://is.gd/b6m7086",
       "clicksTotal": 6,
-      "clicksWeek": 5,
+      "clicksWeek": 2,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2791,7 +2791,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m7015",
       "clicksTotal": 3,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -2869,7 +2869,7 @@
       "shortUrl": "https://is.gd/b6m7110",
       "clicksTotal": 8,
       "clicksWeek": 7,
-      "clicksToday": 2,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -2978,7 +2978,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b7e9203",
       "clicksTotal": 10,
-      "clicksWeek": 8,
+      "clicksWeek": 4,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3319,7 +3319,7 @@
       "account": "@lara307025",
       "shortUrl": "https://is.gd/b6m7152",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3331,7 +3331,7 @@
       "shortUrl": "https://is.gd/b8e9076",
       "clicksTotal": 3,
       "clicksWeek": 3,
-      "clicksToday": 2,
+      "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
     },
@@ -3363,7 +3363,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8002",
       "clicksTotal": 5,
-      "clicksWeek": 5,
+      "clicksWeek": 4,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3374,7 +3374,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8018",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3385,7 +3385,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8035",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3396,7 +3396,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8e120",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3407,7 +3407,7 @@
       "account": "@lara307025",
       "shortUrl": "https://is.gd/b8e9124",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3418,7 +3418,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8e126",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3429,7 +3429,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8f190",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3440,7 +3440,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m9114",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3451,7 +3451,7 @@
       "account": "@lara307025",
       "shortUrl": "https://is.gd/b7m8157",
       "clicksTotal": 2,
-      "clicksWeek": 2,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3462,7 +3462,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8167",
       "clicksTotal": 2,
-      "clicksWeek": 2,
+      "clicksWeek": 1,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3473,7 +3473,7 @@
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8118",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3484,7 +3484,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8r9395",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3495,7 +3495,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8r380",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3506,7 +3506,7 @@
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b8r9345",
       "clicksTotal": 1,
-      "clicksWeek": 1,
+      "clicksWeek": 0,
       "clicksToday": 0,
       "salesCount": null,
       "salesYen": null
@@ -3899,7 +3899,7 @@
     {
       "slug": "ig5g055",
       "title": "元カレとよりを戻そうとしたら",
-      "account": null,
+      "account": "@lara307025",
       "shortUrl": "https://is.gd/ig5g055",
       "clicksTotal": 0,
       "clicksWeek": 0,

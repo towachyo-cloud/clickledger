@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T18:45:55+09:00",
+  "updatedAt": "2026-12-21T22:07:05+09:00",
   "status": {
-    "igCheckedAt": "2026-12-21T08:47:03.313Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
+    "igCheckedAt": "2026-12-21T12:51:37.959Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（content.read / policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-21T08:45:51.278Z",
+    "lastRefreshAt": "2026-12-21T12:45:50.593Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-21T07:14:19.232Z",
+    "salesSyncedAt": "2026-12-21T13:06:05.641Z",
     "today": "2026-12-21"
   },
   "totals": {
-    "clicksDelta": 10,
-    "clicksToday": 7,
-    "clicksTotal": 2021,
+    "clicksDelta": 11,
+    "clicksToday": 8,
+    "clicksTotal": 2022,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -51,18 +51,18 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 2,
-        "dayYen": 396,
-        "monthCount": 101,
-        "monthYen": 21843
+        "dayCount": 5,
+        "dayYen": 668,
+        "monthCount": 104,
+        "monthYen": 22115
       }
     ],
-    "categoryMonthCount": 69,
-    "categoryMonthYen": 2343,
+    "categoryMonthCount": 71,
+    "categoryMonthYen": 2461,
     "clicksMonth": 8225,
     "date": "2026-12-21",
-    "directMonthCount": 25,
-    "directMonthYen": 6100,
+    "directMonthCount": 26,
+    "directMonthYen": 6254,
     "history": [
       {
         "date": "2026-12-08",
@@ -157,24 +157,24 @@
       },
       {
         "date": "2026-12-21",
-        "dayCount": 2,
-        "dayYen": 396,
-        "monthCount": 101,
-        "monthYen": 21843
+        "dayCount": 5,
+        "dayYen": 668,
+        "monthCount": 104,
+        "monthYen": 22115
       }
     ],
-    "monthCount": 101,
-    "monthYen": 21843,
+    "monthCount": 104,
+    "monthYen": 22115,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 7,
     "serviceMonthYen": 13400,
-    "todayCount": 2,
-    "todayYen": 396,
+    "todayCount": 5,
+    "todayYen": 668,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 2,
-    "untrackedTodayYen": 396
+    "untrackedTodayCount": 5,
+    "untrackedTodayYen": 668
   },
   "trend": [
     {
@@ -286,13 +286,13 @@
       "date": "2026-12-20"
     },
     {
-      "clicksTotal": 2021,
+      "clicksTotal": 2022,
       "date": "2026-12-21"
     }
   ],
   "daily": [
     {
-      "clicks": 10,
+      "clicks": 11,
       "date": "2026-12-21",
       "products": [
         {
@@ -308,10 +308,31 @@
           "dayYen": 165,
           "title": "嘘もつかない純粋な存在〜下校中、仲良し学級のゆうちゃんにレ●プされた話〜",
           "trackedTitle": null
+        },
+        {
+          "code": "s011akamj01448",
+          "dayCount": 1,
+          "dayYen": 154,
+          "title": "オナホレイヤーまこ",
+          "trackedTitle": null
+        },
+        {
+          "code": "b390bleed05229",
+          "dayCount": 1,
+          "dayYen": 59,
+          "title": "スワッピンパーティー 〜魅惑の乱交旅行〜 第1話",
+          "trackedTitle": null
+        },
+        {
+          "code": "b915awnmg04420",
+          "dayCount": 1,
+          "dayYen": 59,
+          "title": "僕の考えた最強の修学旅行",
+          "trackedTitle": null
         }
       ],
-      "revenueCount": 2,
-      "revenueYen": 396,
+      "revenueCount": 5,
+      "revenueYen": 668,
       "trackedCount": 0,
       "trackedYen": 0
     },
@@ -3377,9 +3398,9 @@
       "title": "25時のシンデレラ",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m8002",
-      "clicksTotal": 5,
-      "clicksWeek": 4,
-      "clicksToday": 0,
+      "clicksTotal": 6,
+      "clicksWeek": 5,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

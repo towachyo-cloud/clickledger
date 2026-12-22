@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T09:46:24+09:00",
+  "updatedAt": "2026-12-22T10:46:38+09:00",
   "status": {
-    "igCheckedAt": "2026-12-21T23:52:46.693Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標は取得できませんでした（content.read / policy_denied）。",
+    "igCheckedAt": "2026-12-22T00:49:35.763Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-22T00:46:09.792Z",
+    "lastRefreshAt": "2026-12-22T01:45:50.744Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-21T13:06:05.641Z",
+    "salesSyncedAt": "2026-12-22T01:05:26.591Z",
     "today": "2026-12-22"
   },
   "totals": {
@@ -18,9 +18,9 @@
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
-    "salesTodayCount": null,
+    "salesTodayCount": 0,
     "salesTodayPartial": false,
-    "salesTodayYen": null,
+    "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 0,
     "viewsTotal": 0,
@@ -51,26 +51,19 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": null,
-        "dayYen": null,
+        "dayCount": 0,
+        "dayYen": 0,
         "monthCount": 104,
         "monthYen": 22115
       }
     ],
     "categoryMonthCount": 71,
     "categoryMonthYen": 2461,
-    "clicksMonth": 8225,
-    "date": "2026-12-21",
+    "clicksMonth": 8583,
+    "date": "2026-12-22",
     "directMonthCount": 26,
     "directMonthYen": 6254,
     "history": [
-      {
-        "date": "2026-12-08",
-        "dayCount": 1,
-        "dayYen": 231,
-        "monthCount": 32,
-        "monthYen": 8989
-      },
       {
         "date": "2026-12-09",
         "dayCount": 2,
@@ -161,6 +154,13 @@
         "dayYen": 668,
         "monthCount": 104,
         "monthYen": 22115
+      },
+      {
+        "date": "2026-12-22",
+        "dayCount": 0,
+        "dayYen": 0,
+        "monthCount": 104,
+        "monthYen": 22115
       }
     ],
     "monthCount": 104,
@@ -169,12 +169,12 @@
     "productMonthYen": null,
     "serviceMonthCount": 7,
     "serviceMonthYen": 13400,
-    "todayCount": null,
-    "todayYen": null,
+    "todayCount": 0,
+    "todayYen": 0,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": null,
-    "untrackedTodayYen": null
+    "untrackedTodayCount": 0,
+    "untrackedTodayYen": 0
   },
   "trend": [
     {
@@ -299,10 +299,10 @@
       "clicks": 2,
       "date": "2026-12-22",
       "products": [],
-      "revenueCount": null,
-      "revenueYen": null,
-      "trackedCount": null,
-      "trackedYen": null
+      "revenueCount": 0,
+      "revenueYen": 0,
+      "trackedCount": 0,
+      "trackedYen": 0
     },
     {
       "clicks": 11,

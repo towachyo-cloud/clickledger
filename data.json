@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T13:46:16+09:00",
+  "updatedAt": "2026-12-22T17:52:44+09:00",
   "status": {
-    "igCheckedAt": "2026-12-22T03:49:41.735Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read / policy_denied）。",
+    "igCheckedAt": "2026-12-22T08:51:40.051Z",
+    "igNote": "Instagramの読み取り権限が拒否されている",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-22T04:45:49.737Z",
+    "lastRefreshAt": "2026-12-22T08:45:49.816Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-22T01:05:26.591Z",
+    "salesSyncedAt": "2026-12-22T07:09:57.491Z",
     "today": "2026-12-22"
   },
   "totals": {
-    "clicksDelta": 4,
-    "clicksToday": 2,
-    "clicksTotal": 2026,
+    "clicksDelta": 6,
+    "clicksToday": 4,
+    "clicksTotal": 2028,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -290,13 +290,13 @@
       "date": "2026-12-21"
     },
     {
-      "clicksTotal": 2026,
+      "clicksTotal": 2028,
       "date": "2026-12-22"
     }
   ],
   "daily": [
     {
-      "clicks": 4,
+      "clicks": 6,
       "date": "2026-12-22",
       "products": [],
       "revenueCount": 0,
@@ -1321,9 +1321,9 @@
       "title": "ゲキタイヤッカイハイシンシャ",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m3075",
-      "clicksTotal": 90,
-      "clicksWeek": 2,
-      "clicksToday": 0,
+      "clicksTotal": 91,
+      "clicksWeek": 3,
+      "clicksToday": 1,
       "salesCount": 1,
       "salesYen": 231
     },
@@ -3488,9 +3488,9 @@
       "title": "遅咲きの恋結び",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m9114",
-      "clicksTotal": 2,
-      "clicksWeek": 1,
-      "clicksToday": 1,
+      "clicksTotal": 3,
+      "clicksWeek": 2,
+      "clicksToday": 2,
       "salesCount": null,
       "salesYen": null
     },
@@ -3816,7 +3816,7 @@
     {
       "slug": "ig5g043",
       "title": "お助けロボットが壊れたら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g043",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3827,7 +3827,7 @@
     {
       "slug": "ig5g044",
       "title": "年上の女性が成長したら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g044",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3838,7 +3838,7 @@
     {
       "slug": "ig5g045",
       "title": "ドジっ子ハウスキーパーが本気を出したら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g045",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3849,7 +3849,7 @@
     {
       "slug": "ig5g046",
       "title": "同窓会で久しぶりに会ったら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g046",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3860,7 +3860,7 @@
     {
       "slug": "ig5g047",
       "title": "お堅い同僚が本気を出したら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g047",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3893,7 +3893,7 @@
     {
       "slug": "ig5g050",
       "title": "美人な先輩が鍵を無くしたら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g050",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3915,7 +3915,7 @@
     {
       "slug": "ig5g052",
       "title": "筋トレ女子の私服姿が",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g052",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3937,7 +3937,7 @@
     {
       "slug": "ig5g054",
       "title": "彼女に好きなところを聞いたら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g054",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3959,7 +3959,7 @@
     {
       "slug": "ig5g056",
       "title": "ライブ後に打ち上げに行ったら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g056",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3970,7 +3970,7 @@
     {
       "slug": "ig5g057",
       "title": "ケモミミさんに助けて貰ったら",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g057",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -3992,7 +3992,7 @@
     {
       "slug": "ig5g059",
       "title": "一目惚れした美女の正体が",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g059",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -4003,7 +4003,7 @@
     {
       "slug": "ig5g060",
       "title": "バーで出会った女性が",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g060",
       "clicksTotal": 0,
       "clicksWeek": 0,
@@ -4014,7 +4014,7 @@
     {
       "slug": "ig5g061",
       "title": "子宝を授かりたい妻が",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/ig5g061",
       "clicksTotal": 0,
       "clicksWeek": 0,

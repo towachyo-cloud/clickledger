@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T17:52:44+09:00",
+  "updatedAt": "2026-12-22T18:46:10+09:00",
   "status": {
-    "igCheckedAt": "2026-12-22T08:51:40.051Z",
+    "igCheckedAt": "2026-12-22T08:53:34.175Z",
     "igNote": "Instagramの読み取り権限が拒否されている",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-22T08:45:49.816Z",
+    "lastRefreshAt": "2026-12-22T09:45:49.990Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T06:54:33+09:00",
+  "updatedAt": "2026-12-23T09:31:28+09:00",
   "status": {
-    "igCheckedAt": "2026-12-22T21:50:07.514Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿メトリクスを取得できませんでした。",
+    "igCheckedAt": "2026-12-22T23:52:54.598Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、投稿メトリクスを取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-22T21:45:51.726Z",
+    "lastRefreshAt": "2026-12-22T23:45:50.091Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-23"
   },
   "totals": {
-    "clicksDelta": 2,
-    "clicksToday": 6,
-    "clicksTotal": 2030,
+    "clicksDelta": 3,
+    "clicksToday": 7,
+    "clicksTotal": 2031,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -294,13 +294,13 @@
       "date": "2026-12-22"
     },
     {
-      "clicksTotal": 2030,
+      "clicksTotal": 2031,
       "date": "2026-12-23"
     }
   ],
   "daily": [
     {
-      "clicks": 2,
+      "clicks": 3,
       "date": "2026-12-23",
       "products": [],
       "revenueCount": null,
@@ -2038,9 +2038,9 @@
       "title": "白百合と黒鴉〜清楚令嬢は冷酷公爵に嫁ぎたい〜（単話）",
       "account": "@mtten_8ix_eigght",
       "shortUrl": "https://is.gd/b6m5104",
-      "clicksTotal": 18,
-      "clicksWeek": 3,
-      "clicksToday": 0,
+      "clicksTotal": 19,
+      "clicksWeek": 4,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

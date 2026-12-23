@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T22:46:07+09:00",
+  "updatedAt": "2026-12-23T23:46:11+09:00",
   "status": {
-    "igCheckedAt": "2026-12-23T12:50:46.474Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read）ため、投稿の再生数等は取得できませんでした。",
+    "igCheckedAt": "2026-12-23T13:50:17.789Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、再生数などの指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-23T12:46:10.370Z",
+    "lastRefreshAt": "2026-12-23T14:45:51.253Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-23"
   },
   "totals": {
-    "clicksDelta": 9,
-    "clicksToday": 6,
-    "clicksTotal": 2037,
+    "clicksDelta": 10,
+    "clicksToday": 7,
+    "clicksTotal": 2038,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -294,13 +294,13 @@
       "date": "2026-12-22"
     },
     {
-      "clicksTotal": 2037,
+      "clicksTotal": 2038,
       "date": "2026-12-23"
     }
   ],
   "daily": [
     {
-      "clicks": 9,
+      "clicks": 10,
       "date": "2026-12-23",
       "products": [
         {
@@ -1155,9 +1155,9 @@
       "title": "恋する一等星",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b6m3011",
-      "clicksTotal": 179,
-      "clicksWeek": 1,
-      "clicksToday": 1,
+      "clicksTotal": 180,
+      "clicksWeek": 2,
+      "clicksToday": 2,
       "salesCount": 2,
       "salesYen": 290
     },

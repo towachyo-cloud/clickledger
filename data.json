@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T16:47:53+09:00",
+  "updatedAt": "2026-12-23T17:46:08+09:00",
   "status": {
-    "igCheckedAt": "2026-12-23T06:54:25.868Z",
-    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read policy_denied）。",
+    "igCheckedAt": "2026-12-23T07:51:46.844Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（policy_denied）。",
     "igStatus": "denied",
     "lastRefreshAt": "2026-12-23T07:46:17.565Z",
     "salesMonth": "2026-12",

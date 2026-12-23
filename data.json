@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T15:46:29+09:00",
+  "updatedAt": "2026-12-23T16:47:53+09:00",
   "status": {
-    "igCheckedAt": "2026-12-23T04:53:43.995Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標を取得できませんでした。",
+    "igCheckedAt": "2026-12-23T06:54:25.868Z",
+    "igNote": "Instagramの読み取り権限が拒否されているため、リール指標を取得できませんでした（content.read policy_denied）。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-23T06:45:54.400Z",
+    "lastRefreshAt": "2026-12-23T07:46:17.565Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-23T01:07:55.760Z",
+    "salesSyncedAt": "2026-12-23T07:06:54.492Z",
     "today": "2026-12-23"
   },
   "totals": {
@@ -51,14 +51,14 @@
       },
       {
         "afId": "bob-006",
-        "dayCount": 0,
-        "dayYen": 0,
-        "monthCount": 104,
-        "monthYen": 22115
+        "dayCount": 1,
+        "dayYen": 75,
+        "monthCount": 105,
+        "monthYen": 22190
       }
     ],
-    "categoryMonthCount": 71,
-    "categoryMonthYen": 2461,
+    "categoryMonthCount": 72,
+    "categoryMonthYen": 2536,
     "clicksMonth": 8879,
     "date": "2026-12-23",
     "directMonthCount": 26,
@@ -157,24 +157,24 @@
       },
       {
         "date": "2026-12-23",
-        "dayCount": 0,
-        "dayYen": 0,
-        "monthCount": 104,
-        "monthYen": 22115
+        "dayCount": 1,
+        "dayYen": 75,
+        "monthCount": 105,
+        "monthYen": 22190
       }
     ],
-    "monthCount": 104,
-    "monthYen": 22115,
+    "monthCount": 105,
+    "monthYen": 22190,
     "productMonthCount": null,
     "productMonthYen": null,
     "serviceMonthCount": 7,
     "serviceMonthYen": 13400,
-    "todayCount": 0,
-    "todayYen": 0,
+    "todayCount": 1,
+    "todayYen": 75,
     "untrackedMonthCount": null,
     "untrackedMonthYen": null,
-    "untrackedTodayCount": 0,
-    "untrackedTodayYen": 0
+    "untrackedTodayCount": 1,
+    "untrackedTodayYen": 75
   },
   "trend": [
     {
@@ -302,9 +302,17 @@
     {
       "clicks": 6,
       "date": "2026-12-23",
-      "products": [],
-      "revenueCount": 0,
-      "revenueYen": 0,
+      "products": [
+        {
+          "code": "b653aovrp02393",
+          "dayCount": 1,
+          "dayYen": 75,
+          "title": "攻撃力ゼロから始める剣聖譚 1",
+          "trackedTitle": null
+        }
+      ],
+      "revenueCount": 1,
+      "revenueYen": 75,
       "trackedCount": 0,
       "trackedYen": 0
     },

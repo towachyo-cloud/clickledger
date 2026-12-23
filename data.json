@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T00:46:15+09:00",
+  "updatedAt": "2026-12-23T06:54:33+09:00",
   "status": {
-    "igCheckedAt": "2026-12-22T14:50:40.072Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などのメトリクスは取得できませんでした。",
+    "igCheckedAt": "2026-12-22T21:50:07.514Z",
+    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、投稿メトリクスを取得できませんでした。",
     "igStatus": "denied",
-    "lastRefreshAt": "2026-12-22T15:45:50.371Z",
+    "lastRefreshAt": "2026-12-22T21:45:51.726Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-23"
   },
   "totals": {
-    "clicksDelta": 1,
-    "clicksToday": 5,
-    "clicksTotal": 2029,
+    "clicksDelta": 2,
+    "clicksToday": 6,
+    "clicksTotal": 2030,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -294,13 +294,13 @@
       "date": "2026-12-22"
     },
     {
-      "clicksTotal": 2029,
+      "clicksTotal": 2030,
       "date": "2026-12-23"
     }
   ],
   "daily": [
     {
-      "clicks": 1,
+      "clicks": 2,
       "date": "2026-12-23",
       "products": [],
       "revenueCount": null,
@@ -3501,9 +3501,9 @@
       "title": "遅咲きの恋結び",
       "account": "@natalia671902",
       "shortUrl": "https://is.gd/b7m9114",
-      "clicksTotal": 3,
-      "clicksWeek": 2,
-      "clicksToday": 2,
+      "clicksTotal": 4,
+      "clicksWeek": 3,
+      "clicksToday": 3,
       "salesCount": null,
       "salesYen": null
     },

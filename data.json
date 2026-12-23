@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:14:39+09:00",
+  "updatedAt": "2026-12-23T11:46:06+09:00",
   "status": {
     "igCheckedAt": "2026-12-23T01:49:01.157Z",
     "igNote": "Instagramの読み取り権限が拒否されている（policy_denied: content.read denied）ため、再生数などのメトリクスを取得できませんでした。",

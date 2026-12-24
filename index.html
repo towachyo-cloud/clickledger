@@ -135,6 +135,23 @@
   .meter-bar span.over{background:linear-gradient(90deg,var(--gold),#f59e0b)}
   .over-badge{display:inline-block;background:var(--gold);color:#231a00;font-weight:800;font-size:13px;border-radius:99px;padding:3px 12px;margin-left:8px}
 
+  /* sales sources （DMM以外の売上ソース＋全ソース合計） */
+  .src-total{background:linear-gradient(135deg,#14351f,#141f36 70%);border:1px solid #166534;border-radius:14px;padding:14px 16px;margin-bottom:10px}
+  .src-total .st-label{font-size:12px;color:#86efac;font-weight:700;letter-spacing:.03em}
+  .src-total .st-value{font-size:30px;font-weight:800;line-height:1.25;margin-top:2px;font-variant-numeric:tabular-nums;color:var(--green)}
+  .src-total .st-sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .src-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+  .src-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .src-name{font-size:16px;font-weight:800}
+  .src-status{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#0e1730;border:1px solid var(--border);color:var(--muted)}
+  .src-status.ok{color:#86efac;border-color:#166534}
+  .src-stats{display:flex;gap:12px;margin-top:10px}
+  .src-hist{margin-top:10px;border-top:1px solid var(--border);padding-top:4px}
+  .src-hrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:6px 0;border-bottom:1px dashed var(--border);font-size:13px}
+  .src-hrow:last-child{border-bottom:0}
+  .src-hrow .hd{color:var(--muted);font-variant-numeric:tabular-nums}
+  .src-hrow .hn{font-variant-numeric:tabular-nums}
+
   /* daily cards */
   .day{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden}
   .day.latest{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
@@ -225,6 +242,9 @@
   <section class="hero hero-next" id="next"></section>
   <div class="cards" id="totals"></div>
 
+  <h2>売上ソース<span class="h-sub">全ソース合計と内訳</span></h2>
+  <div id="sources"></div>
+
   <h2>先月超えチャレンジ<span class="h-sub">DMM月間</span></h2>
   <div id="month-meter"></div>
 
@@ -267,6 +287,47 @@ let DATA = null;
 let ACH = [];
 let FRESH = new Set();
 
+/* ===== DMM以外の売上ソース（マイファンズ / アドネックス） =====
+   data.json の extraSales をそのまま使う。未取得のソースは数字が null で、
+   画面では「未取得」と出す（0で埋めて取得済みに見せない）。
+   合計・XP・実績には、取得できた分だけを合算する（ユーザー了承済みの合算仕様）。 */
+const EXTRA_KEYS = ['myfans', 'adnex'];
+function extraSource(key){
+  const s = (DATA.extraSales || {})[key] || {};
+  return {
+    label: s.label || (key === 'myfans' ? 'マイファンズ' : 'アドネックス'),
+    fetched: !!s.fetched,
+    status: s.status || 'not_started',
+    date: s.date ?? null,
+    dayCount: s.dayCount ?? null,
+    dayYen: s.dayYen ?? null,
+    monthCount: s.monthCount ?? null,
+    monthYen: s.monthYen ?? null,
+    history: Array.isArray(s.history) ? s.history : []
+  };
+}
+/* 記録開始以来の累計（history の日別合計）。XP と売上系実績の合算に使う */
+function extraCumulative(){
+  let count = 0, yenTotal = 0;
+  for (const key of EXTRA_KEYS){
+    for (const r of extraSource(key).history){
+      count += r.dayCount || 0;
+      yenTotal += r.dayYen || 0;
+    }
+  }
+  return { count, yen: yenTotal };
+}
+/* 指定日の他ソース内訳（日別カードの補助行用）。行が無いソースは含めない */
+function extraForDate(date){
+  const out = [];
+  for (const key of EXTRA_KEYS){
+    const s = extraSource(key);
+    const row = s.history.find(r => r.date === date);
+    if (row) out.push({ label: s.label, dayCount: row.dayCount, dayYen: row.dayYen });
+  }
+  return out;
+}
+
 /* ===== レベル / XP / 称号 =====
    XP = 累計クリック + floor(累計売上金額 / 10)
    Lv k → k+1 に必要なXPは 200*k（累計: Lv2=200, Lv3=600, Lv4=1200, Lv5=2000, ...）
@@ -274,7 +335,8 @@ let FRESH = new Set();
 const TITLES = ['見習い記録係','駆け出しコレクター','クリック職人','売上ハンター','バズ仕掛け人','数字の魔術師','王座への挑戦者','カリスマ店長','伝説の番人','クリックの神'];
 function computeXP(){
   const t = DATA.totals || {};
-  return (t.clicksTotal || 0) + Math.floor((t.salesYen || 0) / 10);
+  /* 累計売上には他ソース（マイファンズ/アドネックス）の累計も合算する */
+  return (t.clicksTotal || 0) + Math.floor(((t.salesYen || 0) + extraCumulative().yen) / 10);
 }
 function computeLevel(xp){
   let level = 1, base = 0, need = 200;
@@ -461,11 +523,22 @@ function renderToday(){
   const rev = d.revenueYen == null
     ? '<div class="hero-stat"><div class="v">—</div><div class="l">売上（記録待ち）</div></div>'
     : `<div class="hero-stat"><div class="v green">${yen(d.revenueYen)}</div><div class="l">売上 ${num(d.revenueCount)} 件 🎉</div></div>`;
+  /* 他ソースの今日分があれば、全ソース合計も出す（取得できた分だけ合算） */
+  const extrasToday = extraForDate(d.date);
+  let allRev = '';
+  if (extrasToday.length){
+    const parts = [];
+    let sumYen = 0, sumCount = 0, hasYen = false;
+    if (d.revenueYen != null){ sumYen += d.revenueYen; sumCount += d.revenueCount || 0; hasYen = true; parts.push('DMM'); }
+    for (const e of extrasToday){ if (e.dayYen != null){ sumYen += e.dayYen; sumCount += e.dayCount || 0; hasYen = true; parts.push(e.label); } }
+    if (hasYen) allRev = `<div class="hero-stat"><div class="v green">${yen(sumYen)}</div><div class="l">売上・全ソース ${num(sumCount)} 件（${parts.join('＋')}）</div></div>`;
+  }
   el.innerHTML = `
     <div class="hero-label">🌟 今日の成果（${fmtDate(d.date)}）</div>
     <div class="hero-main">
       <div class="hero-stat"><div class="v">+${num(d.clicks)}</div><div class="l">クリック</div></div>
       ${rev}
+      ${allRev}
     </div>`;
 }
 
@@ -502,6 +575,56 @@ function renderTotals(){
     <div class="card"><div class="label">売上（計測作品）</div><div class="value yen">${yen(t.salesYen)}</div><div class="sub">${num(t.salesCount)} 件の売上</div></div>
     <div class="card"><div class="label">DMM bob-006 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div><div class="value yen">${yen(bob.monthYen)}</div><div class="sub">${num(bob.monthCount)} 件の売上</div></div>`;
   if (DATA.updatedAt) document.getElementById('updated').textContent = '更新 ' + DATA.updatedAt.slice(5, 10) + ' ' + DATA.updatedAt.slice(11, 16);
+}
+
+/* ===== 売上ソース（全ソース合計＋マイファンズ/アドネックス内訳） =====
+   当月合計は DMM bob-006 当月 ＋ 各ソースの当月累計。未取得のソースは
+   合計に含めず、その旨を明記する（0件と偽らない）。 */
+function renderSources(){
+  const el = document.getElementById('sources');
+  const ov = DATA.overall || {};
+  const bob = (ov.byAfId || []).find(x => x.afId === 'bob-006') || {};
+  const monthLabel = ov.date ? ov.date.slice(0, 7) : '';
+  const sources = EXTRA_KEYS.map(extraSource);
+  /* 全ソース当月合計（取得できた分だけ） */
+  let sumCount = 0, sumYen = 0, anyMonth = false;
+  const included = [], missing = [];
+  if (bob.monthYen != null){ sumYen += bob.monthYen; sumCount += bob.monthCount || 0; anyMonth = true; included.push('DMM'); } else missing.push('DMM');
+  for (const s of sources){
+    if (s.monthYen != null){ sumYen += s.monthYen; sumCount += s.monthCount || 0; anyMonth = true; included.push(s.label); }
+    else missing.push(s.label);
+  }
+  const totalHtml = anyMonth
+    ? `<div class="src-total">
+        <div class="st-label">💰 全ソース売上 当月${monthLabel ? '（' + monthLabel + '）' : ''}</div>
+        <div class="st-value">${yen(sumYen)}</div>
+        <div class="st-sub">${num(sumCount)} 件の売上（${included.join('＋')}）${missing.length ? `　※${missing.join('・')}は未取得のため含まない` : ''}</div>
+      </div>`
+    : '<div class="src-total"><div class="st-label">💰 全ソース売上 当月</div><div class="st-value">—</div><div class="st-sub">まだ取得できた売上がありません</div></div>';
+  const statusText = s => !s.fetched
+    ? (s.status === 'login_required' ? '未取得（ログイン待ち）' : '未取得')
+    : (s.status === 'ok' ? '取得済み' : s.status);
+  const card = s => {
+    const todayHtml = !s.fetched
+      ? '<span class="s-value">—</span>'
+      : (s.dayYen == null
+        ? '<span class="s-value">—</span> <small>本日分なし</small>'
+        : `<span class="s-value rev">${yen(s.dayYen)}</span> <small>${num(s.dayCount)} 件</small>`);
+    const monthHtml = s.monthYen == null
+      ? '<span class="s-value">—</span>'
+      : `<span class="s-value rev">${yen(s.monthYen)}</span> <small>${num(s.monthCount)} 件</small>`;
+    const hist = [...s.history].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 7).map(r =>
+      `<div class="src-hrow"><span class="hd">${fmtShort(r.date)}</span><span class="hn">${num(r.dayCount)} 件 / ${yen(r.dayYen)}</span></div>`).join('');
+    return `<div class="src-card">
+      <div class="src-head"><span class="src-name">${esc(s.label)}</span><span class="src-status${s.fetched && s.status === 'ok' ? ' ok' : ''}">${esc(statusText(s))}</span></div>
+      <div class="src-stats">
+        <span class="dstat"><span class="s-label">今日</span><br>${todayHtml}</span>
+        <span class="dstat"><span class="s-label">当月累計</span><br>${monthHtml}</span>
+      </div>
+      ${hist ? `<div class="src-hist">${hist}</div>` : '<div class="day-sub" style="margin-top:8px">日別の記録はまだありません</div>'}
+    </div>`;
+  };
+  el.innerHTML = totalHtml + sources.map(card).join('');
 }
 
 /* ===== 先月超えメーター =====
@@ -554,6 +677,10 @@ function renderDaily(){
       ? '<span class="s-value">—</span>'
       : `<span class="s-value rev">${yen(d.revenueYen)}</span> <small>${num(d.revenueCount)} 件</small>`;
     const trk = d.trackedYen == null ? '' : `<div class="day-sub">うち計測作品 ${num(d.trackedCount)} 件 / ${yen(d.trackedYen)}</div>`;
+    const exDay = extraForDate(d.date);
+    const exLine = exDay.length
+      ? `<div class="day-sub">他ソース：${exDay.map(e => `${esc(e.label)} ${num(e.dayCount)} 件 / ${yen(e.dayYen)}`).join(' ＋ ')}</div>`
+      : '';
     const prods = (d.products || []).map(p => `
       <div class="prod"><span class="t">${esc(p.title)}${p.trackedTitle ? '<span class="badge">計測作品</span>' : ''}</span><span class="n">${num(p.dayCount)} 件 / ${yen(p.dayYen)}</span></div>`).join('');
     return `<div class="day${latest ? ' latest open' : ''}" id="day-${i}">
@@ -564,6 +691,7 @@ function renderDaily(){
           <span class="dstat"><span class="s-label">収益</span><br>${revHtml}</span>
         </span>
         ${trk}
+        ${exLine}
       </button>
       <div class="day-products">${prods || '<div class="empty">この日の売上明細はありません</div>'}</div>
     </div>`;
@@ -604,11 +732,13 @@ function buildAchievements(){
   for (const th of [50, 100, 150])
     add('works-' + th, '📚', `作品数 ${th}`, t.worksCount, th, { unit: '作品', rarity: worksRarity[th] });
   const scRarity = { 10: 'bronze', 50: 'silver', 100: 'gold' };
+  /* 売上件数・累計売上は全ソース合算（計測作品＋マイファンズ＋アドネックスの累計） */
+  const exCum = extraCumulative();
   for (const th of [10, 50, 100])
-    add('sales-count-' + th, '🛒', `売上 ${th}件`, t.salesCount, th, { unit: '件', rarity: scRarity[th] });
+    add('sales-count-' + th, '🛒', `売上 ${th}件`, (t.salesCount || 0) + exCum.count, th, { unit: '件', rarity: scRarity[th] });
   const syRarity = { 10000: 'bronze', 50000: 'silver', 100000: 'platinum' };
   for (const th of [10000, 50000, 100000])
-    add('sales-yen-' + th, '💰', `累計売上 ${yen(th)}`, t.salesYen, th, { yenMode: true, rarity: syRarity[th] });
+    add('sales-yen-' + th, '💰', `累計売上 ${yen(th)}`, (t.salesYen || 0) + exCum.yen, th, { yenMode: true, rarity: syRarity[th] });
   const dcRarity = { 10: 'bronze', 30: 'silver', 50: 'gold' };
   for (const th of [10, 30, 50])
     add('dmm-count-' + th, '🎯', `DMM当月 ${th}件`, bob.monthCount, th, { unit: '件', rarity: dcRarity[th] });
@@ -749,7 +879,7 @@ fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
   DATA = d;
   ACH = buildAchievements();
   FRESH = computeFresh();
-  renderLevel(); renderMascot(); renderToday(); renderNext(); renderTotals(); renderMonthMeter();
+  renderLevel(); renderMascot(); renderToday(); renderNext(); renderTotals(); renderSources(); renderMonthMeter();
   renderDaily(); renderAchievements(); renderRecords(); renderTrend(); renderWorks();
   document.getElementById('sort').addEventListener('change', renderWorks);
 }).catch(() => {

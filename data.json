@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T19:46:18+09:00",
+  "updatedAt": "2026-12-24T20:45:54+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T09:57:36.503Z",
-    "igNote": "Instagramの読み取りに成功しました（3アカウント各50投稿を確認、71投稿が作品と一致）。",
+    "igCheckedAt": "2026-12-24T10:50:33.463Z",
+    "igNote": "Instagram読み取り成功。3垢の直近投稿を照合し62件の指標を取得（sharesは全件Not availableのためnull）。",
     "igStatus": "ok",
     "lastRefreshAt": "2026-12-24T10:46:07.175Z",
     "salesMonth": "2026-12",
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 70,
-    "viewsTotal": 14147,
+    "viewsTotal": 15637,
     "worksCount": 271
   },
   "overall": {

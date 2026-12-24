@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T21:46:05+09:00",
+  "updatedAt": "2026-12-24T22:46:18+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T11:53:35.918Z",
-    "igNote": "Instagram読み取り成功：3垢の投稿（各最大50件）から69作品を特定し、インサイト（再生・いいね・コメント・保存）を取得しました。シェア数はCLIが全件「Not available」のため未設定です。指定コマンドindividual-post-insightsは現行CLIに存在しないため、同等のinsights-mediaで取得しています。作品271件（うちアカウント判明151件）は別途applysyncで送信済みです。",
+    "igCheckedAt": "2026-12-24T12:54:57.650Z",
+    "igNote": "Instagram投稿を読み取り、再生数等を取得しました（指定コマンド individual-post-insights は存在せず、同等の insights-media を使用）。",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-24T11:46:01.433Z",
+    "lastRefreshAt": "2026-12-24T12:45:52.468Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-24T07:06:44.856Z",
+    "salesSyncedAt": "2026-12-24T13:03:27.976Z",
     "today": "2026-12-24"
   },
   "totals": {
@@ -22,8 +22,8 @@
     "salesTodayPartial": false,
     "salesTodayYen": 0,
     "salesYen": 1754,
-    "viewsKnown": 71,
-    "viewsTotal": 14238,
+    "viewsKnown": 72,
+    "viewsTotal": 16297,
     "worksCount": 271
   },
   "overall": {

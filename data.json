@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T12:45:58+09:00",
+  "updatedAt": "2026-12-24T13:45:58+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T02:55:59.220Z",
-    "igNote": "",
+    "igCheckedAt": "2026-12-24T03:52:00.386Z",
+    "igNote": "Instagram読み取り成功。3垢の直近50投稿ずつからレジストリ作品と一致した69件のインサイトを取得（sharesは全件「Not available」のためnull）。",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-24T02:46:10.786Z",
+    "lastRefreshAt": "2026-12-24T03:45:55.855Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -22,8 +22,8 @@
     "salesTodayPartial": false,
     "salesTodayYen": 0,
     "salesYen": 1754,
-    "viewsKnown": 61,
-    "viewsTotal": 10668,
+    "viewsKnown": 69,
+    "viewsTotal": 15316,
     "worksCount": 271
   },
   "overall": {

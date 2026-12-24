@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T11:46:21+09:00",
+  "updatedAt": "2026-12-24T12:45:58+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T01:51:07.125Z",
-    "igNote": "Instagramの読み取り権限が拒否されている（policy_denied）ため、再生数などの指標は取得できませんでした。",
-    "igStatus": "denied",
+    "igCheckedAt": "2026-12-24T02:55:59.220Z",
+    "igNote": "",
+    "igStatus": "ok",
     "lastRefreshAt": "2026-12-24T02:46:10.786Z",
     "salesMonth": "2026-12",
     "salesNote": "",
@@ -22,8 +22,8 @@
     "salesTodayPartial": false,
     "salesTodayYen": 0,
     "salesYen": 1754,
-    "viewsKnown": 0,
-    "viewsTotal": 0,
+    "viewsKnown": 61,
+    "viewsTotal": 10668,
     "worksCount": 271
   },
   "overall": {

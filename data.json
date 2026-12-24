@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T16:46:10+09:00",
+  "updatedAt": "2026-12-24T17:46:29+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T06:57:21.422Z",
+    "igCheckedAt": "2026-12-24T07:53:43.514Z",
     "igNote": "",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-24T06:46:40.878Z",
+    "lastRefreshAt": "2026-12-24T08:46:11.637Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 70,
-    "viewsTotal": 14143,
+    "viewsTotal": 14147,
     "worksCount": 271
   },
   "overall": {

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T15:46:51+09:00",
+  "updatedAt": "2026-12-24T16:46:10+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T05:51:43.955Z",
-    "igNote": "Instagramの読み取りに成功しました（@natalia671902・@eliane67007・@lara307025）。直近投稿のうち台帳タイトルと一致した7件の指標を取得しました。",
+    "igCheckedAt": "2026-12-24T06:57:21.422Z",
+    "igNote": "",
     "igStatus": "ok",
     "lastRefreshAt": "2026-12-24T06:46:40.878Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-24T01:06:41.833Z",
+    "salesSyncedAt": "2026-12-24T07:06:44.856Z",
     "today": "2026-12-24"
   },
   "totals": {
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 70,
-    "viewsTotal": 16114,
+    "viewsTotal": 14143,
     "worksCount": 271
   },
   "overall": {

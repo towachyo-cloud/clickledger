@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T14:46:21+09:00",
+  "updatedAt": "2026-12-24T15:46:51+09:00",
   "status": {
-    "igCheckedAt": "2026-12-24T04:50:36.957Z",
-    "igNote": "Instagram読み取り成功：3垢の直近50投稿から72件が作品タイトルと一致し、インサイトを取得（同一作品の複数投稿は合算）。",
+    "igCheckedAt": "2026-12-24T05:51:43.955Z",
+    "igNote": "Instagramの読み取りに成功しました（@natalia671902・@eliane67007・@lara307025）。直近投稿のうち台帳タイトルと一致した7件の指標を取得しました。",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-24T05:46:14.600Z",
+    "lastRefreshAt": "2026-12-24T06:46:40.878Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -12,9 +12,9 @@
     "today": "2026-12-24"
   },
   "totals": {
-    "clicksDelta": 5,
-    "clicksToday": 1,
-    "clicksTotal": 2043,
+    "clicksDelta": 14,
+    "clicksToday": 10,
+    "clicksTotal": 2052,
     "salesCount": 9,
     "salesMonthCount": null,
     "salesMonthYen": null,
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 70,
-    "viewsTotal": 16112,
+    "viewsTotal": 16114,
     "worksCount": 271
   },
   "overall": {
@@ -294,13 +294,13 @@
       "date": "2026-12-23"
     },
     {
-      "clicksTotal": 2043,
+      "clicksTotal": 2052,
       "date": "2026-12-24"
     }
   ],
   "daily": [
     {
-      "clicks": 5,
+      "clicks": 14,
       "date": "2026-12-24",
       "products": [],
       "revenueCount": 0,
@@ -1494,9 +1494,9 @@
       "title": "もう一歩、踏み出して（単話）",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4128",
-      "clicksTotal": 3,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 4,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -1725,9 +1725,9 @@
       "title": "オトナの余裕",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4120",
-      "clicksTotal": 4,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 7,
+      "clicksWeek": 3,
+      "clicksToday": 3,
       "salesCount": null,
       "salesYen": null
     },
@@ -2385,9 +2385,9 @@
       "title": "Secret Eye",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4171",
-      "clicksTotal": 5,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 6,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2440,9 +2440,9 @@
       "title": "Secret Garden",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4176",
-      "clicksTotal": 8,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 9,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2462,9 +2462,9 @@
       "title": "きっと、人妻",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4179",
-      "clicksTotal": 9,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 10,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2693,9 +2693,9 @@
       "title": "ざんぎょう！",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4232",
-      "clicksTotal": 2,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 3,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },
@@ -2704,9 +2704,9 @@
       "title": "筆おろしデリバリー",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4247",
-      "clicksTotal": 6,
-      "clicksWeek": 0,
-      "clicksToday": 0,
+      "clicksTotal": 7,
+      "clicksWeek": 1,
+      "clicksToday": 1,
       "salesCount": null,
       "salesYen": null
     },

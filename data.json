@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 4,
+   "clicks": 5,
    "date": "2026-12-25",
    "products": [],
    "revenueCount": 0,
@@ -994,10 +994,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-25T03:52:10.959Z",
-  "igNote": "Instagram読み取り成功（3アカウント各直近50投稿を確認し、キャプション先頭タイトルで68作品が一致、インサイト取得）。指定コマンド名 individual-post-insights は現行CLIに無いため同等の insights-media で取得。sharesはインサイトに項目が無くnull。",
+  "igCheckedAt": "2026-12-25T04:48:39.846Z",
+  "igNote": "Instagram読み取り成功。3アカウントの直近50投稿から45作品を照合し、インサイトを取得しました。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-25T03:45:50.808Z",
+  "lastRefreshAt": "2026-12-25T05:45:52.985Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1005,9 +1005,9 @@
   "today": "2026-12-25"
  },
  "totals": {
-  "clicksDelta": 4,
-  "clicksToday": 0,
-  "clicksTotal": 2056,
+  "clicksDelta": 5,
+  "clicksToday": 1,
+  "clicksTotal": 2057,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1016,7 +1016,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 91,
-  "viewsTotal": 27280,
+  "viewsTotal": 29315,
   "worksCount": 273
  },
  "trend": [
@@ -1137,11 +1137,11 @@
    "date": "2026-12-24"
   },
   {
-   "clicksTotal": 2056,
+   "clicksTotal": 2057,
    "date": "2026-12-25"
   }
  ],
- "updatedAt": "2026-12-25T12:56:05+09:00",
+ "updatedAt": "2026-12-25T14:53:06+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2003,9 +2003,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 5,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 6,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m5091",

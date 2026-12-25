@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 11,
+   "clicks": 12,
    "date": "2026-12-25",
    "products": [],
    "revenueCount": 0,
@@ -994,10 +994,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-25T12:51:47.726Z",
-  "igNote": "Instagram投稿（@natalia671902／@eliane67007／@lara307025 の各最新50件）とインサイトを取得し、キャプション冒頭の作品タイトルで67作品を照合しました。sharesはAPIが値を返さないため未設定です。",
+  "igCheckedAt": "2026-12-25T13:55:46.508Z",
+  "igNote": "Instagram読み取り成功。3アカウント（@natalia671902／@eliane67007／@lara307025）の直近50投稿ずつを確認し、キャプション冒頭の作品タイトルで一致した50投稿のインサイトを取得、47作品分を同期しました。シェア数は全投稿でCLIが「Not available」を返したためnullです。作品データ293件は分割して先に送信済みです。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-25T12:45:57.056Z",
+  "lastRefreshAt": "2026-12-25T14:45:52.961Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1005,9 +1005,9 @@
   "today": "2026-12-25"
  },
  "totals": {
-  "clicksDelta": 11,
-  "clicksToday": 7,
-  "clicksTotal": 2063,
+  "clicksDelta": 12,
+  "clicksToday": 8,
+  "clicksTotal": 2064,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1016,7 +1016,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 94,
-  "viewsTotal": 27533,
+  "viewsTotal": 29127,
   "worksCount": 294
  },
  "trend": [
@@ -1137,11 +1137,11 @@
    "date": "2026-12-24"
   },
   {
-   "clicksTotal": 2063,
+   "clicksTotal": 2064,
    "date": "2026-12-25"
   }
  ],
- "updatedAt": "2026-12-25T22:46:11+09:00",
+ "updatedAt": "2026-12-25T23:46:09+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -4071,9 +4071,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 5,
-   "clicksWeek": 5,
+   "clicksToday": 1,
+   "clicksTotal": 6,
+   "clicksWeek": 6,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b8m9030",

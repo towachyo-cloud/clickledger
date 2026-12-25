@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T16:47:03+09:00",
+ "updatedAt": "2026-12-25T17:46:04+09:00",
  "status": {
-  "igCheckedAt": "2026-12-25T06:52:07.458Z",
-  "igNote": "投稿・インサイトの読み取りは成功。指定コマンド individual-post-insights はCLIに存在しないため同等の insights-media で取得した。shares は全件 Not available のため null。レジストリ全293件（非テスト）を確認し、新規の ig6g002〜ig6g022 を追加した。既存作品はアーティファクト側に保持され、タイトルはレジストリと一致していることを確認した。",
+  "igCheckedAt": "2026-12-25T07:52:37.586Z",
+  "igNote": "Instagram読み取り成功。postsは取得でき、individual-post-insights相当は現行CLIのinsights-mediaで取得した。レジストリ非テスト293件は既知スラッグと全て一致し新規スラッグは0件だったため、newWorksには先頭バッチ分を送り、指標は直近50件以内で題名一致した67件分を送った。",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-25T07:46:38.587Z",
   "salesMonth": "2026-12",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 92,
-  "viewsTotal": 28882,
+  "viewsTotal": 27408,
   "worksCount": 294
  },
  "overall": {

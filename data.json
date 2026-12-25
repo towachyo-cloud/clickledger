@@ -1,6 +1,15 @@
 {
  "daily": [
   {
+   "clicks": 0,
+   "date": "2026-12-26",
+   "products": [],
+   "revenueCount": null,
+   "revenueYen": null,
+   "trackedCount": null,
+   "trackedYen": null
+  },
+  {
    "clicks": 12,
    "date": "2026-12-25",
    "products": [],
@@ -793,30 +802,6 @@
    "revenueYen": 551,
    "trackedCount": 1,
    "trackedYen": 261
-  },
-  {
-   "clicks": 150,
-   "date": "2026-11-25",
-   "products": [
-    {
-     "code": "b915awnmg03083",
-     "dayCount": 1,
-     "dayYen": 231,
-     "title": "穴埋めピンチヒッター",
-     "trackedTitle": null
-    },
-    {
-     "code": "b915awnmg04385",
-     "dayCount": 1,
-     "dayYen": 59,
-     "title": "バス停ふぁっきゅー！",
-     "trackedTitle": "バス停ふぁっきゅー！"
-    }
-   ],
-   "revenueCount": 2,
-   "revenueYen": 290,
-   "trackedCount": 0,
-   "trackedYen": 0
   }
  ],
  "extraSales": {
@@ -868,8 +853,8 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 0,
-    "dayYen": 0,
+    "dayCount": null,
+    "dayYen": null,
     "monthCount": 105,
     "monthYen": 22190
    }
@@ -986,44 +971,40 @@
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": 0,
-  "todayYen": 0,
+  "todayCount": null,
+  "todayYen": null,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 0,
-  "untrackedTodayYen": 0
+  "untrackedTodayCount": null,
+  "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-25T13:55:46.508Z",
-  "igNote": "Instagram読み取り成功。3アカウント（@natalia671902／@eliane67007／@lara307025）の直近50投稿ずつを確認し、キャプション冒頭の作品タイトルで一致した50投稿のインサイトを取得、47作品分を同期しました。シェア数は全投稿でCLIが「Not available」を返したためnullです。作品データ293件は分割して先に送信済みです。",
+  "igCheckedAt": "2026-12-25T14:56:56.285Z",
+  "igNote": "Instagram読み取り成功。posts（各アカウント最大50件）とinsights-mediaで指標を取得。individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaを使用。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-25T14:45:52.961Z",
+  "lastRefreshAt": "2026-12-25T15:45:52.023Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
   "salesSyncedAt": "2026-12-25T13:01:56.798Z",
-  "today": "2026-12-25"
+  "today": "2026-12-26"
  },
  "totals": {
-  "clicksDelta": 12,
+  "clicksDelta": 0,
   "clicksToday": 8,
   "clicksTotal": 2064,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": 0,
+  "salesTodayCount": null,
   "salesTodayPartial": false,
-  "salesTodayYen": 0,
+  "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 94,
-  "viewsTotal": 29127,
+  "viewsKnown": 0,
+  "viewsTotal": 0,
   "worksCount": 294
  },
  "trend": [
-  {
-   "clicksTotal": 930,
-   "date": "2026-11-26"
-  },
   {
    "clicksTotal": 1069,
    "date": "2026-11-27"
@@ -1139,9 +1120,13 @@
   {
    "clicksTotal": 2064,
    "date": "2026-12-25"
+  },
+  {
+   "clicksTotal": 2064,
+   "date": "2026-12-26"
   }
  ],
- "updatedAt": "2026-12-25T23:46:09+09:00",
+ "updatedAt": "2026-12-26T00:46:17+09:00",
  "works": [
   {
    "account": "@eliane67007",

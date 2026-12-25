@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-25T15:46:03+09:00",
+ "updatedAt": "2026-12-25T16:47:03+09:00",
  "status": {
-  "igCheckedAt": "2026-12-25T05:56:49.998Z",
-  "igNote": "投稿・インサイトの読み取りは成功。指定コマンド individual-post-insights はCLIに存在しないため同等の insights-media で取得した。shares は全件 Not available のため null。",
+  "igCheckedAt": "2026-12-25T06:52:07.458Z",
+  "igNote": "投稿・インサイトの読み取りは成功。指定コマンド individual-post-insights はCLIに存在しないため同等の insights-media で取得した。shares は全件 Not available のため null。レジストリ全293件（非テスト）を確認し、新規の ig6g002〜ig6g022 を追加した。既存作品はアーティファクト側に保持され、タイトルはレジストリと一致していることを確認した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-25T06:45:52.716Z",
+  "lastRefreshAt": "2026-12-25T07:46:38.587Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-25T01:03:56.525Z",
+  "salesSyncedAt": "2026-12-25T07:08:36.184Z",
   "today": "2026-12-25"
  },
  "totals": {
@@ -22,9 +22,9 @@
   "salesTodayPartial": false,
   "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 91,
-  "viewsTotal": 27281,
-  "worksCount": 273
+  "viewsKnown": 92,
+  "viewsTotal": 28882,
+  "worksCount": 294
  },
  "overall": {
   "byAfId": [
@@ -965,7 +965,7 @@
      "dayCount": 1,
      "dayYen": 59,
      "title": "催淫石窟アフロディジアック",
-     "trackedTitle": null
+     "trackedTitle": "幼馴染パーティが討伐クエストを受けた結果..."
     },
     {
      "code": "d_171735",
@@ -4140,6 +4140,237 @@
    "title": "大人ぶった魔女を聖剣で分からせるやつ",
    "account": null,
    "shortUrl": "https://is.gd/ig6g001",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g002",
+   "title": "サイコキラーの描写が天才的な神漫画",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g002",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g003",
+   "title": "体調が悪く入院することになるが...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g003",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g004",
+   "title": "幼馴染パーティが討伐クエストを受けた結果...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g004",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g005",
+   "title": "ストレス社会に生きる男が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g005",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g006",
+   "title": "動画チャンネルの企画が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g006",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g007",
+   "title": "家の鍵を無くし途方に暮れていたら...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g007",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g008",
+   "title": "兄夫婦の家に転がり込むニートの弟が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g008",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g009",
+   "title": "あるものが嫌いな主人公が…",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g009",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g010",
+   "title": "人付き合いが苦手な霊道師が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g010",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g011",
+   "title": "偏差値70の姉が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g011",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g012",
+   "title": "両親から受け継いだ剣道場を営むも...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g012",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g013",
+   "title": "ポーカーに夢中になった貴族令嬢が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g013",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g014",
+   "title": "健康診断で新検査項目に引っかかり…",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g014",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g015",
+   "title": "博士の前世の記憶が蘇り...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g015",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g016",
+   "title": "勇者と魔法使いが交わした約束が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g016",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g017",
+   "title": "何をしても報われない男が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g017",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g018",
+   "title": "ある配信者のせいで店が大炎上し...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g018",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g019",
+   "title": "都市伝説動画を見ると...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g019",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g020",
+   "title": "マンション管理人の仕事が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g020",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g021",
+   "title": "サイバーパンク都市のある店が...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g021",
+   "clicksTotal": 0,
+   "clicksWeek": 0,
+   "clicksToday": 0,
+   "salesCount": null,
+   "salesYen": null
+  },
+  {
+   "slug": "ig6g022",
+   "title": "ある持病のせいで...",
+   "account": null,
+   "shortUrl": "https://is.gd/ig6g022",
    "clicksTotal": 0,
    "clicksWeek": 0,
    "clicksToday": 0,

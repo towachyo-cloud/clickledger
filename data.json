@@ -979,10 +979,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-26T12:54:42.428Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-26T14:12:07.671Z",
+  "igNote": "Instagramの読み取りは成功しました。指定コマンド individual-post-insights は現在のCLIに無いため、同等の insights-media で投稿ごとの指標を取得し、64作品分を同期しました。投稿アカウントは投稿記録で明確に紐付く93作品のみ設定し、記録が競合する9作品は推測を避けて未設定にしました。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-26T12:45:53.762Z",
+  "lastRefreshAt": "2026-12-26T13:45:52.997Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1001,7 +1001,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 78,
-  "viewsTotal": 17161,
+  "viewsTotal": 16788,
   "worksCount": 294
  },
  "trend": [
@@ -1126,7 +1126,7 @@
    "date": "2026-12-26"
   }
  ],
- "updatedAt": "2026-12-26T22:45:59+09:00",
+ "updatedAt": "2026-12-26T23:46:05+09:00",
  "works": [
   {
    "account": "@eliane67007",

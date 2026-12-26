@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T10:46:03+09:00",
+ "updatedAt": "2026-12-26T11:46:02+09:00",
  "status": {
-  "igCheckedAt": "2026-12-26T00:54:03.476Z",
-  "igNote": "Instagram投稿の読み取りに成功しました（3垢・直近50件ずつ、insights-mediaで取得）。individual-post-insightsは現行CLIに無いため相当するinsights-mediaを使用。sharesはCLIで取得不可のためnull。複数垢に同一作品がある場合は合算。",
+  "igCheckedAt": "2026-12-26T01:50:01.897Z",
+  "igNote": "Instagram読み取り成功。@natalia671902の直近投稿からキャプション冒頭タイトルで42作品を照合し、insights-mediaで指標を取得。individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaを使用。sharesはCLIが値を返さなかったためnull。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-26T00:45:55.655Z",
+  "lastRefreshAt": "2026-12-26T01:45:53.394Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -22,8 +22,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 69,
-  "viewsTotal": 15804,
+  "viewsKnown": 78,
+  "viewsTotal": 15459,
   "worksCount": 294
  },
  "overall": {
@@ -3561,7 +3561,7 @@
   },
   {
    "slug": "b8r9345",
-   "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害者つまみ食いしてもいいよね",
+   "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b8r9345",
    "clicksTotal": 1,

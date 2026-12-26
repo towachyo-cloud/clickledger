@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T11:46:02+09:00",
+ "updatedAt": "2026-12-26T12:46:24+09:00",
  "status": {
-  "igCheckedAt": "2026-12-26T01:50:01.897Z",
-  "igNote": "Instagram読み取り成功。@natalia671902の直近投稿からキャプション冒頭タイトルで42作品を照合し、insights-mediaで指標を取得。individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaを使用。sharesはCLIが値を返さなかったためnull。",
+  "igCheckedAt": "2026-12-26T02:54:45.110Z",
+  "igNote": "Instagram読み取り成功。直近50件/アカウントを照合し、67作品分のインサイトを取得。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-26T01:45:53.394Z",
+  "lastRefreshAt": "2026-12-26T03:46:08.200Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 78,
-  "viewsTotal": 15459,
+  "viewsTotal": 16765,
   "worksCount": 294
  },
  "overall": {
@@ -3561,7 +3561,7 @@
   },
   {
    "slug": "b8r9345",
-   "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害",
+   "title": "チートアイテム管理局のお仕事EX 散々ヤラれた後だし、どうせ全部忘れるから、被害者つまみ食いしてもいいよね",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b8r9345",
    "clicksTotal": 1,

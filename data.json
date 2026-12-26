@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T12:46:24+09:00",
+ "updatedAt": "2026-12-26T13:46:06+09:00",
  "status": {
-  "igCheckedAt": "2026-12-26T02:54:45.110Z",
-  "igNote": "Instagram読み取り成功。直近50件/アカウントを照合し、67作品分のインサイトを取得。",
+  "igCheckedAt": "2026-12-26T03:51:36.621Z",
+  "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-26T03:46:08.200Z",
   "salesMonth": "2026-12",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 78,
-  "viewsTotal": 16765,
+  "viewsTotal": 16761,
   "worksCount": 294
  },
  "overall": {

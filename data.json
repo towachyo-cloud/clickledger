@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T14:46:05+09:00",
+ "updatedAt": "2026-12-26T15:56:09+09:00",
  "status": {
-  "igCheckedAt": "2026-12-26T04:52:07.332Z",
-  "igNote": "Instagram投稿を読み取り、キャプション先頭タイトルで照合した作品のメトリクスを取得しました。",
+  "igCheckedAt": "2026-12-26T06:52:48.783Z",
+  "igNote": "Instagram読み取り成功。指定コマンド individual-post-insights は現行CLIで廃止されていたため、同等の insights-media で取得。sharesは全件「Not available」のためnull。タイトルが複数slugに一致する1作品は曖昧なため指標を付けていない。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-26T04:45:53.614Z",
+  "lastRefreshAt": "2026-12-26T06:45:52.022Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 78,
-  "viewsTotal": 16763,
+  "viewsTotal": 17140,
   "worksCount": 294
  },
  "overall": {

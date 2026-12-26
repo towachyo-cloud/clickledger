@@ -957,10 +957,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-26T14:54:10.644Z",
-  "igNote": "Instagramの読み取りに成功しました。3アカウントの最新投稿からレジストリ作品62件の指標（再生数・いいね・コメント・保存）を取得しました。シェア数はInstagram側で取得できませんでした。",
+  "igCheckedAt": "2026-12-26T15:53:22.739Z",
+  "igNote": "",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-26T14:45:53.837Z",
+  "lastRefreshAt": "2026-12-26T15:45:58.319Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -978,8 +978,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 3,
-  "viewsTotal": 392,
+  "viewsKnown": 41,
+  "viewsTotal": 7096,
   "worksCount": 294
  },
  "trend": [
@@ -1100,11 +1100,11 @@
    "date": "2026-12-26"
   },
   {
-   "clicksTotal": 2054,
+   "clicksTotal": 2068,
    "date": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T00:46:24+09:00",
+ "updatedAt": "2026-12-27T01:45:58+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3748,7 +3748,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3759,7 +3759,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3770,7 +3770,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3781,7 +3781,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 1,
    "salesCount": null,
@@ -3792,7 +3792,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 1,
    "salesCount": null,
@@ -3803,7 +3803,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3814,7 +3814,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3825,7 +3825,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3836,7 +3836,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3847,7 +3847,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3858,7 +3858,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3869,7 +3869,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3880,7 +3880,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3891,7 +3891,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3902,7 +3902,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3913,7 +3913,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3924,7 +3924,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3935,7 +3935,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3946,7 +3946,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3957,7 +3957,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3968,7 +3968,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3979,7 +3979,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -3990,7 +3990,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4001,7 +4001,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4012,7 +4012,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4023,7 +4023,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4034,7 +4034,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 6,
    "clicksWeek": 2,
    "salesCount": null,
@@ -4045,7 +4045,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4056,7 +4056,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4067,7 +4067,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4078,7 +4078,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4100,7 +4100,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4111,7 +4111,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4122,7 +4122,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4133,7 +4133,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4144,7 +4144,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4155,7 +4155,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4166,7 +4166,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4177,7 +4177,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4188,7 +4188,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4199,7 +4199,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4210,7 +4210,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4221,7 +4221,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4232,7 +4232,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4243,7 +4243,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4254,7 +4254,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4265,7 +4265,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4276,7 +4276,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4287,7 +4287,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4298,7 +4298,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4309,7 +4309,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4320,7 +4320,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,
@@ -4331,7 +4331,7 @@
   },
   {
    "account": null,
-   "clicksToday": null,
+   "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
    "salesCount": null,

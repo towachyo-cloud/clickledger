@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T20:46:41+09:00",
+ "updatedAt": "2026-12-26T21:45:55+09:00",
  "status": {
-  "igCheckedAt": "2026-12-26T10:51:02.596Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-26T11:52:59.980Z",
+  "igNote": "Instagram投稿を読み取り、再生数等の指標を取得しました",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-26T11:46:32.512Z",
   "salesMonth": "2026-12",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 78,
-  "viewsTotal": 16788,
+  "viewsTotal": 16797,
   "worksCount": 294
  },
  "overall": {

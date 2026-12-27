@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 4,
    "date": "2026-12-27",
    "products": [],
    "revenueCount": 0,
@@ -957,20 +957,20 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-27T05:48:11.613Z",
+  "igCheckedAt": "2026-12-27T06:51:24.912Z",
   "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-27T06:45:52.844Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-27T01:05:55.831Z",
+  "salesSyncedAt": "2026-12-27T07:15:06.745Z",
   "today": "2026-12-27"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 3,
-  "clicksTotal": 2071,
+  "clicksDelta": 4,
+  "clicksToday": 4,
+  "clicksTotal": 2072,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -979,7 +979,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 74,
-  "viewsTotal": 16113,
+  "viewsTotal": 16116,
   "worksCount": 295
  },
  "trend": [
@@ -1100,11 +1100,11 @@
    "date": "2026-12-26"
   },
   {
-   "clicksTotal": 2071,
+   "clicksTotal": 2072,
    "date": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T15:46:09+09:00",
+ "updatedAt": "2026-12-27T16:46:19+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1119,9 +1119,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 180,
-   "clicksWeek": 2,
+   "clicksToday": 1,
+   "clicksTotal": 181,
+   "clicksWeek": 3,
    "salesCount": 2,
    "salesYen": 290,
    "shortUrl": "https://is.gd/b6m3011",

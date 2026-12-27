@@ -957,10 +957,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-27T06:51:24.912Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-27T11:53:05.834Z",
+  "igNote": "Instagramの読み取りに成功しました。各アカウント直近50投稿から作品タイトルに一致した61件のインサイトを取得しました（シェア数はCLIが返さなかったためnull）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-27T06:45:52.844Z",
+  "lastRefreshAt": "2026-12-27T11:45:53.026Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -978,8 +978,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 74,
-  "viewsTotal": 16116,
+  "viewsKnown": 132,
+  "viewsTotal": 92833,
   "worksCount": 295
  },
  "trend": [
@@ -1104,7 +1104,7 @@
    "date": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T16:46:19+09:00",
+ "updatedAt": "2026-12-27T21:41:25+09:00",
  "works": [
   {
    "account": "@eliane67007",

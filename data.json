@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-27T12:46:02+09:00",
+ "updatedAt": "2026-12-27T13:46:21+09:00",
  "status": {
-  "igCheckedAt": "2026-12-27T02:57:45.294Z",
-  "igNote": "補完: 前回送信で漏れたig6g001〜ig6g022の22作品を追加送信します。",
+  "igCheckedAt": "2026-12-27T03:54:33.622Z",
+  "igNote": "Instagram投稿を読み取り、直近50件/アカウントからレジストリ作品と一致した58件のインサイトを取得しました（individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaで取得）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-27T02:45:52.795Z",
+  "lastRefreshAt": "2026-12-27T04:46:14.076Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",

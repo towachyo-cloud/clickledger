@@ -969,7 +969,7 @@
  },
  "totals": {
   "clicksDelta": 0,
-  "clicksToday": 2,
+  "clicksToday": 1,
   "clicksTotal": 2068,
   "salesCount": 9,
   "salesMonthCount": null,
@@ -1104,7 +1104,7 @@
    "date": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T09:06:57+09:00",
+ "updatedAt": "2026-12-27T09:46:05+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1240,7 +1240,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 33,
    "clicksWeek": 3,
    "salesCount": null,
@@ -1352,7 +1352,7 @@
    "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 35,
-   "clicksWeek": 1,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m3125",
@@ -1638,7 +1638,7 @@
    "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 31,
-   "clicksWeek": 1,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
@@ -2012,7 +2012,7 @@
    "account": "@mtten_8ix_eigght",
    "clicksToday": 0,
    "clicksTotal": 20,
-   "clicksWeek": 4,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m5104",

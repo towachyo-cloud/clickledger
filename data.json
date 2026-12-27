@@ -957,10 +957,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-27T00:53:48.617Z",
-  "igNote": "Instagram読み取り成功（3アカウント各50件まで確認、59作品に一致）。指定の individual-post-insights は現行CLIに無いため同等の insights-media で取得。sharesは全件CLIから値が返らずnull。",
+  "igCheckedAt": "2026-12-27T01:52:12.436Z",
+  "igNote": "Instagram投稿を読み取り、一致した作品63件のインサイトを取得しました（individual-post-insightsは未知コマンドのため同等のinsights-mediaを使用）。sharesはインサイトに値が無くnullです。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-27T01:46:14.042Z",
+  "lastRefreshAt": "2026-12-27T02:45:52.795Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1104,7 +1104,7 @@
    "date": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T10:46:30+09:00",
+ "updatedAt": "2026-12-27T11:46:14+09:00",
  "works": [
   {
    "account": "@eliane67007",

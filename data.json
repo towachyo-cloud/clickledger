@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-28T19:46:17+09:00",
+ "updatedAt": "2026-12-28T20:50:22+09:00",
  "status": {
-  "igCheckedAt": "2026-12-28T09:55:07.270Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-28T10:52:34.406Z",
+  "igNote": "Instagram読み取り成功。3アカウント（@natalia671902／@eliane67007／@lara307025）の最新投稿を読み、キャプション先頭タイトルで照合できた57作品のインサイト（再生数・いいね・コメント・保存）を取得しました。シェア数はインサイトで取得不可のためnullです。投稿アカウントは記録で明確に紐付く47作品のみ付与しました（分割送信4/4・最終）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-28T10:45:56.073Z",
+  "lastRefreshAt": "2026-12-28T11:45:52.919Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 132,
-  "viewsTotal": 90962,
+  "viewsTotal": 90779,
   "worksCount": 295
  },
  "overall": {
@@ -1651,7 +1651,7 @@
   },
   {
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！!",
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！！",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b6m4044",
    "clicksTotal": 31,

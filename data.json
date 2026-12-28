@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T04:46:04+09:00",
+ "updatedAt": "2026-12-29T05:46:11+09:00",
  "status": {
-  "igCheckedAt": "2026-12-28T18:51:29.591Z",
-  "igNote": "Instagram読み取り成功（@natalia671902／@eliane67007／@lara307025の直近50件ずつを確認、レジストリ作品とキャプション先頭タイトルで照合し56件の指標を取得）。individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaで取得。sharesは全件「Not available」のためnull。",
+  "igCheckedAt": "2026-12-28T19:54:15.428Z",
+  "igNote": "Instagram投稿の読み取りに成功。3アカウントの直近50件ずつからレジストリ作品とキャプション照合し57投稿が一致、うち重複タイトルで判別できない1件を除く55作品分の指標を取得した。なお指定のindividual-post-insightsは現行CLIに無いため、同等のinsights-mediaで取得した（sharesは全件取得不可のためnull）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-28T18:45:53.533Z",
+  "lastRefreshAt": "2026-12-28T19:45:58.080Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -23,7 +23,7 @@
   "salesTodayYen": null,
   "salesYen": 1754,
   "viewsKnown": 135,
-  "viewsTotal": 92731,
+  "viewsTotal": 92724,
   "worksCount": 295
  },
  "overall": {

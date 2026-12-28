@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T11:46:27+09:00",
+  "updatedAt": "2026-12-28T12:46:05+09:00",
   "status": {
-    "igCheckedAt": "2026-12-28T02:00:29.078Z",
-    "igNote": "Instagram読み取り成功。3アカウントの直近50件ずつから58作品分の指標を取得しました。",
+    "igCheckedAt": "2026-12-28T02:49:40.297Z",
+    "igNote": "Instagram読み取り成功。対象3アカウントの直近50件から58作品のメトリクスを取得。sharesは全件Not availableのためnull。",
     "igStatus": "ok",
     "lastRefreshAt": "2026-12-28T02:46:19.080Z",
     "salesMonth": "2026-12",
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 132,
-    "viewsTotal": 92408,
+    "viewsTotal": 92422,
     "worksCount": 295
   },
   "overall": {
@@ -1651,7 +1651,7 @@
     },
     {
       "slug": "b6m4044",
-      "title": "陰キャJD えみるちゃんはハメてみたい！！！！",
+      "title": "陰キャJD えみるちゃんはハメてみたい！！！!",
       "account": "@eliane67007",
       "shortUrl": "https://is.gd/b6m4044",
       "clicksTotal": 31,

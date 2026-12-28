@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T14:46:06+09:00",
+  "updatedAt": "2026-12-28T18:13:07+09:00",
   "status": {
-    "igCheckedAt": "2026-12-28T04:54:35.677Z",
+    "igCheckedAt": "2026-12-28T08:59:05.390Z",
     "igNote": "",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-28T04:45:52.778Z",
+    "lastRefreshAt": "2026-12-28T08:45:54.512Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
-    "salesSyncedAt": "2026-12-28T01:04:56.592Z",
+    "salesSyncedAt": "2026-12-28T07:06:11.941Z",
     "today": "2026-12-28"
   },
   "totals": {
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 132,
-    "viewsTotal": 89899,
+    "viewsTotal": 90771,
     "worksCount": 295
   },
   "overall": {
@@ -3137,7 +3137,7 @@
     {
       "slug": "ig4g010",
       "title": "雌ガチャ",
-      "account": null,
+      "account": "@lara307025",
       "shortUrl": "https://is.gd/ig4g010",
       "clicksTotal": 1,
       "clicksWeek": 0,
@@ -4215,7 +4215,7 @@
     {
       "slug": "ig6g010",
       "title": "人付き合いが苦手な霊道師が...",
-      "account": null,
+      "account": "@lara307025",
       "shortUrl": "https://is.gd/ig6g010",
       "clicksTotal": 0,
       "clicksWeek": 0,

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:57:24+09:00",
+ "updatedAt": "2026-12-29T04:46:04+09:00",
  "status": {
   "igCheckedAt": "2026-12-28T18:51:29.591Z",
   "igNote": "Instagram読み取り成功（@natalia671902／@eliane67007／@lara307025の直近50件ずつを確認、レジストリ作品とキャプション先頭タイトルで照合し56件の指標を取得）。individual-post-insightsコマンドは現行CLIに無いため同等のinsights-mediaで取得。sharesは全件「Not available」のためnull。",

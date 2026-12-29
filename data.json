@@ -1002,8 +1002,8 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-29T15:00:10.754Z",
-  "igNote": "Instagram読み取り成功：3垢（@natalia671902／@eliane67007／@lara307025）の直近50件ずつを照合し50件の指標を取得。newWorks全327件は上限300のため3回に分割送信（本送信が最終分）。sharesはインサイトで取得不可のためnull。",
+  "igCheckedAt": "2026-12-29T15:49:41.785Z",
+  "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-29T15:45:56.769Z",
   "salesMonth": "2026-12",
@@ -1023,8 +1023,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 50,
-  "viewsTotal": 8486,
+  "viewsKnown": 52,
+  "viewsTotal": 8802,
   "worksCount": 329
  },
  "trend": [
@@ -1149,7 +1149,7 @@
    "date": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T00:46:47+09:00",
+ "updatedAt": "2026-12-30T01:46:34+09:00",
  "works": [
   {
    "account": "@eliane67007",

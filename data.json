@@ -995,10 +995,10 @@
   "untrackedTodayYen": 154
  },
  "status": {
-  "igCheckedAt": "2026-12-29T03:51:22.937Z",
-  "igNote": "Instagram読み取り成功。3垢の直近50件ずつを確認し、レジストリ作品とキャプション先頭タイトルで照合。individual-post-insightsはCLI未対応（unknown command）のため、代替のinsights-mediaで保存数等を取得した。",
+  "igCheckedAt": "2026-12-29T04:55:16.023Z",
+  "igNote": "Instagram読み取り成功（3垢×直近50投稿）。指定のindividual-post-insightsは現行CLIに無いため、同等のinsights-mediaで再生数・いいね・コメント・保存を取得（シェア数は全件nullのためnullで報告）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T03:45:55.849Z",
+  "lastRefreshAt": "2026-12-29T04:46:02.581Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1007,8 +1007,8 @@
  },
  "totals": {
   "clicksDelta": 4,
-  "clicksToday": 2,
-  "clicksTotal": 2083,
+  "clicksToday": 4,
+  "clicksTotal": 2085,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1017,7 +1017,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 137,
-  "viewsTotal": 92999,
+  "viewsTotal": 93005,
   "worksCount": 327
  },
  "trend": [
@@ -1138,11 +1138,11 @@
    "date": "2026-12-28"
   },
   {
-   "clicksTotal": 2083,
+   "clicksTotal": 2085,
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T13:46:21+09:00",
+ "updatedAt": "2026-12-29T14:46:13+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -4434,7 +4434,7 @@
    "title": "生意気な後輩のミスがヤバすぎた"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4445,7 +4445,7 @@
    "title": "モラハラ彼氏に悩む先輩を誘ったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4643,7 +4643,7 @@
    "title": "疲れ切った先輩を褒めたら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4665,7 +4665,7 @@
    "title": "幼馴染と大人友達になったら"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4687,7 +4687,7 @@
    "title": "本物の犬系彼女が"
   },
   {
-   "account": null,
+   "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4721,9 +4721,9 @@
   },
   {
    "account": null,
-   "clicksToday": null,
-   "clicksTotal": null,
-   "clicksWeek": null,
+   "clicksToday": 1,
+   "clicksTotal": 1,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b0e016",
@@ -4732,9 +4732,9 @@
   },
   {
    "account": null,
-   "clicksToday": null,
-   "clicksTotal": null,
-   "clicksWeek": null,
+   "clicksToday": 1,
+   "clicksTotal": 1,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b0e023",

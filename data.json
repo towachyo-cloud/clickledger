@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T18:46:14+09:00",
+ "updatedAt": "2026-12-29T19:46:17+09:00",
  "status": {
-  "igCheckedAt": "2026-12-29T08:53:44.621Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-29T10:01:54.852Z",
+  "igNote": "Instagram読み取り成功。3アカウント（@natalia671902 / @eliane67007 / @lara307025）の直近50投稿から56作品を照合し、インサイト（再生数・いいね・コメント・保存・シェア）を取得しました。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T08:46:20.772Z",
+  "lastRefreshAt": "2026-12-29T09:45:59.684Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 138,
-  "viewsTotal": 93127,
+  "viewsTotal": 93129,
   "worksCount": 329
  },
  "overall": {

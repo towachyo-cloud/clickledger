@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T06:45:54+09:00",
+ "updatedAt": "2026-12-29T08:54:23+09:00",
  "status": {
-  "igCheckedAt": "2026-12-28T21:03:36.342Z",
-  "igNote": "Instagram読み取り成功。3アカウントの直近投稿と照合し57作品の指標を取得。sharesはCLIが値を返さなかったためnull。",
+  "igCheckedAt": "2026-12-28T23:52:53.418Z",
+  "igNote": "Instagram読み取り成功。@natalia671902・@eliane67007・@lara307025の直近50投稿ずつを確認し、レジストリ作品とキャプション先頭タイトルが一致した55件についてinsights-mediaで指標を取得した（shares指標はCLIから返らなかったためnull）。@lara307025の直近50投稿にはレジストリ作品と一致するものはなかった。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-28T20:45:57.871Z",
+  "lastRefreshAt": "2026-12-28T23:45:52.790Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -12,9 +12,9 @@
   "today": "2026-12-29"
  },
  "totals": {
-  "clicksDelta": 0,
-  "clicksToday": 6,
-  "clicksTotal": 2079,
+  "clicksDelta": 2,
+  "clicksToday": 8,
+  "clicksTotal": 2081,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -23,7 +23,7 @@
   "salesTodayYen": null,
   "salesYen": 1754,
   "viewsKnown": 136,
-  "viewsTotal": 92867,
+  "viewsTotal": 92868,
   "worksCount": 295
  },
  "overall": {
@@ -318,13 +318,13 @@
    "date": "2026-12-28"
   },
   {
-   "clicksTotal": 2079,
+   "clicksTotal": 2081,
    "date": "2026-12-29"
   }
  ],
  "daily": [
   {
-   "clicks": 0,
+   "clicks": 2,
    "date": "2026-12-29",
    "products": [],
    "revenueCount": null,
@@ -4100,9 +4100,9 @@
    "title": "BEHIND THE MASK",
    "account": "@natalia671902",
    "shortUrl": "https://is.gd/b8m9616",
-   "clicksTotal": 4,
-   "clicksWeek": 2,
-   "clicksToday": 2,
+   "clicksTotal": 6,
+   "clicksWeek": 4,
+   "clicksToday": 4,
    "salesCount": null,
    "salesYen": null
   },

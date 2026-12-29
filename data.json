@@ -995,10 +995,10 @@
   "untrackedTodayYen": 154
  },
  "status": {
-  "igCheckedAt": "2026-12-29T02:57:03.818Z",
-  "igNote": "分割送信（2/2）。指標はinsights-mediaで取得した実測値のみ。sharesは全件「Not available」のためnull。",
+  "igCheckedAt": "2026-12-29T03:51:22.937Z",
+  "igNote": "Instagram読み取り成功。3垢の直近50件ずつを確認し、レジストリ作品とキャプション先頭タイトルで照合。individual-post-insightsはCLI未対応（unknown command）のため、代替のinsights-mediaで保存数等を取得した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T02:47:55.028Z",
+  "lastRefreshAt": "2026-12-29T03:45:55.849Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1018,7 +1018,7 @@
   "salesYen": 1754,
   "viewsKnown": 137,
   "viewsTotal": 92999,
-  "worksCount": 325
+  "worksCount": 327
  },
  "trend": [
   {
@@ -1142,7 +1142,7 @@
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T12:46:09+09:00",
+ "updatedAt": "2026-12-29T13:46:21+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1681,7 +1681,7 @@
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m4044",
    "slug": "b6m4044",
-   "title": "陰キャJD えみるちゃんはハメてみたい！！！!"
+   "title": "陰キャJD えみるちゃんはハメてみたい！！！！"
   },
   {
    "account": "@eliane67007",
@@ -4718,6 +4718,28 @@
    "shortUrl": "https://is.gd/ig5g083r",
    "slug": "ig5g083r",
    "title": "村の儀式を見に行ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b0e016",
+   "slug": "b0e016",
+   "title": "沼る女（単話）"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/b0e023",
+   "slug": "b0e023",
+   "title": "はつろ（単話）"
   }
  ]
 }

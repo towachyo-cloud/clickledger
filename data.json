@@ -1,6 +1,15 @@
 {
  "daily": [
   {
+   "clicks": 1,
+   "date": "2026-12-30",
+   "products": [],
+   "revenueCount": null,
+   "revenueYen": null,
+   "trackedCount": null,
+   "trackedYen": null
+  },
+  {
    "clicks": 5,
    "date": "2026-12-29",
    "products": [
@@ -816,15 +825,6 @@
    "revenueYen": null,
    "trackedCount": null,
    "trackedYen": null
-  },
-  {
-   "clicks": 51,
-   "date": "2026-11-29",
-   "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
   }
  ],
  "extraSales": {
@@ -876,8 +876,8 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 2,
-    "dayYen": 385,
+    "dayCount": null,
+    "dayYen": null,
     "monthCount": 111,
     "monthYen": 23160
    }
@@ -994,44 +994,40 @@
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": 2,
-  "todayYen": 385,
+  "todayCount": null,
+  "todayYen": null,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 2,
-  "untrackedTodayYen": 385
+  "untrackedTodayCount": null,
+  "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-29T13:54:22.050Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-29T15:00:10.754Z",
+  "igNote": "Instagram読み取り成功：3垢（@natalia671902／@eliane67007／@lara307025）の直近50件ずつを照合し50件の指標を取得。newWorks全327件は上限300のため3回に分割送信（本送信が最終分）。sharesはインサイトで取得不可のためnull。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T14:45:57.759Z",
+  "lastRefreshAt": "2026-12-29T15:45:56.769Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
   "salesSyncedAt": "2026-12-29T13:02:30.676Z",
-  "today": "2026-12-29"
+  "today": "2026-12-30"
  },
  "totals": {
-  "clicksDelta": 5,
-  "clicksToday": 7,
-  "clicksTotal": 2088,
+  "clicksDelta": 1,
+  "clicksToday": 8,
+  "clicksTotal": 2089,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": 0,
+  "salesTodayCount": null,
   "salesTodayPartial": false,
-  "salesTodayYen": 0,
+  "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 139,
-  "viewsTotal": 93265,
+  "viewsKnown": 50,
+  "viewsTotal": 8486,
   "worksCount": 329
  },
  "trend": [
-  {
-   "clicksTotal": 1258,
-   "date": "2026-11-30"
-  },
   {
    "clicksTotal": 1301,
    "date": "2026-12-01"
@@ -1147,9 +1143,13 @@
   {
    "clicksTotal": 2088,
    "date": "2026-12-29"
+  },
+  {
+   "clicksTotal": 2089,
+   "date": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-29T23:46:31+09:00",
+ "updatedAt": "2026-12-30T00:46:47+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -2055,9 +2055,9 @@
   },
   {
    "account": "@mtten_8ix_eigght",
-   "clicksToday": 0,
-   "clicksTotal": 21,
-   "clicksWeek": 2,
+   "clicksToday": 1,
+   "clicksTotal": 22,
+   "clicksWeek": 3,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m5104",

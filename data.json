@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T02:46:30+09:00",
+ "updatedAt": "2026-12-30T06:24:21+09:00",
  "status": {
-  "igCheckedAt": "2026-12-29T15:49:41.785Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-29T21:04:01.226Z",
+  "igNote": "Instagram投稿を読み取り、キャプション冒頭のタイトルで作品と照合して指標を取得した（individual-post-insightsは現行CLIに無いため同等のinsights-mediaで取得）。newWorksはスキーマ上限300件のため、レジストリ先頭300件を送信し、残り27件（ig5g071以降・b0系）は上限で送れなかった。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T17:46:15.728Z",
+  "lastRefreshAt": "2026-12-29T20:45:54.987Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -12,9 +12,9 @@
   "today": "2026-12-30"
  },
  "totals": {
-  "clicksDelta": 1,
-  "clicksToday": 8,
-  "clicksTotal": 2089,
+  "clicksDelta": 2,
+  "clicksToday": 9,
+  "clicksTotal": 2090,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -22,8 +22,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 52,
-  "viewsTotal": 8802,
+  "viewsKnown": 54,
+  "viewsTotal": 9081,
   "worksCount": 329
  },
  "overall": {
@@ -318,13 +318,13 @@
    "date": "2026-12-29"
   },
   {
-   "clicksTotal": 2089,
+   "clicksTotal": 2090,
    "date": "2026-12-30"
   }
  ],
  "daily": [
   {
-   "clicks": 1,
+   "clicks": 2,
    "date": "2026-12-30",
    "products": [],
    "revenueCount": null,
@@ -4093,9 +4093,9 @@
    "title": "神に届かぬ祈りでも 後編",
    "account": "@eliane67007",
    "shortUrl": "https://is.gd/b9f002",
-   "clicksTotal": 1,
-   "clicksWeek": 1,
-   "clicksToday": 1,
+   "clicksTotal": 2,
+   "clicksWeek": 2,
+   "clicksToday": 2,
    "salesCount": null,
    "salesYen": null
   },

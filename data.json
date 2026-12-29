@@ -1,13 +1,21 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 4,
    "date": "2026-12-29",
-   "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
+   "products": [
+    {
+     "code": "s011akamj02848",
+     "dayCount": 1,
+     "dayYen": 154,
+     "title": "小悪魔はきみにささやく",
+     "trackedTitle": null
+    }
+   ],
+   "revenueCount": 1,
+   "revenueYen": 154,
+   "trackedCount": 0,
+   "trackedYen": 0
   },
   {
    "clicks": 6,
@@ -861,26 +869,19 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
-    "monthCount": 109,
-    "monthYen": 22775
+    "dayCount": 1,
+    "dayYen": 154,
+    "monthCount": 110,
+    "monthYen": 22929
    }
   ],
   "categoryMonthCount": 75,
   "categoryMonthYen": 2890,
-  "clicksMonth": 10747,
-  "date": "2026-12-28",
-  "directMonthCount": 27,
-  "directMonthYen": 6485,
+  "clicksMonth": 11181,
+  "date": "2026-12-29",
+  "directMonthCount": 28,
+  "directMonthYen": 6639,
   "history": [
-   {
-    "date": "2026-12-15",
-    "dayCount": 1,
-    "dayYen": 308,
-    "monthCount": 89,
-    "monthYen": 16507
-   },
    {
     "date": "2026-12-16",
     "dayCount": 2,
@@ -971,45 +972,52 @@
     "dayYen": 295,
     "monthCount": 109,
     "monthYen": 22775
+   },
+   {
+    "date": "2026-12-29",
+    "dayCount": 1,
+    "dayYen": 154,
+    "monthCount": 110,
+    "monthYen": 22929
    }
   ],
-  "monthCount": 109,
-  "monthYen": 22775,
+  "monthCount": 110,
+  "monthYen": 22929,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": null,
-  "todayYen": null,
+  "todayCount": 1,
+  "todayYen": 154,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 154
  },
  "status": {
-  "igCheckedAt": "2026-12-28T23:52:53.418Z",
-  "igNote": "Instagram読み取り成功。@natalia671902・@eliane67007・@lara307025の直近50投稿ずつを確認し、レジストリ作品とキャプション先頭タイトルが一致した55件についてinsights-mediaで指標を取得した（shares指標はCLIから返らなかったためnull）。@lara307025の直近50投稿にはレジストリ作品と一致するものはなかった。",
+  "igCheckedAt": "2026-12-29T00:53:44.450Z",
+  "igNote": "",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T00:46:25.636Z",
+  "lastRefreshAt": "2026-12-29T01:46:56.909Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-28T13:03:12.940Z",
+  "salesSyncedAt": "2026-12-29T01:06:55.550Z",
   "today": "2026-12-29"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 1,
-  "clicksTotal": 2082,
+  "clicksDelta": 4,
+  "clicksToday": 2,
+  "clicksTotal": 2083,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": null,
+  "salesTodayCount": 0,
   "salesTodayPartial": false,
-  "salesTodayYen": null,
+  "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 136,
-  "viewsTotal": 92868,
+  "viewsKnown": 137,
+  "viewsTotal": 92967,
   "worksCount": 295
  },
  "trend": [
@@ -1130,11 +1138,11 @@
    "date": "2026-12-28"
   },
   {
-   "clicksTotal": 2082,
+   "clicksTotal": 2083,
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T09:46:38+09:00",
+ "updatedAt": "2026-12-29T10:48:21+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1204,9 +1212,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 77,
-   "clicksWeek": 1,
+   "clicksToday": 1,
+   "clicksTotal": 78,
+   "clicksWeek": 2,
    "salesCount": 1,
    "salesYen": 231,
    "shortUrl": "https://is.gd/b6m3019",

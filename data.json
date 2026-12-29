@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 4,
+   "clicks": 5,
    "date": "2026-12-29",
    "products": [
     {
@@ -995,10 +995,10 @@
   "untrackedTodayYen": 154
  },
  "status": {
-  "igCheckedAt": "2026-12-29T10:52:06.969Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-29T11:50:09.682Z",
+  "igNote": "Instagram読み取り成功。指定コマンド individual-post-insights は現行CLIで unknown のため、同等の insights-media で指標を取得した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T10:45:55.469Z",
+  "lastRefreshAt": "2026-12-29T12:45:55.306Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1006,9 +1006,9 @@
   "today": "2026-12-29"
  },
  "totals": {
-  "clicksDelta": 4,
-  "clicksToday": 6,
-  "clicksTotal": 2087,
+  "clicksDelta": 5,
+  "clicksToday": 7,
+  "clicksTotal": 2088,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1017,7 +1017,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 138,
-  "viewsTotal": 93129,
+  "viewsTotal": 93124,
   "worksCount": 329
  },
  "trend": [
@@ -1138,11 +1138,11 @@
    "date": "2026-12-28"
   },
   {
-   "clicksTotal": 2087,
+   "clicksTotal": 2088,
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T20:45:57+09:00",
+ "updatedAt": "2026-12-29T21:46:22+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -4083,9 +4083,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 0,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 1,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b9f002",

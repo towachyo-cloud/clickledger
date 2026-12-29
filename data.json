@@ -998,11 +998,11 @@
   "igCheckedAt": "2026-12-29T06:56:38.838Z",
   "igNote": "Instagram読み取り成功（3アカウントの投稿・インサイト取得）。登録リンク327件は上限300件のため5回に分割して全件送信済み（本送信が最終分割）。アカウント紐付けは投稿キューcompleted/予約済み行とcron投稿ジョブのキャプションから28件を確認。インサイトはタイトル一致7件分を取得（sharesは全件「Not available」のためnull）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T06:45:59.754Z",
+  "lastRefreshAt": "2026-12-29T07:46:30.033Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-29T01:06:55.550Z",
+  "salesSyncedAt": "2026-12-29T07:07:00.923Z",
   "today": "2026-12-29"
  },
  "totals": {
@@ -1142,7 +1142,7 @@
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T16:05:55+09:00",
+ "updatedAt": "2026-12-29T16:46:37+09:00",
  "works": [
   {
    "account": "@eliane67007",

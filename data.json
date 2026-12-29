@@ -5,6 +5,13 @@
    "date": "2026-12-29",
    "products": [
     {
+     "code": "b915awnmg04416",
+     "dayCount": 1,
+     "dayYen": 231,
+     "title": "ゆきずり こってり",
+     "trackedTitle": null
+    },
+    {
      "code": "s011akamj02848",
      "dayCount": 1,
      "dayYen": 154,
@@ -12,8 +19,8 @@
      "trackedTitle": null
     }
    ],
-   "revenueCount": 1,
-   "revenueYen": 154,
+   "revenueCount": 2,
+   "revenueYen": 385,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -869,18 +876,18 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 1,
-    "dayYen": 154,
-    "monthCount": 110,
-    "monthYen": 22929
+    "dayCount": 2,
+    "dayYen": 385,
+    "monthCount": 111,
+    "monthYen": 23160
    }
   ],
   "categoryMonthCount": 75,
   "categoryMonthYen": 2890,
   "clicksMonth": 11181,
   "date": "2026-12-29",
-  "directMonthCount": 28,
-  "directMonthYen": 6639,
+  "directMonthCount": 29,
+  "directMonthYen": 6870,
   "history": [
    {
     "date": "2026-12-16",
@@ -975,34 +982,34 @@
    },
    {
     "date": "2026-12-29",
-    "dayCount": 1,
-    "dayYen": 154,
-    "monthCount": 110,
-    "monthYen": 22929
+    "dayCount": 2,
+    "dayYen": 385,
+    "monthCount": 111,
+    "monthYen": 23160
    }
   ],
-  "monthCount": 110,
-  "monthYen": 22929,
+  "monthCount": 111,
+  "monthYen": 23160,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": 1,
-  "todayYen": 154,
+  "todayCount": 2,
+  "todayYen": 385,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 1,
-  "untrackedTodayYen": 154
+  "untrackedTodayCount": 2,
+  "untrackedTodayYen": 385
  },
  "status": {
-  "igCheckedAt": "2026-12-29T11:50:09.682Z",
-  "igNote": "Instagram読み取り成功。指定コマンド individual-post-insights は現行CLIで unknown のため、同等の insights-media で指標を取得した。",
+  "igCheckedAt": "2026-12-29T12:52:51.107Z",
+  "igNote": "Instagram読み取り成功。3アカウントの直近投稿からレジストリ作品とキャプション先頭タイトルが一致した6件のインサイトを取得した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T12:45:55.306Z",
+  "lastRefreshAt": "2026-12-29T13:46:46.353Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-29T07:07:00.923Z",
+  "salesSyncedAt": "2026-12-29T13:02:30.676Z",
   "today": "2026-12-29"
  },
  "totals": {
@@ -1016,8 +1023,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 138,
-  "viewsTotal": 93124,
+  "viewsKnown": 139,
+  "viewsTotal": 93250,
   "worksCount": 329
  },
  "trend": [
@@ -1142,7 +1149,7 @@
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T21:46:22+09:00",
+ "updatedAt": "2026-12-29T22:47:02+09:00",
  "works": [
   {
    "account": "@eliane67007",

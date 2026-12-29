@@ -995,7 +995,7 @@
   "untrackedTodayYen": 154
  },
  "status": {
-  "igCheckedAt": "2026-12-29T00:53:44.450Z",
+  "igCheckedAt": "2026-12-29T02:12:05.335Z",
   "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-29T01:46:56.909Z",
@@ -1017,8 +1017,8 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 137,
-  "viewsTotal": 92967,
-  "worksCount": 295
+  "viewsTotal": 92996,
+  "worksCount": 325
  },
  "trend": [
   {
@@ -1142,7 +1142,7 @@
    "date": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-29T10:48:21+09:00",
+ "updatedAt": "2026-12-29T11:46:30+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -4388,6 +4388,336 @@
    "shortUrl": "https://is.gd/b7m8292x",
    "slug": "b7m8292x",
    "title": "dummy-not-in-registry"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g064",
+   "slug": "ig5g064",
+   "title": "バイトで来たボディガードが紳士だったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g065",
+   "slug": "ig5g065",
+   "title": "野球ガールと延長戦したら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g066",
+   "slug": "ig5g066",
+   "title": "本屋の店員の意外な一面が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g067",
+   "slug": "ig5g067",
+   "title": "生意気な後輩のミスがヤバすぎた"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g068",
+   "slug": "ig5g068",
+   "title": "モラハラ彼氏に悩む先輩を誘ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g069",
+   "slug": "ig5g069",
+   "title": "遠距離彼女と久しぶりに会ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g070",
+   "slug": "ig5g070",
+   "title": "担当の事務作業が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g071",
+   "slug": "ig5g071",
+   "title": "元カノとの自然消滅を帳消ししたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g072",
+   "slug": "ig5g072",
+   "title": "疲れ切った先輩を褒めたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g073",
+   "slug": "ig5g073",
+   "title": "コミュつよ彼女と考えが同じだったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g074",
+   "slug": "ig5g074",
+   "title": "異世界に転生したおじさんが"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g075",
+   "slug": "ig5g075",
+   "title": "店員さんに言い間違えしたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g076",
+   "slug": "ig5g076",
+   "title": "幼馴染と大人友達になったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g077",
+   "slug": "ig5g077",
+   "title": "アタックされたシングルマザーが"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g078",
+   "slug": "ig5g078",
+   "title": "人気Vtuberが身バレしたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g079",
+   "slug": "ig5g079",
+   "title": "魚料理対決の決勝戦が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g080",
+   "slug": "ig5g080",
+   "title": "おとなしい嫁と純愛したら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g081",
+   "slug": "ig5g081",
+   "title": "助けてくれた着物姿の女性が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g082",
+   "slug": "ig5g082",
+   "title": "神に見放されたシスターが"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g083",
+   "slug": "ig5g083",
+   "title": "綺麗なお姉さんと出会ったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g084",
+   "slug": "ig5g084",
+   "title": "本物の犬系彼女が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g071r",
+   "slug": "ig5g071r",
+   "title": "元カノとの自然消滅を帳消ししたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g072r",
+   "slug": "ig5g072r",
+   "title": "疲れ切った先輩を褒めたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g073r",
+   "slug": "ig5g073r",
+   "title": "コミュつよ彼女と考えが同じだったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g076r",
+   "slug": "ig5g076r",
+   "title": "幼馴染と大人友達になったら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g079r",
+   "slug": "ig5g079r",
+   "title": "魚料理対決の決勝戦が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g084r",
+   "slug": "ig5g084r",
+   "title": "本物の犬系彼女が"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g077r",
+   "slug": "ig5g077r",
+   "title": "エレベーターが故障したら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g078r",
+   "slug": "ig5g078r",
+   "title": "先輩に呼び出されたら"
+  },
+  {
+   "account": null,
+   "clicksToday": null,
+   "clicksTotal": null,
+   "clicksWeek": null,
+   "salesCount": null,
+   "salesYen": null,
+   "shortUrl": "https://is.gd/ig5g083r",
+   "slug": "ig5g083r",
+   "title": "村の儀式を見に行ったら"
   }
  ]
 }

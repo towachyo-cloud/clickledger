@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-29T17:46:38+09:00",
+ "updatedAt": "2026-12-29T18:46:14+09:00",
  "status": {
-  "igCheckedAt": "2026-12-29T07:55:31.772Z",
-  "igNote": "Instagram読み取り成功（3アカウント各50件まで取得）。登録リンク327件は上限300件のため6回に分割して全件送信済み（本送信が最終分割）。アカウント紐付けはIG実投稿・cron投稿ジョブ・Laraキューcompleted行から64件を確認（natalia28/eliane26/lara10）。インサイトはタイトル一致52件分を取得（指定のindividual-post-insightsは現行CLIに無くinsights-mediaで代替、sharesは全件Not availableのためnull）。",
+  "igCheckedAt": "2026-12-29T08:53:44.621Z",
+  "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-29T08:46:20.772Z",
   "salesMonth": "2026-12",

@@ -1020,7 +1020,7 @@
   "igCheckedAt": "2026-12-30T22:56:37.316Z",
   "igNote": "Instagram読み取り成功。各アカウント直近50件を照合し39件の指標を取得。insights-mediaでsharesは取得不可のためnull。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-30T22:45:55.358Z",
+  "lastRefreshAt": "2026-12-30T23:46:18.976Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1164,7 +1164,7 @@
    "date": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T08:14:55+09:00",
+ "updatedAt": "2026-12-31T08:47:02+09:00",
  "works": [
   {
    "account": "@eliane67007",

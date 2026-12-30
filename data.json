@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T11:46:51+09:00",
+  "updatedAt": "2026-12-30T12:46:36+09:00",
   "status": {
-    "igCheckedAt": "2026-12-30T01:56:32.127Z",
-    "igNote": "Instagram読み取り成功。3アカウント各50件まで取得し、キャプションのタイトルで照合した135作品分の指標を同期。individual-post-insightsコマンドは現行CLIに無いため、同等のinsights-mediaで取得。複数アカウントに同一タイトルがある7件は合算。",
+    "igCheckedAt": "2026-12-30T02:56:41.275Z",
+    "igNote": "Instagram読み取り成功（3アカウント・直近50件まで確認、insights取得済み）",
     "igStatus": "ok",
-    "lastRefreshAt": "2026-12-30T02:46:40.505Z",
+    "lastRefreshAt": "2026-12-30T03:46:16.530Z",
     "salesMonth": "2026-12",
     "salesNote": "",
     "salesStatus": "ok",
@@ -23,7 +23,7 @@
     "salesTodayYen": 0,
     "salesYen": 1754,
     "viewsKnown": 137,
-    "viewsTotal": 99282,
+    "viewsTotal": 97643,
     "worksCount": 329
   },
   "overall": {

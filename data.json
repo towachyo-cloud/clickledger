@@ -1020,7 +1020,7 @@
   "igCheckedAt": "2026-12-30T20:49:11.833Z",
   "igNote": "Instagram読み取り成功。指定コマンド名 individual-post-insights は現行CLIに無く、同等の insights-media で取得。postsは各アカウント最新10件を返したため、その範囲で照合した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-30T20:45:57.660Z",
+  "lastRefreshAt": "2026-12-30T21:46:15.568Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1164,7 +1164,7 @@
    "date": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T06:25:48+09:00",
+ "updatedAt": "2026-12-31T06:46:29+09:00",
  "works": [
   {
    "account": "@eliane67007",

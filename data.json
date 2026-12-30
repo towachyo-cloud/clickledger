@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T14:46:50+09:00",
+  "updatedAt": "2026-12-30T15:46:14+09:00",
   "status": {
-    "igCheckedAt": "2026-12-30T04:52:18.356Z",
-    "igNote": "Instagram読み取り成功（3アカウント各50件、insights-mediaで取得。individual-post-insightsは現行CLIでinsights-mediaに改名）",
+    "igCheckedAt": "2026-12-30T05:51:23.689Z",
+    "igNote": "",
     "igStatus": "ok",
     "lastRefreshAt": "2026-12-30T05:46:27.483Z",
     "salesMonth": "2026-12",
@@ -22,8 +22,8 @@
     "salesTodayPartial": false,
     "salesTodayYen": 0,
     "salesYen": 1754,
-    "viewsKnown": 137,
-    "viewsTotal": 94723,
+    "viewsKnown": 139,
+    "viewsTotal": 99698,
     "worksCount": 329
   },
   "overall": {
@@ -4737,7 +4737,7 @@
     {
       "slug": "b0e016",
       "title": "沼る女（単話）",
-      "account": null,
+      "account": "@natalia671902",
       "shortUrl": "https://is.gd/b0e016",
       "clicksTotal": 2,
       "clicksWeek": 2,

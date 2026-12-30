@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 3,
+   "clicks": 4,
    "date": "2026-12-30",
    "products": [
     {
@@ -1017,8 +1017,8 @@
   "untrackedTodayYen": 272
  },
  "status": {
-  "igCheckedAt": "2026-12-30T09:55:09.478Z",
-  "igNote": "投稿の読み取りは成功。individual-post-insightsコマンドは現行CLI未対応のため、同等のinsights-mediaで指標を取得した。sharesは全件CLI側で提供なしのためnull。",
+  "igCheckedAt": "2026-12-30T10:53:37.137Z",
+  "igNote": "Instagram読み取り成功（3アカウント各直近50件を確認し、レジストリ作品と一致した53件のインサイトを取得）。指定の individual-post-insights コマンドは現行CLIに無く、同等の insights-media で取得。shares はCLIが値を返さなかったため null。newWorksは上限300件のため残り27件を直前の分割送信で送付済み（全327件）。targetUrlはアーティファクト側で既知のため省略し、slug/title/作成日時/アカウントを同期。アカウントは投稿記録・cronジョブ・hd_remake台帳・実投稿で単一に特定できた104件のみ付与し、複数アカウントに跨る7件は推測を避け未付与。",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-30T10:46:25.612Z",
   "salesMonth": "2026-12",
@@ -1028,9 +1028,9 @@
   "today": "2026-12-30"
  },
  "totals": {
-  "clicksDelta": 3,
-  "clicksToday": 0,
-  "clicksTotal": 2091,
+  "clicksDelta": 4,
+  "clicksToday": 1,
+  "clicksTotal": 2092,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1039,7 +1039,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 139,
-  "viewsTotal": 99704,
+  "viewsTotal": 99711,
   "worksCount": 329
  },
  "trend": [
@@ -1160,11 +1160,11 @@
    "date": "2026-12-29"
   },
   {
-   "clicksTotal": 2091,
+   "clicksTotal": 2092,
    "date": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T19:46:55+09:00",
+ "updatedAt": "2026-12-30T20:46:06+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1300,9 +1300,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 34,
-   "clicksWeek": 2,
+   "clicksToday": 1,
+   "clicksTotal": 35,
+   "clicksWeek": 3,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m3035",

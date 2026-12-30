@@ -1,13 +1,21 @@
 {
  "daily": [
   {
-   "clicks": 2,
+   "clicks": 3,
    "date": "2026-12-30",
-   "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
+   "products": [
+    {
+     "code": "b915awnmg03170",
+     "dayCount": 1,
+     "dayYen": 231,
+     "title": "大人になったね",
+     "trackedTitle": null
+    }
+   ],
+   "revenueCount": 1,
+   "revenueYen": 231,
+   "trackedCount": 0,
+   "trackedYen": 0
   },
   {
    "clicks": 5,
@@ -876,26 +884,19 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
-    "monthCount": 111,
-    "monthYen": 23160
+    "dayCount": 1,
+    "dayYen": 231,
+    "monthCount": 112,
+    "monthYen": 23391
    }
   ],
   "categoryMonthCount": 75,
   "categoryMonthYen": 2890,
-  "clicksMonth": 11181,
-  "date": "2026-12-29",
-  "directMonthCount": 29,
-  "directMonthYen": 6870,
+  "clicksMonth": 11538,
+  "date": "2026-12-30",
+  "directMonthCount": 30,
+  "directMonthYen": 7101,
   "history": [
-   {
-    "date": "2026-12-16",
-    "dayCount": 2,
-    "dayYen": 396,
-    "monthCount": 91,
-    "monthYen": 16903
-   },
    {
     "date": "2026-12-17",
     "dayCount": 2,
@@ -986,45 +987,52 @@
     "dayYen": 385,
     "monthCount": 111,
     "monthYen": 23160
+   },
+   {
+    "date": "2026-12-30",
+    "dayCount": 1,
+    "dayYen": 231,
+    "monthCount": 112,
+    "monthYen": 23391
    }
   ],
-  "monthCount": 111,
-  "monthYen": 23160,
+  "monthCount": 112,
+  "monthYen": 23391,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": null,
-  "todayYen": null,
+  "todayCount": 1,
+  "todayYen": 231,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 231
  },
  "status": {
-  "igCheckedAt": "2026-12-29T21:04:01.226Z",
-  "igNote": "Instagram投稿を読み取り、キャプション冒頭のタイトルで作品と照合して指標を取得した（individual-post-insightsは現行CLIに無いため同等のinsights-mediaで取得）。newWorksはスキーマ上限300件のため、レジストリ先頭300件を送信し、残り27件（ig5g071以降・b0系）は上限で送れなかった。",
+  "igCheckedAt": "2026-12-30T00:52:26.560Z",
+  "igNote": "",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-29T20:45:54.987Z",
+  "lastRefreshAt": "2026-12-30T00:45:59.278Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-29T13:02:30.676Z",
+  "salesSyncedAt": "2026-12-30T01:05:11.266Z",
   "today": "2026-12-30"
  },
  "totals": {
-  "clicksDelta": 2,
-  "clicksToday": 9,
-  "clicksTotal": 2090,
+  "clicksDelta": 3,
+  "clicksToday": 0,
+  "clicksTotal": 2091,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": null,
+  "salesTodayCount": 0,
   "salesTodayPartial": false,
-  "salesTodayYen": null,
+  "salesTodayYen": 0,
   "salesYen": 1754,
-  "viewsKnown": 54,
-  "viewsTotal": 9081,
+  "viewsKnown": 55,
+  "viewsTotal": 9226,
   "worksCount": 329
  },
  "trend": [
@@ -1145,11 +1153,11 @@
    "date": "2026-12-29"
   },
   {
-   "clicksTotal": 2090,
+   "clicksTotal": 2091,
    "date": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T06:45:55+09:00",
+ "updatedAt": "2026-12-30T10:27:20+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1166,7 +1174,7 @@
    "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 181,
-   "clicksWeek": 3,
+   "clicksWeek": 1,
    "salesCount": 2,
    "salesYen": 290,
    "shortUrl": "https://is.gd/b6m3011",
@@ -1219,9 +1227,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 78,
-   "clicksWeek": 2,
+   "clicksWeek": 1,
    "salesCount": 1,
    "salesYen": 231,
    "shortUrl": "https://is.gd/b6m3019",
@@ -1287,7 +1295,7 @@
    "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 34,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m3035",
@@ -2055,7 +2063,7 @@
   },
   {
    "account": "@mtten_8ix_eigght",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 22,
    "clicksWeek": 3,
    "salesCount": null,
@@ -2860,7 +2868,7 @@
    "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 7,
-   "clicksWeek": 1,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m7086",
@@ -3080,7 +3088,7 @@
    "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7e399",
@@ -3102,7 +3110,7 @@
    "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7e414",
@@ -3531,7 +3539,7 @@
    "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 5,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7m8157",
@@ -4090,7 +4098,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 2,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
    "salesCount": null,
@@ -4123,9 +4131,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
-   "clicksTotal": 3,
-   "clicksWeek": 1,
+   "clicksToday": 0,
+   "clicksTotal": 4,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b8m9623",
@@ -4728,7 +4736,7 @@
   },
   {
    "account": null,
-   "clicksToday": 2,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
    "salesCount": null,
@@ -4739,7 +4747,7 @@
   },
   {
    "account": null,
-   "clicksToday": 2,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
    "salesCount": null,

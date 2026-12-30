@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-30T16:46:13+09:00",
+ "updatedAt": "2026-12-30T17:46:04+09:00",
  "status": {
-  "igCheckedAt": "2026-12-30T06:56:59.751Z",
+  "igCheckedAt": "2026-12-30T07:51:55.894Z",
   "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2026-12-30T07:46:00.426Z",
@@ -23,7 +23,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 139,
-  "viewsTotal": 99691,
+  "viewsTotal": 99692,
   "worksCount": 329
  },
  "overall": {
@@ -4766,7 +4766,7 @@
   {
    "slug": "b0s9006",
    "title": "恋人をいいなりにする指輪を手に入れた話（単話）",
-   "account": null,
+   "account": "@lara307025",
    "shortUrl": "https://is.gd/b0s9006",
    "clicksTotal": 0,
    "clicksWeek": 0,

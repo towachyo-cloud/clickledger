@@ -1017,10 +1017,10 @@
   "untrackedTodayYen": 272
  },
  "status": {
-  "igCheckedAt": "2026-12-30T08:54:10.685Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-30T09:55:09.478Z",
+  "igNote": "投稿の読み取りは成功。individual-post-insightsコマンドは現行CLI未対応のため、同等のinsights-mediaで指標を取得した。sharesは全件CLI側で提供なしのためnull。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-30T08:46:04.336Z",
+  "lastRefreshAt": "2026-12-30T10:46:25.612Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1039,7 +1039,7 @@
   "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 139,
-  "viewsTotal": 99700,
+  "viewsTotal": 99704,
   "worksCount": 329
  },
  "trend": [
@@ -1164,7 +1164,7 @@
    "date": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T18:46:06+09:00",
+ "updatedAt": "2026-12-30T19:46:55+09:00",
  "works": [
   {
    "account": "@eliane67007",

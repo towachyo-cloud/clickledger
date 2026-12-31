@@ -1,6 +1,15 @@
 {
  "daily": [
   {
+   "clicks": 0,
+   "date": "2027-01-01",
+   "products": [],
+   "revenueCount": null,
+   "revenueYen": null,
+   "trackedCount": null,
+   "trackedYen": null
+  },
+  {
    "clicks": 5,
    "date": "2026-12-31",
    "products": [
@@ -846,15 +855,6 @@
    "revenueYen": null,
    "trackedCount": null,
    "trackedYen": null
-  },
-  {
-   "clicks": 27,
-   "date": "2026-12-01",
-   "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
   }
  ],
  "extraSales": {
@@ -906,8 +906,8 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 2,
-    "dayYen": 323,
+    "dayCount": null,
+    "dayYen": null,
     "monthCount": 115,
     "monthYen": 23755
    }
@@ -1024,44 +1024,40 @@
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": 2,
-  "todayYen": 323,
+  "todayCount": null,
+  "todayYen": null,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 1,
-  "untrackedTodayYen": 231
+  "untrackedTodayCount": null,
+  "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-31T13:59:54.824Z",
-  "igNote": "Instagram読み取り成功。@natalia671902と@eliane67007は投稿0件（アーカイブ済み）のため指標なし。@lara307025の直近50投稿のうちレジストリ作品と一致した1件（飯炊き3年握り1年）の指標を取得した。",
+  "igCheckedAt": "2026-12-31T14:51:26.445Z",
+  "igNote": "Instagram読み取り成功（policy_deniedなし）。@natalia671902・@eliane67007は投稿0件。@lara307025の投稿をタイトル照合し、一致した6件のインサイトを取得。sharesは全件「Not available」のためnull。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-31T14:46:12.469Z",
+  "lastRefreshAt": "2026-12-31T15:45:56.875Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
   "salesSyncedAt": "2026-12-31T13:01:47.867Z",
-  "today": "2026-12-31"
+  "today": "2027-01-01"
  },
  "totals": {
-  "clicksDelta": 5,
+  "clicksDelta": 0,
   "clicksToday": 5,
   "clicksTotal": 2152,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": 1,
+  "salesTodayCount": null,
   "salesTodayPartial": false,
-  "salesTodayYen": 92,
+  "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 101,
-  "viewsTotal": 65436,
+  "viewsKnown": 0,
+  "viewsTotal": 0,
   "worksCount": 329
  },
  "trend": [
-  {
-   "clicksTotal": 1323,
-   "date": "2026-12-02"
-  },
   {
    "clicksTotal": 1349,
    "date": "2026-12-03"
@@ -1177,9 +1173,13 @@
   {
    "clicksTotal": 2152,
    "date": "2026-12-31"
+  },
+  {
+   "clicksTotal": 2152,
+   "date": "2027-01-01"
   }
  ],
- "updatedAt": "2026-12-31T23:46:26+09:00",
+ "updatedAt": "2027-01-01T00:46:15+09:00",
  "works": [
   {
    "account": "@eliane67007",

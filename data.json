@@ -1025,10 +1025,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2026-12-31T09:53:13.242Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-31T10:58:13.899Z",
+  "igNote": "Instagram読み取り成功（3アカウント各50件まで取得、インサイト取得済み）。individual-post-insightsコマンドはCLIに無いため同等のinsights-mediaで取得。sharesは全件で取得不可のためnull。newWorks全327件は上限300のため4回に分けて送信済み（本回は最終7件＋metrics118件）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-31T10:45:57.058Z",
+  "lastRefreshAt": "2026-12-31T11:46:15.927Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1172,7 +1172,7 @@
    "date": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T19:46:15+09:00",
+ "updatedAt": "2026-12-31T20:46:22+09:00",
  "works": [
   {
    "account": "@eliane67007",

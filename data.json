@@ -5,6 +5,13 @@
    "date": "2026-12-31",
    "products": [
     {
+     "code": "k568agotp01626",
+     "dayCount": 1,
+     "dayYen": 231,
+     "title": "サイカイ",
+     "trackedTitle": null
+    },
+    {
      "code": "s011akamj02124",
      "dayCount": 1,
      "dayYen": 92,
@@ -12,8 +19,8 @@
      "trackedTitle": "モラハラ彼氏に悩む先輩を誘ったら"
     }
    ],
-   "revenueCount": 1,
-   "revenueYen": 92,
+   "revenueCount": 2,
+   "revenueYen": 323,
    "trackedCount": 1,
    "trackedYen": 92
   },
@@ -899,18 +906,18 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": 1,
-    "dayYen": 92,
-    "monthCount": 114,
-    "monthYen": 23524
+    "dayCount": 2,
+    "dayYen": 323,
+    "monthCount": 115,
+    "monthYen": 23755
    }
   ],
   "categoryMonthCount": 76,
   "categoryMonthYen": 2931,
   "clicksMonth": 11911,
   "date": "2026-12-31",
-  "directMonthCount": 31,
-  "directMonthYen": 7193,
+  "directMonthCount": 32,
+  "directMonthYen": 7424,
   "history": [
    {
     "date": "2026-12-18",
@@ -1005,34 +1012,34 @@
    },
    {
     "date": "2026-12-31",
-    "dayCount": 1,
-    "dayYen": 92,
-    "monthCount": 114,
-    "monthYen": 23524
+    "dayCount": 2,
+    "dayYen": 323,
+    "monthCount": 115,
+    "monthYen": 23755
    }
   ],
-  "monthCount": 114,
-  "monthYen": 23524,
+  "monthCount": 115,
+  "monthYen": 23755,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": 1,
-  "todayYen": 92,
+  "todayCount": 2,
+  "todayYen": 323,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": 0,
-  "untrackedTodayYen": 0
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 231
  },
  "status": {
-  "igCheckedAt": "2026-12-31T11:52:31.182Z",
-  "igNote": "Instagramの読み取りに成功しました（権限拒否なし）。3アカウントの直近50件ずつをレジストリ作品タイトルと照合し、46作品の指標をinsightsで取得しました。CLIにindividual-post-insightsコマンドが無いため、同等のinsights-mediaを使用しました。newWorksは1回上限300件のため3回に分割し、全327件（テスト除く）を送信しました。",
+  "igCheckedAt": "2026-12-31T13:59:54.824Z",
+  "igNote": "Instagram読み取り成功。@natalia671902と@eliane67007は投稿0件（アーカイブ済み）のため指標なし。@lara307025の直近50投稿のうちレジストリ作品と一致した1件（飯炊き3年握り1年）の指標を取得した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-31T11:46:15.927Z",
+  "lastRefreshAt": "2026-12-31T13:45:57.306Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-31T07:04:17.803Z",
+  "salesSyncedAt": "2026-12-31T13:01:47.867Z",
   "today": "2026-12-31"
  },
  "totals": {
@@ -1047,7 +1054,7 @@
   "salesTodayYen": 92,
   "salesYen": 1754,
   "viewsKnown": 101,
-  "viewsTotal": 65444,
+  "viewsTotal": 65436,
   "worksCount": 329
  },
  "trend": [
@@ -1172,7 +1179,7 @@
    "date": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T21:46:02+09:00",
+ "updatedAt": "2026-12-31T23:03:35+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -4453,7 +4460,7 @@
    "title": "本屋の店員の意外な一面が"
   },
   {
-   "account": null,
+   "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 0,
    "clicksWeek": 0,
@@ -4761,7 +4768,7 @@
    "title": "沼る女（単話）"
   },
   {
-   "account": null,
+   "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 2,
@@ -4783,7 +4790,7 @@
    "title": "恋人をいいなりにする指輪を手に入れた話（単話）"
   },
   {
-   "account": null,
+   "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,

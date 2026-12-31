@@ -3,11 +3,19 @@
   {
    "clicks": 0,
    "date": "2026-12-31",
-   "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
+   "products": [
+    {
+     "code": "s011akamj02124",
+     "dayCount": 1,
+     "dayYen": 92,
+     "title": "心の痣の癒し方",
+     "trackedTitle": "モラハラ彼氏に悩む先輩を誘ったら"
+    }
+   ],
+   "revenueCount": 1,
+   "revenueYen": 92,
+   "trackedCount": 0,
+   "trackedYen": 0
   },
   {
    "clicks": 59,
@@ -891,26 +899,19 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
-    "monthCount": 113,
-    "monthYen": 23432
+    "dayCount": 1,
+    "dayYen": 92,
+    "monthCount": 114,
+    "monthYen": 23524
    }
   ],
   "categoryMonthCount": 76,
   "categoryMonthYen": 2931,
-  "clicksMonth": 11538,
-  "date": "2026-12-30",
-  "directMonthCount": 30,
-  "directMonthYen": 7101,
+  "clicksMonth": 11911,
+  "date": "2026-12-31",
+  "directMonthCount": 31,
+  "directMonthYen": 7193,
   "history": [
-   {
-    "date": "2026-12-17",
-    "dayCount": 2,
-    "dayYen": 97,
-    "monthCount": 93,
-    "monthYen": 17000
-   },
    {
     "date": "2026-12-18",
     "dayCount": 1,
@@ -1001,45 +1002,52 @@
     "dayYen": 272,
     "monthCount": 113,
     "monthYen": 23432
+   },
+   {
+    "date": "2026-12-31",
+    "dayCount": 1,
+    "dayYen": 92,
+    "monthCount": 114,
+    "monthYen": 23524
    }
   ],
-  "monthCount": 113,
-  "monthYen": 23432,
+  "monthCount": 114,
+  "monthYen": 23524,
   "productMonthCount": null,
   "productMonthYen": null,
   "serviceMonthCount": 7,
   "serviceMonthYen": 13400,
-  "todayCount": null,
-  "todayYen": null,
+  "todayCount": 1,
+  "todayYen": 92,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 1,
+  "untrackedTodayYen": 92
  },
  "status": {
-  "igCheckedAt": "2026-12-30T23:59:41.237Z",
-  "igNote": "",
+  "igCheckedAt": "2026-12-31T00:52:11.883Z",
+  "igNote": "Instagram読み取り成功。@natalia671902の直近投稿のうちキャプションが作品タイトルで始まる25件についてinsights-mediaで指標を取得。@eliane67007／@lara307025の投稿はキャプション冒頭が定型文のためタイトル始まりの一致なし。レジストリの非テスト作品327件は全て既知作品と一致し新規作品は0件だった（newWorks上限300のため、今回はアカウント・指標の更新がある31件を渡した）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-30T23:46:18.976Z",
+  "lastRefreshAt": "2026-12-31T01:46:18.316Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2026-12-30T13:01:38.964Z",
+  "salesSyncedAt": "2026-12-31T01:05:57.959Z",
   "today": "2026-12-31"
  },
  "totals": {
   "clicksDelta": 0,
-  "clicksToday": 14,
+  "clicksToday": 0,
   "clicksTotal": 2147,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": null,
+  "salesTodayCount": 0,
   "salesTodayPartial": false,
-  "salesTodayYen": null,
+  "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 53,
-  "viewsTotal": 13559,
+  "viewsTotal": 13562,
   "worksCount": 329
  },
  "trend": [
@@ -1164,7 +1172,7 @@
    "date": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T09:46:10+09:00",
+ "updatedAt": "2026-12-31T10:46:33+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3524,7 +3532,7 @@
    "account": "@eliane67007",
    "clicksToday": 0,
    "clicksTotal": 2,
-   "clicksWeek": 1,
+   "clicksWeek": 0,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b8f190",
@@ -3533,7 +3541,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 5,
    "clicksWeek": 1,
    "salesCount": null,
@@ -3544,7 +3552,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 6,
    "clicksWeek": 3,
    "salesCount": null,
@@ -3555,7 +3563,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 3,
    "clicksWeek": 1,
    "salesCount": null,
@@ -3566,7 +3574,7 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 2,
    "clicksWeek": 1,
    "salesCount": null,
@@ -3577,7 +3585,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 4,
    "clicksWeek": 3,
    "salesCount": null,
@@ -3588,7 +3596,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 6,
    "clicksWeek": 5,
    "salesCount": null,
@@ -3599,7 +3607,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 3,
    "clicksWeek": 2,
    "salesCount": null,
@@ -3841,9 +3849,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 4,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7m8292",
@@ -3852,9 +3860,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 3,
-   "clicksWeek": 2,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7m8319",
@@ -4105,7 +4113,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 2,
+   "clicksToday": 0,
    "clicksTotal": 4,
    "clicksWeek": 4,
    "salesCount": null,
@@ -4116,7 +4124,7 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
    "salesCount": null,
@@ -4765,7 +4773,7 @@
   },
   {
    "account": "@lara307025",
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
    "salesCount": null,
@@ -4776,7 +4784,7 @@
   },
   {
    "account": null,
-   "clicksToday": 1,
+   "clicksToday": 0,
    "clicksTotal": 1,
    "clicksWeek": 1,
    "salesCount": null,

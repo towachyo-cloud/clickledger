@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-31T17:49:48.094Z",
-  "igNote": "Instagram投稿の読み取りは成功しましたが、キャプション先頭がレジストリ作品タイトルと一致する投稿はありませんでした（@natalia671902・@eliane67007は0件、@lara307025は10件取得もタイトル不一致）。",
+  "igCheckedAt": "2026-12-31T20:50:27.479Z",
+  "igNote": "Instagram読み取りは成功。@natalia671902と@eliane67007は投稿0件（全件アーカイブ済みのため取得対象なし）、@lara307025は直近50件を取得したが、キャプションのタイトルが非テスト作品と一致する投稿はなく指標は取得できなかった（一致したのはレジストリでtest扱いの作品のみ）。なおCLIにindividual-post-insightsコマンドはなく、同等のinsights-mediaで確認した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-31T18:45:56.617Z",
+  "lastRefreshAt": "2026-12-31T20:45:59.724Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1053,8 +1053,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 0,
-  "viewsTotal": 0,
+  "viewsKnown": 2,
+  "viewsTotal": 1849,
   "worksCount": 329
  },
  "trend": [
@@ -1179,7 +1179,7 @@
    "date": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T03:46:10+09:00",
+ "updatedAt": "2027-01-01T05:55:41+09:00",
  "works": [
   {
    "account": "@eliane67007",

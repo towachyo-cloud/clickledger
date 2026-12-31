@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 0,
+   "clicks": 1,
    "date": "2027-01-01",
    "products": [],
    "revenueCount": null,
@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2026-12-31T16:53:30.024Z",
-  "igNote": "Instagram読み取り成功。@natalia671902と@eliane67007は投稿0件、@lara307025は10件取得したがレジストリ作品タイトルで始まるキャプションはなく、対応する指標は得られなかった。",
+  "igCheckedAt": "2026-12-31T17:49:48.094Z",
+  "igNote": "Instagram投稿の読み取りは成功しましたが、キャプション先頭がレジストリ作品タイトルと一致する投稿はありませんでした（@natalia671902・@eliane67007は0件、@lara307025は10件取得もタイトル不一致）。",
   "igStatus": "ok",
-  "lastRefreshAt": "2026-12-31T17:46:19.327Z",
+  "lastRefreshAt": "2026-12-31T18:45:56.617Z",
   "salesMonth": "2026-12",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1043,9 +1043,9 @@
   "today": "2027-01-01"
  },
  "totals": {
-  "clicksDelta": 0,
-  "clicksToday": 5,
-  "clicksTotal": 2152,
+  "clicksDelta": 1,
+  "clicksToday": 6,
+  "clicksTotal": 2153,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1175,11 +1175,11 @@
    "date": "2026-12-31"
   },
   {
-   "clicksTotal": 2152,
+   "clicksTotal": 2153,
    "date": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T02:46:31+09:00",
+ "updatedAt": "2027-01-01T03:46:10+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1381,9 +1381,9 @@
   },
   {
    "account": "@eliane67007",
-   "clicksToday": 0,
-   "clicksTotal": 91,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 92,
+   "clicksWeek": 1,
    "salesCount": 1,
    "salesYen": 231,
    "shortUrl": "https://is.gd/b6m3075",

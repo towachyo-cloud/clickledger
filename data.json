@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2027-01-01T01:54:34.083Z",
-  "igNote": "Instagram読み取りは成功。@natalia671902と@eliane67007は投稿0件（全件アーカイブ済みのため）、@lara307025の直近50件はレジストリ作品タイトルと一致せず、今回取得できた作品別メトリクスはありません。",
+  "igCheckedAt": "2027-01-01T02:54:33.514Z",
+  "igNote": "",
   "igStatus": "ok",
-  "lastRefreshAt": "2027-01-01T01:46:31.133Z",
+  "lastRefreshAt": "2027-01-01T03:45:57.283Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1179,7 +1179,7 @@
    "date": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T11:46:08+09:00",
+ "updatedAt": "2027-01-01T12:46:14+09:00",
  "works": [
   {
    "account": "@eliane67007",

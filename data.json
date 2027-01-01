@@ -1032,7 +1032,7 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2027-01-01T02:54:33.514Z",
+  "igCheckedAt": "2027-01-01T03:50:04.639Z",
   "igNote": "",
   "igStatus": "ok",
   "lastRefreshAt": "2027-01-01T03:45:57.283Z",
@@ -1179,7 +1179,7 @@
    "date": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T12:46:14+09:00",
+ "updatedAt": "2027-01-01T13:46:07+09:00",
  "works": [
   {
    "account": "@eliane67007",

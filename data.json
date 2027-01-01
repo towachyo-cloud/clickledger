@@ -4,8 +4,8 @@
    "clicks": 2,
    "date": "2027-01-01",
    "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
+   "revenueCount": 0,
+   "revenueYen": 0,
    "trackedCount": 0,
    "trackedYen": 0
   },
@@ -885,29 +885,29 @@
   "byAfId": [
    {
     "afId": "bob-001",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": null,
     "monthYen": null
    },
    {
     "afId": "bob-002",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": null,
     "monthYen": null
    },
    {
     "afId": "bob-003",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": null,
     "monthYen": null
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": null,
     "monthYen": null
    }
@@ -1012,8 +1012,8 @@
    },
    {
     "date": "2027-01-01",
-    "dayCount": null,
-    "dayYen": null,
+    "dayCount": 0,
+    "dayYen": 0,
     "monthCount": null,
     "monthYen": null
    }
@@ -1024,22 +1024,22 @@
   "productMonthYen": null,
   "serviceMonthCount": null,
   "serviceMonthYen": null,
-  "todayCount": null,
-  "todayYen": null,
+  "todayCount": 0,
+  "todayYen": 0,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 0,
+  "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2027-01-01T05:55:02.974Z",
-  "igNote": "Instagram読み取り成功。@natalia671902・@eliane67007は投稿0件、@lara307025の直近50件はレジストリ作品タイトルと一致せず、メトリクス対象なし。",
+  "igCheckedAt": "2027-01-01T09:50:37.656Z",
+  "igNote": "Instagram投稿の読み取りに成功。@natalia671902・@eliane67007は投稿0件、@lara307025は直近50件を取得し、レジストリ作品と一致した1件のインサイトを取得した。",
   "igStatus": "ok",
-  "lastRefreshAt": "2027-01-01T06:45:56.717Z",
+  "lastRefreshAt": "2027-01-01T09:45:55.266Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2027-01-01T01:03:54.411Z",
+  "salesSyncedAt": "2027-01-01T07:05:15.714Z",
   "today": "2027-01-01"
  },
  "totals": {
@@ -1179,7 +1179,7 @@
    "date": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T15:46:11+09:00",
+ "updatedAt": "2027-01-01T19:08:59+09:00",
  "works": [
   {
    "account": "@eliane67007",

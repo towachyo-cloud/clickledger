@@ -1,7 +1,7 @@
 {
  "daily": [
   {
-   "clicks": 0,
+   "clicks": 1,
    "date": "2027-01-02",
    "products": [],
    "revenueCount": 0,
@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2027-01-02T00:53:10.820Z",
-  "igNote": "Instagram投稿の読み取りに失敗しました（HTTP 403 Forbidden: Account Action Required）。対象3アカウント（@natalia671902／@eliane67007／@lara307025）とも、Instagram側でサインイン・パスワード・セキュリティ確認などの対応が必要な状態のため、投稿指標を取得できませんでした。",
+  "igCheckedAt": "2027-01-02T01:52:39.423Z",
+  "igNote": "管理対象の3アカウント（@natalia671902／@eliane67007／@lara307025）はaccountsでunavailableとなり、投稿の読み取りはHTTP 403（Account Action Required）で失敗したため、メトリクスを取得できませんでした。",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-02T01:45:47.306Z",
+  "lastRefreshAt": "2027-01-02T02:45:45.310Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1043,9 +1043,9 @@
   "today": "2027-01-02"
  },
  "totals": {
-  "clicksDelta": 0,
-  "clicksToday": 0,
-  "clicksTotal": 2154,
+  "clicksDelta": 1,
+  "clicksToday": 1,
+  "clicksTotal": 2155,
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
@@ -1175,11 +1175,11 @@
    "date": "2027-01-01"
   },
   {
-   "clicksTotal": 2154,
+   "clicksTotal": 2155,
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T10:46:03+09:00",
+ "updatedAt": "2027-01-02T11:46:07+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -3471,9 +3471,9 @@
   },
   {
    "account": "@natalia671902",
-   "clicksToday": 0,
-   "clicksTotal": 7,
-   "clicksWeek": 0,
+   "clicksToday": 1,
+   "clicksTotal": 8,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7m8002",

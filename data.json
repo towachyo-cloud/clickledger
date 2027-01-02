@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2027-01-02T04:51:04.017Z",
-  "igNote": "Instagramの読み取りに失敗: accountsは空（has_unavailable_accounts=true）で、postsは403 Account Action Requiredのため指標を取得できませんでした",
+  "igCheckedAt": "2027-01-02T05:53:50.459Z",
+  "igNote": "Instagramの投稿読み取りに失敗しました（HTTP 403 Forbidden: アカウント側の確認・セキュリティ対応が必要と表示され、アカウント一覧も取得できませんでした）",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-02T05:45:46.431Z",
+  "lastRefreshAt": "2027-01-02T06:45:47.101Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1179,7 +1179,7 @@
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T14:46:00+09:00",
+ "updatedAt": "2027-01-02T15:46:05+09:00",
  "works": [
   {
    "account": "@eliane67007",

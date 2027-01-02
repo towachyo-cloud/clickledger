@@ -4,10 +4,10 @@
    "clicks": 0,
    "date": "2027-01-02",
    "products": [],
-   "revenueCount": null,
-   "revenueYen": null,
-   "trackedCount": null,
-   "trackedYen": null
+   "revenueCount": 0,
+   "revenueYen": 0,
+   "trackedCount": 0,
+   "trackedYen": 0
   },
   {
    "clicks": 2,
@@ -906,26 +906,19 @@
    },
    {
     "afId": "bob-006",
-    "dayCount": null,
-    "dayYen": null,
-    "monthCount": null,
-    "monthYen": null
+    "dayCount": 0,
+    "dayYen": 0,
+    "monthCount": 0,
+    "monthYen": 0
    }
   ],
-  "categoryMonthCount": null,
-  "categoryMonthYen": null,
-  "clicksMonth": null,
-  "date": "2027-01-01",
-  "directMonthCount": null,
-  "directMonthYen": null,
+  "categoryMonthCount": 0,
+  "categoryMonthYen": 0,
+  "clicksMonth": 351,
+  "date": "2027-01-02",
+  "directMonthCount": 0,
+  "directMonthYen": 0,
   "history": [
-   {
-    "date": "2026-12-19",
-    "dayCount": 1,
-    "dayYen": 59,
-    "monthCount": 95,
-    "monthYen": 19059
-   },
    {
     "date": "2026-12-20",
     "dayCount": 4,
@@ -1016,30 +1009,37 @@
     "dayYen": null,
     "monthCount": null,
     "monthYen": null
+   },
+   {
+    "date": "2027-01-02",
+    "dayCount": 0,
+    "dayYen": 0,
+    "monthCount": 0,
+    "monthYen": 0
    }
   ],
-  "monthCount": null,
-  "monthYen": null,
+  "monthCount": 0,
+  "monthYen": 0,
   "productMonthCount": null,
   "productMonthYen": null,
-  "serviceMonthCount": null,
-  "serviceMonthYen": null,
-  "todayCount": null,
-  "todayYen": null,
+  "serviceMonthCount": 0,
+  "serviceMonthYen": 0,
+  "todayCount": 0,
+  "todayYen": 0,
   "untrackedMonthCount": null,
   "untrackedMonthYen": null,
-  "untrackedTodayCount": null,
-  "untrackedTodayYen": null
+  "untrackedTodayCount": 0,
+  "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2027-01-01T23:51:21.054Z",
-  "igNote": "Instagram投稿の読み取りがHTTP 403（Account Action Required）で失敗しました。対象3アカウントともサインイン/セキュリティ確認が必要な状態で、投稿・インサイトを取得できませんでした。",
+  "igCheckedAt": "2027-01-02T00:53:10.820Z",
+  "igNote": "Instagram投稿の読み取りに失敗しました（HTTP 403 Forbidden: Account Action Required）。対象3アカウント（@natalia671902／@eliane67007／@lara307025）とも、Instagram側でサインイン・パスワード・セキュリティ確認などの対応が必要な状態のため、投稿指標を取得できませんでした。",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-01T23:45:47.391Z",
+  "lastRefreshAt": "2027-01-02T00:45:45.696Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
-  "salesSyncedAt": "2027-01-01T12:59:25.691Z",
+  "salesSyncedAt": "2027-01-02T01:03:51.796Z",
   "today": "2027-01-02"
  },
  "totals": {
@@ -1049,9 +1049,9 @@
   "salesCount": 9,
   "salesMonthCount": null,
   "salesMonthYen": null,
-  "salesTodayCount": null,
+  "salesTodayCount": 0,
   "salesTodayPartial": false,
-  "salesTodayYen": null,
+  "salesTodayYen": 0,
   "salesYen": 1754,
   "viewsKnown": 1,
   "viewsTotal": 2194,
@@ -1179,7 +1179,7 @@
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T09:04:22+09:00",
+ "updatedAt": "2027-01-02T10:34:03+09:00",
  "works": [
   {
    "account": "@eliane67007",
@@ -1317,7 +1317,7 @@
    "account": "@natalia671902",
    "clicksToday": 0,
    "clicksTotal": 35,
-   "clicksWeek": 3,
+   "clicksWeek": 2,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b6m3035",
@@ -3561,7 +3561,7 @@
    "account": "@lara307025",
    "clicksToday": 0,
    "clicksTotal": 6,
-   "clicksWeek": 2,
+   "clicksWeek": 1,
    "salesCount": null,
    "salesYen": null,
    "shortUrl": "https://is.gd/b7m8157",

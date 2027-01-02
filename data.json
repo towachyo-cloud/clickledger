@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-02T17:45:57+09:00",
+ "updatedAt": "2027-01-02T18:46:01+09:00",
  "status": {
-  "igCheckedAt": "2027-01-02T07:55:08.482Z",
-  "igNote": "Instagram投稿の読み取りに失敗しました: HTTP 403 Forbidden（Account Action Required）。アカウント側でサインイン/セキュリティ確認が必要と表示され、対象3アカウントとも投稿・指標を取得できませんでした。",
+  "igCheckedAt": "2027-01-02T08:51:03.778Z",
+  "igNote": "Instagram投稿の読み取りがHTTP 403（アカウント対応が必要）で失敗し、指標を取得できませんでした",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-02T08:45:46.847Z",
+  "lastRefreshAt": "2027-01-02T09:45:46.552Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",

@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": 0
  },
  "status": {
-  "igCheckedAt": "2027-01-02T02:54:16.865Z",
-  "igNote": "Instagram投稿の読み取りがHTTP 403（Account Action Required）で失敗し、対象3アカウントはaccountsでも利用不可でした。指標は取得できませんでした。",
+  "igCheckedAt": "2027-01-02T03:53:21.316Z",
+  "igNote": "Instagram読み取りがHTTP 403で失敗しました。対象3アカウント（@natalia671902／@eliane67007／@lara307025）はアカウント側のサインイン／セキュリティ確認が必要な状態で、投稿・指標を取得できませんでした。",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-02T03:45:48.308Z",
+  "lastRefreshAt": "2027-01-02T04:47:02.351Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1179,7 +1179,7 @@
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T12:45:59+09:00",
+ "updatedAt": "2027-01-02T13:47:22+09:00",
  "works": [
   {
    "account": "@eliane67007",

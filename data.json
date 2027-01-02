@@ -1032,10 +1032,10 @@
   "untrackedTodayYen": null
  },
  "status": {
-  "igCheckedAt": "2027-01-01T14:52:22.207Z",
-  "igNote": "Instagram読み取りは成功しました。@natalia671902と@eliane67007は投稿0件、@lara307025の直近50件は非テスト作品のタイトルと一致しなかったため、今回の指標取得はありませんでした。",
-  "igStatus": "ok",
-  "lastRefreshAt": "2027-01-01T15:45:46.574Z",
+  "igCheckedAt": "2027-01-01T23:51:21.054Z",
+  "igNote": "Instagram投稿の読み取りがHTTP 403（Account Action Required）で失敗しました。対象3アカウントともサインイン/セキュリティ確認が必要な状態で、投稿・インサイトを取得できませんでした。",
+  "igStatus": "error",
+  "lastRefreshAt": "2027-01-01T23:45:47.391Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1053,8 +1053,8 @@
   "salesTodayPartial": false,
   "salesTodayYen": null,
   "salesYen": 1754,
-  "viewsKnown": 0,
-  "viewsTotal": 0,
+  "viewsKnown": 1,
+  "viewsTotal": 2194,
   "worksCount": 329
  },
  "trend": [
@@ -1179,7 +1179,7 @@
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T00:46:02+09:00",
+ "updatedAt": "2027-01-02T09:04:22+09:00",
  "works": [
   {
    "account": "@eliane67007",

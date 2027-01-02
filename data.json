@@ -1035,7 +1035,7 @@
   "igCheckedAt": "2027-01-02T00:53:10.820Z",
   "igNote": "Instagram投稿の読み取りに失敗しました（HTTP 403 Forbidden: Account Action Required）。対象3アカウント（@natalia671902／@eliane67007／@lara307025）とも、Instagram側でサインイン・パスワード・セキュリティ確認などの対応が必要な状態のため、投稿指標を取得できませんでした。",
   "igStatus": "error",
-  "lastRefreshAt": "2027-01-02T00:45:45.696Z",
+  "lastRefreshAt": "2027-01-02T01:45:47.306Z",
   "salesMonth": "2027-01",
   "salesNote": "",
   "salesStatus": "ok",
@@ -1179,7 +1179,7 @@
    "date": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T10:34:03+09:00",
+ "updatedAt": "2027-01-02T10:46:03+09:00",
  "works": [
   {
    "account": "@eliane67007",
